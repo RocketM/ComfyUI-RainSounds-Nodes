@@ -1,0 +1,583 @@
+{
+  "appearance": [
+    {
+      "fields": [
+        "species"
+      ]
+    },
+    {
+      "fields": [
+        "age"
+      ]
+    },
+    {
+      "fields": [
+        "skin"
+      ]
+    },
+    {
+      "fields": [
+        "body_shape"
+      ]
+    },
+    {
+      "fields": [
+        "hair_color"
+      ]
+    },
+    {
+      "fields": [
+        "hair_length"
+      ]
+    },
+    {
+      "fields": [
+        "hair_front"
+      ]
+    },
+    {
+      "fields": [
+        "hair_side"
+      ]
+    },
+    {
+      "fields": [
+        "hair_back"
+      ]
+    },
+    {
+      "fields": [
+        "hair_detail_1"
+      ]
+    },
+    {
+      "fields": [
+        "hair_detail_2"
+      ]
+    },
+    {
+      "fields": [
+        "hair_detail_3"
+      ]
+    },
+    {
+      "fields": [
+        "hair_texture"
+      ]
+    },
+    {
+      "fields": [
+        "hair_coloring"
+      ]
+    },
+    {
+      "fields": [
+        "eye_color"
+      ]
+    },
+    {
+      "fields": [
+        "eye_shape"
+      ]
+    },
+    {
+      "fields": [
+        "eyebrows"
+      ]
+    },
+    {
+      "fields": [
+        "eyelashes"
+      ]
+    },
+    {
+      "fields": [
+        "lips"
+      ]
+    },
+    {
+      "fields": [
+        "mole"
+      ]
+    },
+    {
+      "fields": [
+        "skin_detail"
+      ]
+    },
+    {
+      "fields": [
+        "ears"
+      ]
+    },
+    {
+      "fields": [
+        "horns"
+      ]
+    },
+    {
+      "fields": [
+        "tail"
+      ]
+    },
+    {
+      "fields": [
+        "wings"
+      ]
+    }
+  ],
+  "clothing": [
+    {
+      "fields": [
+        "outfit"
+      ],
+      "branch": "ensemble"
+    },
+    {
+      "fields": [
+        "dress"
+      ],
+      "branch": "dress"
+    },
+    {
+      "fields": [
+        "cosplay"
+      ],
+      "branch": "cosplay"
+    },
+    {
+      "fields": [
+        "top"
+      ],
+      "branch": "separates"
+    },
+    {
+      "fields": [
+        "top_color"
+      ],
+      "color_for": "top"
+    },
+    {
+      "fields": [
+        "bottom"
+      ],
+      "branch": "separates"
+    },
+    {
+      "fields": [
+        "bottom_color"
+      ],
+      "color_for": "bottom"
+    },
+    {
+      "fields": [
+        "dress_color"
+      ],
+      "color_for": "dress"
+    },
+    {
+      "fields": [
+        "outerwear"
+      ]
+    },
+    {
+      "fields": [
+        "outerwear_color"
+      ],
+      "color_for": "outerwear"
+    },
+    {
+      "fields": [
+        "innerwear"
+      ]
+    },
+    {
+      "fields": [
+        "underskirt"
+      ]
+    },
+    {
+      "fields": [
+        "socks"
+      ]
+    },
+    {
+      "fields": [
+        "socks_color"
+      ],
+      "color_for": "socks"
+    },
+    {
+      "fields": [
+        "footwear"
+      ]
+    },
+    {
+      "fields": [
+        "footwear_color"
+      ],
+      "color_for": "footwear"
+    },
+    {
+      "fields": [
+        "collar"
+      ]
+    },
+    {
+      "fields": [
+        "sleeves"
+      ]
+    },
+    {
+      "fields": [
+        "hem"
+      ]
+    },
+    {
+      "fields": [
+        "garment_details"
+      ]
+    },
+    {
+      "fields": [
+        "fabric"
+      ]
+    },
+    {
+      "fields": [
+        "pattern"
+      ]
+    },
+    {
+      "fields": [
+        "fashion"
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "fields": [
+        "makeup"
+      ]
+    },
+    {
+      "fields": [
+        "hat"
+      ]
+    },
+    {
+      "fields": [
+        "hat_color"
+      ],
+      "color_for": "hat"
+    },
+    {
+      "fields": [
+        "hair_accessory_1"
+      ]
+    },
+    {
+      "fields": [
+        "hair_accessory_2"
+      ]
+    },
+    {
+      "fields": [
+        "veil"
+      ]
+    },
+    {
+      "fields": [
+        "glasses"
+      ]
+    },
+    {
+      "fields": [
+        "mask"
+      ]
+    },
+    {
+      "fields": [
+        "earrings"
+      ]
+    },
+    {
+      "fields": [
+        "necklace"
+      ]
+    },
+    {
+      "fields": [
+        "neckwear"
+      ]
+    },
+    {
+      "fields": [
+        "brooch"
+      ]
+    },
+    {
+      "fields": [
+        "gloves"
+      ]
+    },
+    {
+      "fields": [
+        "bracelet"
+      ]
+    },
+    {
+      "fields": [
+        "ring"
+      ]
+    },
+    {
+      "fields": [
+        "nail"
+      ]
+    },
+    {
+      "fields": [
+        "belt"
+      ]
+    },
+    {
+      "fields": [
+        "leg_accessory"
+      ]
+    },
+    {
+      "fields": [
+        "bag"
+      ]
+    },
+    {
+      "fields": [
+        "fantasy_accessory"
+      ]
+    }
+  ],
+  "action": [
+    {
+      "fields": [
+        "pose"
+      ]
+    },
+    {
+      "fields": [
+        "body_direction"
+      ]
+    },
+    {
+      "fields": [
+        "body_posture"
+      ]
+    },
+    {
+      "fields": [
+        "head_direction"
+      ]
+    },
+    {
+      "fields": [
+        "gaze"
+      ]
+    },
+    {
+      "fields": [
+        "eye_action"
+      ]
+    },
+    {
+      "fields": [
+        "mouth_action"
+      ]
+    },
+    {
+      "fields": [
+        "expression"
+      ]
+    },
+    {
+      "fields": [
+        "hand_action_1"
+      ]
+    },
+    {
+      "fields": [
+        "hand_action_2"
+      ]
+    },
+    {
+      "fields": [
+        "leg_action"
+      ]
+    },
+    {
+      "fields": [
+        "movement"
+      ]
+    },
+    {
+      "fields": [
+        "activity"
+      ]
+    },
+    {
+      "fields": [
+        "interaction"
+      ]
+    }
+  ],
+  "props": [
+    {
+      "fields": [
+        "prop_1"
+      ]
+    },
+    {
+      "fields": [
+        "prop_2"
+      ]
+    },
+    {
+      "fields": [
+        "holding"
+      ]
+    }
+  ],
+  "scene": [
+    {
+      "fields": [
+        "indoor"
+      ],
+      "branch": "indoor"
+    },
+    {
+      "fields": [
+        "outdoor"
+      ],
+      "branch": "outdoor"
+    },
+    {
+      "fields": [
+        "fantasy_scene"
+      ],
+      "branch": "fantasy"
+    },
+    {
+      "fields": [
+        "time"
+      ]
+    },
+    {
+      "fields": [
+        "season"
+      ]
+    },
+    {
+      "fields": [
+        "weather"
+      ]
+    },
+    {
+      "fields": [
+        "sky"
+      ]
+    },
+    {
+      "fields": [
+        "event"
+      ]
+    },
+    {
+      "fields": [
+        "historical_era"
+      ]
+    }
+  ],
+  "camera": [
+    {
+      "fields": [
+        "framing"
+      ]
+    },
+    {
+      "fields": [
+        "angle"
+      ]
+    },
+    {
+      "fields": [
+        "perspective"
+      ]
+    },
+    {
+      "fields": [
+        "composition"
+      ]
+    },
+    {
+      "fields": [
+        "focus"
+      ]
+    },
+    {
+      "fields": [
+        "light"
+      ]
+    },
+    {
+      "fields": [
+        "light_direction"
+      ]
+    },
+    {
+      "fields": [
+        "light_effect"
+      ]
+    }
+  ],
+  "style": [
+    {
+      "fields": [
+        "medium"
+      ]
+    },
+    {
+      "fields": [
+        "drawing"
+      ]
+    },
+    {
+      "fields": [
+        "art_style"
+      ]
+    },
+    {
+      "fields": [
+        "era_style"
+      ]
+    },
+    {
+      "fields": [
+        "theme_style"
+      ]
+    },
+    {
+      "fields": [
+        "layout"
+      ]
+    },
+    {
+      "fields": [
+        "palette"
+      ]
+    },
+    {
+      "fields": [
+        "visual_effect"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "appearance": [
+    {"label":"头发","open":true,"fields":["hair_color","hair_length","hair_style","03-01"]},
+    {"label":"眼睛与面部","open":true,"fields":["eye_color","03-02"]},
+    {"label":"人物与种族","open":false,"fields":["subject","species","03-06"]}
+  ],
+  "clothing": [
+    {"label":"套装","open":true,"branch":"ensemble","picker":"ensemble_category","default":"outfit","fields":["outfit","04-01","04-02","04-03","04-04","04-05","04-06","04-07","04-10"]},
+    {"label":"上装","open":true,"branch":"separates","picker":"top_category","default":"top","fields":["top","04-08"]},
+    {"label":"下装","open":true,"branch":"separates","picker":"bottom_category","default":"bottom","fields":["bottom","04-09"]},
+    {"label":"外套与内搭","open":false,"fields":["04-11","04-12"]},
+    {"label":"鞋袜","open":true,"fields":["footwear","04-13"]},
+    {"label":"材质与细节","open":false,"fields":["04-14","04-15"]}
+  ],
+  "accessories": [
+    {"label":"常用","open":true,"fields":["jewelry"]},
+    {"label":"头部","open":false,"fields":["05-01","05-02","05-03","05-04"]},
+    {"label":"身体","open":false,"fields":["05-05","05-06","05-07"]},
+    {"label":"包袋与奇幻","open":false,"fields":["05-08","05-09"]}
+  ],
+  "action": [
+    {"label":"姿态与表情","open":true,"fields":["pose","expression"]},
+    {"label":"更多","open":false,"fields":["03-03","03-04","03-05"]}
+  ],
+  "props": [{"label":"道具","open":true,"fields":["prop","03-07"]}],
+  "scene": [
+    {"label":"环境","open":true,"fields":["location","time","weather"]},
+    {"label":"更多","open":false,"fields":["06-01","06-02"]}
+  ],
+  "camera": [
+    {"label":"镜头与光照","open":true,"fields":["framing","angle","light"]},
+    {"label":"更多","open":false,"fields":["02-01","02-02","02-05","02-06"]}
+  ],
+  "style": [
+    {"label":"媒介","open":true,"fields":["medium"]},
+    {"label":"更多","open":false,"fields":["01-01","01-02","02-03","02-04"]}
+  ]
+}

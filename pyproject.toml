@@ -1,0 +1,10 @@
+[project]
+name = "comfyui-rainsounds-nodes"
+version = "0.1.0"
+description = "Offline Chinese wildcard nodes and grouped LoRA loaders for ComfyUI"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/RocketM/ComfyUI-RainSounds-Nodes"

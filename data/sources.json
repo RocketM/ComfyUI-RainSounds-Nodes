@@ -1,0 +1,78 @@
+{
+  "snapshot_date": "2026-12-09",
+  "characters": {
+    "anima": {
+      "url": "https://github.com/wrt122311/ComfyUI-Animadex-Node",
+      "scope": "AnimaDex public snapshot excluding known linked LoRAs; not a pass list",
+      "count": 35623
+    },
+    "anima29b": {
+      "url": "https://github.com/BetaDoggo/danbooru-tag-list/releases/tag/Model-Tags",
+      "file": "anima-2.9B-preview-V1.csv",
+      "scope": "Community candidates; shared AnimaDex metadata where available",
+      "count": 39165
+    },
+    "krea2": {
+      "url": "https://github.com/ukr8b3g-cmyk/Krea2-Character-Catalog",
+      "version": "v0.9.7",
+      "scope": "Local character-pass.csv matched to visible generation records",
+      "count": 3520
+    },
+    "moss": {
+      "url": "https://github.com/ukr8b3g-cmyk/MOSS-Image-Character-Catalog",
+      "version": "v0.1.2",
+      "scope": "Local metadata + saved edits, deduplicated by name/copyright; upstream has no pass/fail screening",
+      "count": 34388
+    },
+    "wai": {
+      "model": "https://civitai.com/models/827184",
+      "url": "https://huggingface.co/datasets/sieecc/WAI-NSFW-illustrious-SDXL",
+      "file": "4400+characters(Already tested).txt",
+      "scope": "Author-linked V11 tested triggers; not a v17 validation; appearance/clothing absent",
+      "names": "https://github.com/mirabarukaso/character_select_stand_alone_app/blob/main/data/waiIllustriousSDXL_v160_characters.csv",
+      "count": 4471
+    }
+  },
+  "artists": {
+    "anima": {
+      "url": "https://animadex.net/?mode=artists",
+      "scope": "Public API metadata, all 442 pages; no images",
+      "count": 15879
+    },
+    "anima29b": {
+      "url": "https://github.com/BetaDoggo/danbooru-tag-list/releases/tag/Model-Tags",
+      "file": "anima-2.9B-preview-V1.csv",
+      "scope": "category=1; source model prefix normalized once",
+      "count": 52375
+    },
+    "krea2": {
+      "url": "https://github.com/ukr8b3g-cmyk/Krea2-Character-Catalog",
+      "scope": "Visible artist records matching local style-pass.csv",
+      "count": 67
+    },
+    "moss": {
+      "url": "https://github.com/ukr8b3g-cmyk/MOSS-Image-Character-Catalog",
+      "scope": "Named artists from local style records; non-artist media and movements excluded",
+      "count": 146
+    },
+    "danbooru": {
+      "url": "https://github.com/BetaDoggo/danbooru-tag-list/releases/tag/tags",
+      "file": "danbooru-12-10-24-underscore.csv",
+      "scope": "2024-12-10 public snapshot, category=1; not a model-specific pass list",
+      "count": 34196
+    }
+  },
+  "character_tag_schema": {
+    "identity": "Character and series trigger tags",
+    "appearance_tags": "Existing physical appearance traits",
+    "clothing_tags": "Existing garments, footwear and wearable accessories",
+    "tags": "Compatibility field: appearance_tags + clothing_tags",
+    "excluded": "Counts, solo/focus tags, pose, scene, quality, source-caption prose, and unclassified non-character context are absent from runtime records. No inferred outfit or appearance tags are added."
+  },
+  "source_sha256": {
+    "animadex-artists.json": "adb727d40dc1be5759853d83e721ac89c7e06f2976044fc94e5c24125b0bfe58",
+    "danbooru-2024.csv": "38859685c507615ef883bdcaf442ef7cdd95159e0a5669643e6b612d985a8a8e",
+    "wai-tested-v11.txt": "4a2842179b381fff8b8abcb6c39deb37b62e87074e234e82165b09ba4613b0e3",
+    "wai-v16-characters.csv": "6c148ef04ebb63586b3983f8df04d60e409822cf07d9dae98fac09ab72355b67"
+  }
+}

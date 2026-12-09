@@ -1,0 +1,9 @@
+.tf-dropdown { position:fixed; z-index:100000; display:flex; flex-direction:column; max-height:min(400px,85vh); box-sizing:border-box; padding:5px; border:1px solid #626262; border-radius:5px; background:#292929; color:#ddd; box-shadow:0 3px 10px #0007; font:13px/1.5 "Microsoft YaHei",Arial,sans-serif; }
+.tf-dropdown input { flex:none; width:100%; box-sizing:border-box; padding:4px 9px; margin-bottom:4px; outline:none; border:1px solid #666; border-radius:12px; background:#202020; color:#eee; font:inherit; }
+.tf-dropdown input:focus { border-color:#999; }
+.tf-menu-list { overflow:auto; overscroll-behavior:contain; min-height:28px; scrollbar-width:thin; scrollbar-color:#666 #292929; }
+.tf-menu-list button { display:block; width:100%; padding:4px 9px; text-align:left; cursor:pointer; color:inherit; background:none; border:0; border-radius:0; font:inherit; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.tf-menu-list button:hover,.tf-menu-list button:focus-visible { outline:0; background:#484848; }
+.tf-menu-list button[aria-selected="true"] { background:#3a3a3a; }
+.tf-menu-status { flex:none; color:#aaa; font-size:12px; padding:4px; }
+.tf-menu-status:empty { display:none; }

@@ -1,0 +1,15 @@
+.tf2-dropdown { position:fixed; z-index:100000; width:350px; max-height:min(510px,90vh); display:flex; flex-direction:column; gap:4px; padding:7px; box-sizing:border-box; border:1px solid #666; border-radius:7px; background:#292929; color:#ddd; box-shadow:0 6px 18px #0008; font:13px/1.4 Arial,"Microsoft YaHei",sans-serif; }
+.tf2-dropdown button,.tf2-dropdown input,.tf2-dropdown select { font:inherit; color:inherit; border:1px solid #555; background:#222; border-radius:4px; padding:6px 9px; min-width:0; }
+.tf2-dropdown input { width:100%; box-sizing:border-box; }
+.tf2-dropdown button { cursor:pointer; text-align:left; }
+.tf2-dropdown button:hover,.tf2-dropdown button:focus-visible { background:#414c5d; outline:1px solid #91a7bf; }
+.tf2-menu-head,.tf2-menu-foot,.tf2-menu-filters { display:flex; align-items:center; gap:6px; }
+.tf2-menu-head span,.tf2-menu-foot span { flex:1; }
+.tf2-menu-head button { padding:1px 7px; }
+.tf2-menu-filters select { flex:1; }
+.tf2-menu-filters input { width:60px; }
+.tf2-menu-list { overflow:auto; min-height:55px; flex:1; }
+.tf2-menu-list button { display:block; width:100%; border:0; border-bottom:1px solid #414141; border-radius:0; padding:7px 10px; }
+.tf2-menu-list small { display:block; color:#aaa; font-size:11px; white-space:normal; overflow-wrap:anywhere; margin-top:2px; }
+.tf2-menu-foot { color:#aaa; font-size:11px; }
+.tf2-empty { padding:12px; color:#aaa; }

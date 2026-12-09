@@ -1,0 +1,178 @@
+{
+  "schema_version": 3,
+  "api_prefix": "/tagforge",
+  "page_size": 80,
+  "max_page_size": 200,
+  "genders": {
+    "": "全部",
+    "1girl": "女性",
+    "1boy": "男性",
+    "1other": "其他",
+    "no_humans": "非人"
+  },
+  "outfit_modes": {
+    "ensemble": "套装",
+    "dress": "连衣裙",
+    "separates": "上下装",
+    "cosplay": "角色扮演"
+  },
+  "character_defaults": {
+    "version": 2,
+    "series": "",
+    "mode": "random",
+    "selected_id": "",
+    "query": "",
+    "gender": "",
+    "include_traits": false
+  },
+  "names_file": "data/names.json.gz",
+  "ui_file": "data/ui.json",
+  "defaults": {
+    "appearance": [
+      "hair_color",
+      "hair_length",
+      "hair_back",
+      "eye_color"
+    ],
+    "clothing": [
+      "outfit",
+      "dress",
+      "cosplay",
+      "top",
+      "bottom",
+      "footwear"
+    ],
+    "accessories": [
+      "earrings"
+    ],
+    "action": [
+      "pose",
+      "expression"
+    ],
+    "props": [
+      "prop_1"
+    ],
+    "scene": [
+      "indoor",
+      "outdoor",
+      "fantasy_scene",
+      "time"
+    ],
+    "camera": [
+      "framing",
+      "angle",
+      "light"
+    ],
+    "style": [
+      "medium"
+    ]
+  },
+  "catalog_file": "data/catalog.json",
+  "modules": [
+    {
+      "id": "appearance",
+      "label": "外观",
+      "prefixes": [
+        "03-01",
+        "03-02",
+        "03-06"
+      ]
+    },
+    {
+      "id": "clothing",
+      "label": "服装",
+      "prefixes": [
+        "04-"
+      ]
+    },
+    {
+      "id": "accessories",
+      "label": "饰品",
+      "prefixes": [
+        "05-"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作",
+      "prefixes": [
+        "03-03",
+        "03-04",
+        "03-05"
+      ]
+    },
+    {
+      "id": "props",
+      "label": "道具",
+      "prefixes": [
+        "03-07"
+      ]
+    },
+    {
+      "id": "scene",
+      "label": "场景",
+      "prefixes": [
+        "06-"
+      ]
+    },
+    {
+      "id": "camera",
+      "label": "镜头",
+      "prefixes": [
+        "02-01",
+        "02-02",
+        "02-05",
+        "02-06"
+      ]
+    },
+    {
+      "id": "style",
+      "label": "画风",
+      "prefixes": [
+        "01-",
+        "02-03",
+        "02-04"
+      ]
+    }
+  ],
+  "profiles": {
+    "anima": "Anima 角色",
+    "anima29b": "Anima 2.9B 角色",
+    "krea2": "Krea2 角色",
+    "moss": "MOSS-Image 角色",
+    "wai": "WAI-illustrious-SDXL 角色"
+  },
+  "mode_labels": {
+    "manual": "🔒 手动指定",
+    "partial": "🎲 部分随机",
+    "full": "🔓 完全随机"
+  },
+  "scene_modes": {
+    "indoor": "室内",
+    "outdoor": "室外",
+    "fantasy": "幻想"
+  },
+  "profile_labels": {
+    "anima": "Anima",
+    "anima29b": "Anima 2.9B",
+    "krea2": "Krea 2",
+    "moss": "MOSS-Image",
+    "wai": "WAI-illustrious-SDXL",
+    "original": "原创角色"
+  },
+  "artist_file": "data/artists.json.gz",
+  "artist_sources": {
+    "anima": "Anima",
+    "anima29b": "Anima 2.9B",
+    "krea2": "Krea 2",
+    "moss": "MOSS-Image",
+    "danbooru": "Danbooru"
+  },
+  "character_files": {
+    "anima": "data/characters/anima.json.gz",
+    "anima29b": "data/characters/anima29b.json.gz",
+    "krea2": "data/characters/krea2.json.gz",
+    "wai": "data/characters/wai.json.gz",
+    "moss": "data/characters/moss.json.gz"
+  }
+}
