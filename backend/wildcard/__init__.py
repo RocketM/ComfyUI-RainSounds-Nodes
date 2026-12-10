@@ -1,1 +1,1 @@
-"""Offline wildcard selection, catalogue APIs and legacy compatibility."""
+"""Offline wildcard selection and catalogue APIs."""

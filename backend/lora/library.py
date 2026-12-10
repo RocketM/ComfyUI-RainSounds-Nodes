@@ -25,7 +25,12 @@ PREVIEW_EXTENSIONS = ('.webp', '.png', '.jpg', '.jpeg')
 
 def resolve_lora(name):
     # Membership in ComfyUI's registry also rejects absolute paths and traversal.
-    if not isinstance(name, str) or name not in folder_paths.get_filename_list('loras'):
+    registered = folder_paths.get_filename_list('loras')
+    if isinstance(name, str) and name not in registered:
+        normalized = name.replace('\\', '/')
+        matches = [entry for entry in registered if entry.replace('\\', '/') == normalized]
+        name = matches[0] if len(matches) == 1 else None
+    if not isinstance(name, str) or name not in registered:
         raise FileNotFoundError('LoRA not found in the configured model folders.')
     path = folder_paths.get_full_path('loras', name)
     if not path or not os.path.isfile(path):

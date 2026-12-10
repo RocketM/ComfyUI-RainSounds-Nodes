@@ -112,6 +112,8 @@ export function installLibraryStyles() {
   .rs-group-lora-strength-mode option::checkmark{display:none}
 }
 .rs-library-picker{width:min(1100px,94vw);height:min(780px,88vh);max-height:94vh;min-width:min(640px,94vw);min-height:min(420px,88vh)}
+/* Only Add has a visible batch confirmation; saved or dragged bounds use inline margins. */
+.rs-library-picker:has(.rs-library-batch-confirm:not([hidden])){margin:auto}
 .rs-library-tools>.rs-library-icon-button{width:38px;height:38px;flex-basis:38px;background:var(--comfy-input-bg,#222);border-color:var(--rs-border)}
 .rs-library-search{flex:1}
 .rs-library-resize{position:absolute;touch-action:none;z-index:3}

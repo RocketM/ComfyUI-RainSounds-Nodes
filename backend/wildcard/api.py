@@ -1,10 +1,16 @@
 import json
 from aiohttp import web
 from .engine import (CONFIG, CATALOG, CATEGORIES, CHARACTERS, SERIES, CHARACTER_INDEX, LAYOUT,
-                     character_pool, public_character, matches, select_tags, select_character)
+                     character_pool, public_character, matches, select_tags)
 from .engine import select_person
 from .engine import ARTISTS, ARTIST_INDEX, artist_pool
-from . import compatibility
+from .composition import allows
+from .formatting import finish_prompt
+
+PROFILE_CAPABILITIES = {profile: {
+    key: any(row.get(column) for row in rows)
+    for key, column in (("full_appearance", "appearance_tags"), ("full_clothing", "clothing_tags"))
+} for profile, rows in CHARACTERS.items()}
 
 
 def page(request, rows):
@@ -13,32 +19,34 @@ def page(request, rows):
     return {"total": len(rows), "offset": offset, "items": rows[offset:offset + limit]}
 
 
-def register(routes, legacy=False):
-    cfg = compatibility.CONFIG if legacy else CONFIG
-    cat = compatibility.CATALOG if legacy else CATALOG
-    categories = compatibility.CATEGORIES if legacy else CATEGORIES
-    layout = compatibility.LAYOUT if legacy else LAYOUT
-    select_module = compatibility.select_tags if legacy else select_tags
-    prefix = CONFIG['api_prefix'] + ('/legacy' if legacy else '')
+def register(routes):
+    prefix = CONFIG['api_prefix']
 
     @routes.get(prefix + "/catalog")
     async def catalog(request):
-        return web.json_response({"modules": cfg["modules"], "profiles": cfg["profiles"], "defaults": cfg["defaults"],
+        return web.json_response({"modules": CONFIG["modules"], "profiles": CONFIG["profiles"], "defaults": CONFIG["defaults"],
+            "profile_capabilities": PROFILE_CAPABILITIES,
             "counts": {k: len(v) for k, v in CHARACTERS.items()},
-            "page_size": cfg["page_size"], "genders": cfg["genders"], "outfit_modes": cfg["outfit_modes"],
-            "mode_labels": cfg.get('mode_labels', {}), "scene_modes": cfg.get('scene_modes', {}),
-            "profile_labels": cfg.get('profile_labels', {}), "layout": layout,
+            "page_size": CONFIG["page_size"], "genders": CONFIG["genders"], "outfit_modes": CONFIG["outfit_modes"],
+            "mode_labels": CONFIG.get('mode_labels', {}), "scene_modes": CONFIG.get('scene_modes', {}),
+            "profile_labels": CONFIG.get('profile_labels', {}), "layout": LAYOUT,
+            "cast_modes": CONFIG["cast_modes"],
             "artist_sources": CONFIG.get('artist_sources', {}),
-            "artist_counts": {key: len(rows) for key, rows in ARTISTS.items()},
+            "artist_counts": {key: len(ARTISTS[key]) for key in CONFIG["artist_sources"]},
+            "artist_weights_default": CONFIG["artist_weights_default"],
             "categories": [c | {"count": len(c["options"]),
-                "paths": sorted({tuple(o["path"]) for o in c["options"]})} for c in cat["categories"]]})
+                "paths": sorted({tuple(o["path"]) for o in c["options"]})} for c in CATALOG["categories"]]})
 
     @routes.get(prefix + "/options")
     async def options(request):
         try:
-            category = categories[request.query["category"]]
+            category = CATEGORIES[request.query["category"]]
             path = json.loads(request.query.get("path", "[]"))
+            cast = request.query.get('cast')
+            if cast is not None and cast not in CONFIG['cast_modes'].get(category['module'], {}):
+                raise ValueError('参与者组合不属于当前节点')
             rows = [o for o in category["options"] if matches(o, request.query.get("q", ""))
+                    and (cast is None or (allows(category, cast) and allows(o, cast)))
                     and o["path"][:len(path)] == path]
             return web.json_response(page(request, rows))
         except (KeyError, ValueError) as error:
@@ -92,12 +100,10 @@ def register(routes, legacy=False):
     async def preview(request):
         try:
             data = await request.json()
-            if data.get('module') == 'character' and not legacy:
+            if data.get('module') == 'character':
                 prompt, _, _, report = select_person(data['selection'], data.get('enabled', True))
-            elif "module" in data:
-                prompt, report = select_module(data["module"], data["selection"], data.get("enabled", True))
             else:
-                prompt, _, _, report = select_character(data["profile"], data["selection"], data.get("enabled", True))
-            return web.json_response({"prompt": prompt, "report": report})
+                prompt, report = select_tags(data["module"], data["selection"], data.get("enabled", True))
+            return web.json_response({"prompt": finish_prompt(prompt), "report": report})
         except (ValueError, KeyError, TypeError) as error:
             return web.json_response({"error": str(error)}, status=400)

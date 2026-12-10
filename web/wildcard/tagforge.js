@@ -12,10 +12,9 @@ const charState = node => state(node).character;
 const labelOf = item => item.display || item.label || item.zh;
 const OFF = "⛔";
 const RANDOM = "🎲";
-
 // Global modes affect the row display without rewriting the saved menu selection.
 function displayedChoice(node, mode, selected) {
-    const globalMode = state(node).random_mode;
+    const globalMode = state(node).random_mode ?? "partial";
     if (globalMode === "full" || (globalMode === "partial" && mode !== "fixed")) return RANDOM;
     if (mode === "off") return OFF;
     if (mode === "random") return RANDOM;
@@ -130,6 +129,7 @@ function menu(event, title, { load, choose, specials = [], selected = "" }) {
             for (const item of data.items) itemButton(item, choose);
             offset += data.items.length;
             if (!total) status.textContent = "没有匹配项";
+            return true;
         } catch (error) {
             if (token === serial) status.textContent = error.message;
         } finally {
@@ -142,15 +142,24 @@ function menu(event, title, { load, choose, specials = [], selected = "" }) {
     search.oninput = () => {
         // Invalidate any previous request immediately, including its pending page append.
         serial++; clearTimeout(timer);
+        busy = true;
+        list.replaceChildren();
         timer = setTimeout(() => refresh(), 100);
     };
-    search.onkeydown = e => {
+    search.onkeydown = async e => {
         if (e.key === "Enter") {
             e.preventDefault();
-            (search.value ? list.querySelector("button:not([data-special])") : list.querySelector("button"))?.click();
+            clearTimeout(timer);
+            if (await refresh()) {
+                (search.value.trim() ? list.querySelector("button:not([data-special])") : list.querySelector("button"))?.click();
+            }
         }
     };
-    search.focus();
+    // LiteGraph restores canvas focus after this widget's pointerdown returns.
+    search.focus({ preventScroll: true });
+    requestAnimationFrame(() => {
+        if (host.isConnected && !host.contains(document.activeElement)) search.focus({ preventScroll: true });
+    });
     refresh();
 }
 
@@ -225,7 +234,7 @@ function switchRow(node, id, label, getValue, change, visible) {
 function listLoader(items) {
     return async (query, offset = 0) => {
         const tokens = query.split(/[,，]/).map(norm).map(t => t.trim()).filter(Boolean);
-        const result = items.filter(item => tokens.every(token => norm([labelOf(item), ...(item.tags || []), ...(item.aliases || [])].join(" ")).includes(token)));
+        const result = items.filter(item => tokens.every(token => norm([labelOf(item), item.option_group || "", ...(item.tags || []), ...(item.aliases || [])].join(" ")).includes(token)));
         return { total: result.length, items: result.slice(offset, offset + 80) };
     };
 }
@@ -246,34 +255,54 @@ function fieldVisible(node, category, meta, rootVisible) {
     if (category.color_for) {
         const parent = meta.categories.find(c => c.id === category.color_for);
         const field = current.fields[category.color_for] || { mode: "off" };
-        if (field.mode === "off" || (current.random_mode === "manual" && field.mode === "random")) return false;
+        if ((current.random_mode ?? "partial") === "manual" && field.mode === "off") return false;
         if (parent?.branch && parent.branch !== branch) return false;
+        if (current.random_mode !== "full" && field.mode === "fixed") {
+            const selected = parent?.options.filter(o => field.ids?.includes(o.id)) || [];
+            if (selected.length && selected.every(o => o.color_exempt)) return false;
+        }
     }
     return true;
 }
 
 function addFields(node, module, meta, rootVisible = () => true) {
-    for (const category of meta.categories.filter(c => c.module === module)) {
+    const casts = meta.cast_modes?.[module];
+    const defaultCast = casts && Object.keys(casts)[0];
+    const categories = meta.categories.filter(c => c.module === module);
+    for (const category of categories) {
+        // A field with no compatible option has no row, even if the field itself is unrestricted.
+        const byCast = new Map();
+        const options = () => {
+            if (!casts) return category.options;
+            const cast = state(node).cast ?? defaultCast;
+            if (!Object.hasOwn(casts, cast)) return [];
+            if (!byCast.has(cast)) byCast.set(cast, !category.casts || category.casts.includes(cast)
+                ? category.options.filter(o => !o.casts || o.casts.includes(cast)) : []);
+            return byCast.get(cast);
+        };
         const get = () => state(node).fields[category.id] || { mode: "off" };
         const set = field => {
             const current = state(node);
             current.fields[category.id] = field;
-            if (field.mode === "fixed" && current.random_mode === "full") current.random_mode = "partial";
-            if (field.mode === "random" && current.random_mode === "manual") current.random_mode = "partial";
             save(node, current);
         };
         row(node, category.id, category.label, () => {
             const field = get();
-            const selected = category.options.filter(o => field.ids?.includes(o.id)).map(o => o.label).join("、");
-            return displayedChoice(node, field.mode, selected);
-        }, event => menu(event, category.label, {
-            load: listLoader(category.options), selected: get().mode === "fixed" ? get().ids?.[0] : get().mode,
-            specials: [
-                { id: "off", label: OFF, action: () => set({ mode: "off" }) },
-                { id: "random", label: RANDOM, action: () => set({ mode: "random" }) }
-            ],
-            choose: item => set({ mode: "fixed", ids: [item.id] })
-        }), () => fieldVisible(node, category, meta, rootVisible));
+            const selected = options().filter(o => field.ids?.includes(o.id)).map(o => o.label).join("、");
+            const mode = casts && field.mode === "fixed" && !selected ? "off" : field.mode;
+            return displayedChoice(node, mode, selected);
+        }, event => {
+            const allowed = options(), field = get();
+            menu(event, category.label, {
+                load: listLoader(allowed),
+                selected: field.mode === "fixed" ? allowed.find(o => field.ids?.includes(o.id))?.id ?? "off" : field.mode,
+                specials: [
+                    { id: "off", label: OFF, action: () => set({ mode: "off" }) },
+                    { id: "random", label: RANDOM, action: () => set({ mode: "random" }) }
+                ],
+                choose: item => set({ mode: "fixed", ids: [item.id] })
+            });
+        }, () => (!casts || options().length > 0) && fieldVisible(node, category, meta, rootVisible));
     }
 }
 
@@ -283,23 +312,27 @@ function artistControls(node, meta) {
     const setArtist = value => {
         const current = state(node);
         current.artist = value;
-        if (value.mode === "fixed" && current.random_mode === "full") current.random_mode = "partial";
-        if (value.mode === "random" && current.random_mode === "manual") current.random_mode = "partial";
         save(node, current);
     };
-    row(node, "artist_source", "画师来源", () => meta.artist_sources[source()], event => menu(event, "画师来源", {
+    row(node, "artist_source", "画师来源", () => meta.artist_sources[source()] ?? "请选择画师来源", event => menu(event, "画师来源", {
         load: listLoader(Object.entries(meta.artist_sources).map(([id, label]) => ({ id, label }))),
         selected: source(),
         choose: item => {
             const current = state(node);
             current.artist_states ||= {};
-            current.artist_states[source()] = clone(currentArtist());
+            if (Object.hasOwn(meta.artist_sources, source())) current.artist_states[source()] = clone(currentArtist());
             current.artist_source = item.id;
             current.artist = clone(current.artist_states[item.id] || { mode: "off", id: "" });
             save(node, current);
             node.tfResolveLabels?.().catch(error => { node.properties.tf_error = error.message; });
         }
     }));
+    const weights = () => state(node).artist_weights ?? meta.artist_weights_default;
+    row(node, "artist_weights", "画师权重", weights, event => {
+        app.canvas.prompt("画师权重", weights(), value => {
+            save(node, { ...state(node), artist_weights: value });
+        }, event);
+    });
     row(node, "artist", "画师", () => {
         const selected = currentArtist();
         return displayedChoice(node, selected.mode, selected.label || selected.id);
@@ -317,7 +350,7 @@ function artistControls(node, meta) {
     });
     node.tfResolveLabels = async () => {
         const requestedSource = source(), selected = currentArtist();
-        if (selected.mode !== "fixed" || !selected.id) return;
+        if (!Object.hasOwn(meta.artist_sources, requestedSource) || selected.mode !== "fixed" || !selected.id) return;
         const item = await request("/artist", { source: requestedSource, id: selected.id });
         if (source() !== requestedSource || currentArtist().id !== selected.id) return;
         const current = state(node);
@@ -330,11 +363,21 @@ function artistControls(node, meta) {
 
 function characterControls(node, meta) {
     const isModel = () => state(node).profile !== "original";
+    let selectedCharacter;
+    const supports = key => {
+        const current = state(node), char = current.character;
+        if (current.profile === "original") return false;
+        const mode = current.random_mode ?? "partial";
+        if (mode === "full" || (mode === "partial" && char.mode !== "fixed") || char.mode === "random")
+            return !!meta.profile_capabilities?.[current.profile]?.[key];
+        if (char.mode !== "fixed" || selectedCharacter?.profile !== current.profile ||
+            selectedCharacter.item.id !== char.selected_id) return false;
+        const column = key === "full_appearance" ? "appearance_tags" : "clothing_tags";
+        return !!selectedCharacter.item[column]?.length;
+    };
     const setCharacter = changes => {
         const current = state(node);
         current.character = { ...current.character, ...changes };
-        if (changes.mode === "fixed" && current.random_mode === "full") current.random_mode = "partial";
-        if (changes.mode === "random" && current.random_mode === "manual") current.random_mode = "partial";
         save(node, current);
     };
     row(node, "profile", "角色来源", () => meta.profile_labels[state(node).profile], event => menu(event, "角色来源", {
@@ -387,13 +430,16 @@ function characterControls(node, meta) {
             { id: "off", label: OFF, action: () => setCharacter({ mode: "off" }) },
             { id: "random", label: RANDOM, action: () => setCharacter({ mode: "random", query: "", selected_id: "", selected_label: "" }) }
         ],
-        choose: item => setCharacter({ mode: "fixed", selected_id: item.id, selected_label: labelOf(item), query: "",
-            series: item.series_id, series_mode: "fixed", series_label: item.series_display })
+        choose: item => {
+            selectedCharacter = { profile: state(node).profile, item };
+            setCharacter({ mode: "fixed", selected_id: item.id, selected_label: labelOf(item), query: "",
+                series: item.series_id, series_mode: "fixed", series_label: item.series_display });
+        }
     }), isModel);
     switchRow(node, "full_appearance", "完整外观", () => !!state(node).full_appearance,
-        () => save(node, { ...state(node), full_appearance: !state(node).full_appearance }), isModel);
+        () => save(node, { ...state(node), full_appearance: !state(node).full_appearance }), () => supports("full_appearance"));
     switchRow(node, "full_clothing", "完整服装", () => !!state(node).full_clothing,
-        () => save(node, { ...state(node), full_clothing: !state(node).full_clothing }), isModel);
+        () => save(node, { ...state(node), full_clothing: !state(node).full_clothing }), () => supports("full_clothing"));
     switchRow(node, "appearance", "调整外观", () => state(node).appearance_enabled,
         () => save(node, { ...state(node), appearance_enabled: !state(node).appearance_enabled }), isModel);
     addFields(node, "appearance", meta, () => !isModel() || state(node).appearance_enabled);
@@ -406,9 +452,13 @@ function characterControls(node, meta) {
         ]);
         if (state(node).profile !== current.profile) return;
         const latest = charState(node), labels = {};
-        if (person && latest.selected_id === char.selected_id) labels.selected_label = person.display;
+        if (person && latest.selected_id === char.selected_id) {
+            selectedCharacter = { profile: current.profile, item: person };
+            labels.selected_label = person.display;
+        }
         if (series?.items[0] && latest.series === char.series) labels.series_label = labelOf(series.items[0]);
         if (Object.entries(labels).some(([key, value]) => latest[key] !== value)) setCharacter(labels);
+        else resize(node);
     };
 }
 
@@ -416,18 +466,10 @@ app.registerExtension({
     name: "TagForge.NativeV3",
     setup() {
         const style = element("link"); style.rel = "stylesheet";
-        style.href = new URL("./tagforge.css", import.meta.url).href; document.head.append(style);
+        style.href = new URL("./tagforge.css?v=7", import.meta.url).href; document.head.append(style);
     },
     async beforeRegisterNodeDef(nodeType, nodeData) {
-        if (!/^TagForge_[A-Z]/.test(nodeData.name)) return;
-        const textInterface = nodeData.name.startsWith("TagForge_NSFW_");
-        if (textInterface) {
-            const created = nodeType.prototype.onNodeCreated;
-            nodeType.prototype.onNodeCreated = function () {
-                created?.apply(this, arguments); nativeSwitch(this); resize(this);
-            };
-            return;
-        }
+        if (nodeData.category !== "RainSounds/Wildcard" || !/^TagForge_[A-Z]/.test(nodeData.name)) return;
         metadata ||= request("/catalog");
         const meta = await metadata;
         const isPrompt = nodeData.name === "TagForge_Prompt";
@@ -451,6 +493,15 @@ app.registerExtension({
             const hidden = widget(this, "selection");
             hidden.type = "tagforge-hidden";
             hidden.computeSize = () => [0, -4]; hidden.draw = () => {};
+            const casts = meta.cast_modes?.[module];
+            if (casts) {
+                const options = Object.entries(casts).map(([id, label]) => ({ id, label }));
+                const currentCast = () => state(this).cast ?? options[0].id;
+                row(this, "cast", "参与者组合", () => casts[currentCast()] ?? "已停用，请重选", event => menu(event, "参与者组合", {
+                    load: listLoader(options), selected: currentCast(),
+                    choose: item => save(this, { ...state(this), ...(!Object.hasOwn(casts, currentCast()) ? { fields: {}, random_mode: "manual" } : {}), cast: item.id, cast_selected: true })
+                }));
+            }
             setting(this, "random_mode", "模式选择", meta.mode_labels);
             if (isCharacter) characterControls(this, meta);
             else {

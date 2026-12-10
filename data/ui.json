@@ -579,5 +579,107 @@
         "visual_effect"
       ]
     }
+  ],
+  "nsfw": [
+    {
+      "fields": [
+        "nsfw_v2_action"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_position"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_hand"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_leg"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_mouth"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_role"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_rhythm"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_toy"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_wear"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_state"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_dress_action"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_chest"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_lower_body"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_surface"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_expression"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_response"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_fluid"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_setting"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_camera"
+      ]
+    },
+    {
+      "fields": [
+        "nsfw_v2_effect"
+      ]
+    }
   ]
 }

@@ -1,0 +1,3859 @@
+{
+  "qualifiers": {
+    "female": [
+      "女性",
+      "女版",
+      "雌性",
+      "（女）",
+      "女鲁弗莱",
+      "女主角"
+    ],
+    "male": [
+      "男性",
+      "男版",
+      "雄性",
+      "（男）",
+      "男主角"
+    ],
+    "female_version": [
+      "女性版"
+    ],
+    "male_version": [
+      "男性版"
+    ],
+    "young": [
+      "幼年",
+      "年幼",
+      "小时候"
+    ],
+    "child": [
+      "幼年",
+      "儿童",
+      "孩童"
+    ],
+    "adult": [
+      "成年"
+    ],
+    "old_design": [
+      "旧设",
+      "旧版设计"
+    ],
+    "first_ascension": [
+      "第一再临",
+      "一破"
+    ],
+    "second_ascension": [
+      "第二再临",
+      "二破"
+    ],
+    "third_ascension": [
+      "第三再临",
+      "三破"
+    ],
+    "final_ascension": [
+      "最终再临",
+      "满破"
+    ],
+    "swimsuit": [
+      "泳装"
+    ],
+    "swimsuit_mode": [
+      "泳装"
+    ],
+    "summer_casual": [
+      "夏季便服"
+    ],
+    "summer": [
+      "夏日",
+      "夏季",
+      "夏装"
+    ],
+    "halloween": [
+      "万圣节"
+    ],
+    "christmas": [
+      "圣诞"
+    ],
+    "valentine": [
+      "情人节"
+    ],
+    "wedding": [
+      "婚纱",
+      "婚礼"
+    ],
+    "casual": [
+      "便服",
+      "休闲服"
+    ],
+    "loungewear": [
+      "居家服",
+      "家居服"
+    ],
+    "maid": [
+      "女仆"
+    ],
+    "bunny": [
+      "兔女郎"
+    ],
+    "bunny_girl": [
+      "兔女郎"
+    ],
+    "default": [
+      "默认"
+    ],
+    "school_uniform": [
+      "校服"
+    ],
+    "kimono": [
+      "和服"
+    ],
+    "1st_costume": [
+      "第一套服装",
+      "第1套服装",
+      "第一套服饰",
+      "第1套服饰"
+    ],
+    "2nd_costume": [
+      "第二套服装",
+      "第2套服装",
+      "第二套服饰",
+      "第2套服饰"
+    ],
+    "3rd_costume": [
+      "第三套服装",
+      "第3套服装",
+      "第三套服饰",
+      "第3套服饰"
+    ],
+    "4th_costume": [
+      "第四套服装",
+      "第4套服装",
+      "第四套服饰",
+      "第4套服饰"
+    ],
+    "5th_costume": [
+      "第五套服装",
+      "第5套服装",
+      "第五套服饰",
+      "第5套服饰"
+    ],
+    "6th_costume": [
+      "第六套服装",
+      "第6套服装",
+      "第六套服饰",
+      "第6套服饰"
+    ],
+    "saber": [
+      "剑士",
+      "Saber"
+    ],
+    "archer": [
+      "弓兵",
+      "Archer"
+    ],
+    "lancer": [
+      "枪兵",
+      "Lancer"
+    ],
+    "rider": [
+      "骑兵",
+      "Rider"
+    ],
+    "caster": [
+      "术士",
+      "Caster"
+    ],
+    "assassin": [
+      "暗杀者",
+      "Assassin"
+    ],
+    "berserker": [
+      "狂战士",
+      "Berserker"
+    ],
+    "ruler": [
+      "裁定者",
+      "Ruler"
+    ],
+    "foreigner": [
+      "降临者",
+      "Foreigner"
+    ],
+    "avenger": [
+      "复仇者",
+      "Avenger"
+    ],
+    "mooncancer": [
+      "月之癌",
+      "MoonCancer"
+    ],
+    "pretender": [
+      "伪装者",
+      "Pretender"
+    ],
+    "alter": [
+      "Alter",
+      "黑化"
+    ],
+    "fairy_knight": [
+      "妖精骑士"
+    ],
+    "mod3": [
+      "心智升级3",
+      "心智升级III",
+      "MOD3"
+    ],
+    "c108_swimsuit": [
+      "C108泳装"
+    ],
+    "summer_c102": [
+      "C102泳装"
+    ],
+    "swimsuit_rider": [
+      "泳装Rider",
+      "泳装骑阶",
+      "泳装骑兵",
+      "泳装rider"
+    ],
+    "swimsuit_archer": [
+      "泳装Archer",
+      "泳装弓兵",
+      "泳装弓阶",
+      "泳装archer"
+    ],
+    "swimsuit_lancer": [
+      "泳装Lancer",
+      "泳装枪兵",
+      "泳装枪阶",
+      "泳装lancer"
+    ],
+    "swimsuit_saber": [
+      "泳装Saber",
+      "泳装剑兵",
+      "泳装剑阶",
+      "泳装saber",
+      "泳装剑士"
+    ],
+    "swimsuit_caster": [
+      "泳装Caster",
+      "泳装术阶",
+      "泳装术士",
+      "泳装caster"
+    ],
+    "swimsuit_berserker": [
+      "泳装Berserker",
+      "泳装狂战士",
+      "泳装狂阶",
+      "泳装berserker"
+    ],
+    "swimsuit_mooncancer": [
+      "泳装Mooncancer",
+      "泳装月之癌",
+      "泳装mooncancer"
+    ],
+    "swimsuit_pretender": [
+      "泳装Pretender",
+      "泳装伪装者",
+      "泳装pretender"
+    ],
+    "swimsuit_assassin": [
+      "泳装Assassin",
+      "泳装暗匿者",
+      "泳装暗杀者",
+      "泳装杀阶",
+      "泳装assassin"
+    ],
+    "swimsuit_ruler": [
+      "泳装Ruler",
+      "泳装裁定者",
+      "泳装裁阶",
+      "泳装ruler"
+    ],
+    "swimsuit_foreigner": [
+      "泳装Foreigner",
+      "泳装降临者",
+      "泳装foreigner"
+    ],
+    "alter_swimsuit_rider": [
+      "Alter泳装Rider"
+    ],
+    "persona": [
+      "人格"
+    ],
+    "doll": [
+      "人偶",
+      "玩偶"
+    ],
+    "costume": [
+      "演出服",
+      "服装"
+    ],
+    "new_year": [
+      "新年",
+      "正月"
+    ],
+    "character": [
+      "角色"
+    ],
+    "stand": [
+      "替身"
+    ],
+    "human": [
+      "人类版",
+      "人类形态",
+      "人类"
+    ],
+    "retrofit": [
+      "改造",
+      "·改"
+    ],
+    "sygna_suit": [
+      "美极套装",
+      "搭档训练家装束"
+    ],
+    "racehorse": [
+      "赛马"
+    ],
+    "cat": [
+      "猫"
+    ],
+    "dog": [
+      "狗"
+    ],
+    "bird": [
+      "鸟形态",
+      "鸟"
+    ],
+    "mythology": [
+      "神话"
+    ],
+    "mecha": [
+      "机甲"
+    ],
+    "mobile_suit": [
+      "机动战士"
+    ],
+    "elite_ii": [
+      "精英二",
+      "精二"
+    ],
+    "elite_i": [
+      "精英一",
+      "精一"
+    ],
+    "winter": [
+      "冬季",
+      "冬装"
+    ],
+    "spring": [
+      "春季装",
+      "春装",
+      "春之白翼"
+    ],
+    "autumn": [
+      "秋装",
+      "秋季"
+    ],
+    "champion": [
+      "冠军"
+    ],
+    "dress": [
+      "礼服"
+    ],
+    "yukata": [
+      "浴衣"
+    ],
+    "timeskip": [
+      "长大后",
+      "成年后"
+    ],
+    "real": [
+      "现实"
+    ],
+    "muse": [
+      "μ兵装",
+      "μ兵裝"
+    ],
+    "magical_girl": [
+      "魔法少女形态",
+      "魔法少女"
+    ],
+    "normal": [
+      "通常形态",
+      "普通形态"
+    ],
+    "special_costume": [
+      "特别服装",
+      "特殊服装"
+    ],
+    "formal_dress": [
+      "英灵正装",
+      "正装"
+    ],
+    "festival_outfit": [
+      "英灵祭装",
+      "祭装"
+    ],
+    "traveling_outfit": [
+      "英灵旅装",
+      "旅装"
+    ],
+    "personification": [
+      "拟人化"
+    ],
+    "pajamas": [
+      "睡衣"
+    ],
+    "ninja": [
+      "忍者"
+    ],
+    "resplendent": [
+      "神装"
+    ],
+    "jirai_kei": [
+      "地雷系"
+    ],
+    "lawson": [
+      "罗森"
+    ],
+    "track": [
+      "体操服",
+      "运动服"
+    ],
+    "street": [
+      "街头服饰",
+      "街头装"
+    ],
+    "vtuber": [
+      "虚拟主播",
+      "VTuber"
+    ],
+    "utaite": [
+      "唱见"
+    ],
+    "summer_flowers": [
+      "夏日花",
+      "夏卉"
+    ],
+    "school": [
+      "学校",
+      "学园"
+    ],
+    "idol": [
+      "偶像"
+    ],
+    "cheerleader": [
+      "啦啦队",
+      "拉拉队"
+    ],
+    "cheer": [
+      "应援",
+      "啦啦队"
+    ],
+    "santa": [
+      "圣诞"
+    ],
+    "valentine_mode": [
+      "情人节"
+    ],
+    "wedding_dress": [
+      "婚纱"
+    ],
+    "bride": [
+      "新娘"
+    ],
+    "princess": [
+      "公主"
+    ],
+    "prince": [
+      "王子"
+    ],
+    "gothic": [
+      "哥特"
+    ],
+    "gothic_lolita": [
+      "哥特洛丽塔",
+      "哥特萝莉"
+    ],
+    "lolita": [
+      "洛丽塔"
+    ],
+    "uniform": [
+      "制服"
+    ],
+    "maid_uniform": [
+      "女仆装"
+    ],
+    "nurse": [
+      "护士"
+    ],
+    "police": [
+      "警察"
+    ],
+    "winter_uniform": [
+      "冬季制服",
+      "冬服"
+    ],
+    "summer_uniform": [
+      "夏季制服",
+      "夏服"
+    ],
+    "baseball": [
+      "棒球"
+    ],
+    "tennis": [
+      "网球"
+    ],
+    "swimming": [
+      "泳装",
+      "游泳"
+    ],
+    "default_costume": [
+      "默认服装"
+    ],
+    "new_costume": [
+      "新服装"
+    ],
+    "original": [
+      "原版",
+      "原创"
+    ],
+    "original_design": [
+      "原始设计",
+      "原设"
+    ],
+    "red": [
+      "红色",
+      "红队"
+    ],
+    "blue": [
+      "蓝色",
+      "蓝队"
+    ],
+    "black": [
+      "黑色"
+    ],
+    "white": [
+      "白色"
+    ],
+    "gold": [
+      "金色"
+    ],
+    "silver": [
+      "银色"
+    ],
+    "high_school": [
+      "高中"
+    ],
+    "middle_school": [
+      "初中"
+    ],
+    "childhood": [
+      "幼年",
+      "童年"
+    ],
+    "baby": [
+      "婴儿"
+    ],
+    "chibi": [
+      "Q版"
+    ],
+    "robot": [
+      "机器人"
+    ],
+    "android": [
+      "仿生人"
+    ],
+    "ghost": [
+      "幽灵"
+    ],
+    "spirit": [
+      "灵体"
+    ],
+    "demon": [
+      "恶魔"
+    ],
+    "angel": [
+      "天使"
+    ],
+    "awakened": [
+      "觉醒"
+    ],
+    "battle": [
+      "战斗"
+    ],
+    "battle_suit": [
+      "战斗服"
+    ],
+    "anniversary": [
+      "周年",
+      "周年纪念"
+    ],
+    "birthday": [
+      "生日"
+    ],
+    "christmas_mode": [
+      "圣诞"
+    ],
+    "swimsuit_avenger": [
+      "泳装复仇者",
+      "泳装Avenger",
+      "泳装仇阶",
+      "泳装avenger"
+    ],
+    "7th_costume": [
+      "第七套服装",
+      "第7套服装",
+      "第七套服饰",
+      "第7套服饰"
+    ],
+    "8th_costume": [
+      "第八套服装",
+      "第8套服装",
+      "第八套服饰",
+      "第8套服饰"
+    ],
+    "9th_costume": [
+      "第九套服装",
+      "第9套服装",
+      "第九套服饰",
+      "第9套服饰"
+    ],
+    "10th_costume": [
+      "第十套服装",
+      "第10套服装",
+      "第十套服饰",
+      "第10套服饰"
+    ],
+    "11th_costume": [
+      "第十一套服装",
+      "第11套服装",
+      "第十一套服饰",
+      "第11套服饰"
+    ],
+    "12th_costume": [
+      "第十二套服装",
+      "第12套服装",
+      "第十二套服饰",
+      "第12套服饰"
+    ],
+    "summer_flower": [
+      "夏卉"
+    ],
+    "holonatsu_paradise": [
+      "holo夏日乐园"
+    ],
+    "sao-alo": [
+      "ALO精灵"
+    ],
+    "kujibikido_swimsuit": [
+      "抽赏堂泳装"
+    ],
+    "kancolle": [
+      "舰Colle",
+      "舰娘",
+      "舰队Collection",
+      "舰队收藏"
+    ],
+    "streetwear": [
+      "街头服饰",
+      "街头装"
+    ],
+    "saury_festival": [
+      "秋刀鱼祭典"
+    ],
+    "racing": [
+      "比赛服",
+      "竞赛服",
+      "竞速"
+    ],
+    "future": [
+      "未来"
+    ],
+    "celebratory_attire": [
+      "庆祝装束",
+      "英灵庆装"
+    ],
+    "mitsukoshi": [
+      "三越联动",
+      "三越"
+    ],
+    "band": [
+      "乐队"
+    ],
+    "headspace": [
+      "梦境"
+    ],
+    "faraway": [
+      "现实"
+    ],
+    "swimsuit_ver.": [
+      "泳装"
+    ],
+    "voice_actor": [
+      "声优"
+    ],
+    "camp": [
+      "野营",
+      "露营"
+    ],
+    "party_dress": [
+      "礼服",
+      "派对礼服"
+    ],
+    "sekaiju": [
+      "世界树迷宫"
+    ],
+    "blue_archive": [
+      "碧蓝档案",
+      "蔚蓝档案"
+    ],
+    "fire_emblem": [
+      "圣火降魔录",
+      "火焰之纹章",
+      "火焰纹章"
+    ],
+    "playboy_bunny": [
+      "兔女郎"
+    ],
+    "danmachi": [
+      "在地下城寻求邂逅是否搞错了什么",
+      "地错"
+    ],
+    "madoka_magica": [
+      "魔法少女小圆"
+    ],
+    "gurren_lagann": [
+      "天元突破 红莲螺岩",
+      "天元突破红莲螺岩"
+    ],
+    "futari_wa_precure": [
+      "光之美少女"
+    ],
+    "precure": [
+      "光之美少女"
+    ],
+    "sailor_moon": [
+      "美少女战士"
+    ],
+    "suite_precure": [
+      "Suite光之美少女"
+    ],
+    "tokoyami_towa": [
+      "常暗永远"
+    ],
+    "mario": [
+      "马力欧",
+      "马里奥"
+    ],
+    "ff1": [
+      "最终幻想",
+      "最终幻想1"
+    ],
+    "magician": [
+      "魔术师"
+    ],
+    "hoodie": [
+      "连帽衫"
+    ],
+    "kirby": [
+      "卡比",
+      "星之卡比"
+    ],
+    "sleepwear": [
+      "睡衣"
+    ],
+    "sakura_miko": [
+      "樱巫女"
+    ],
+    "shirakami_fubuki": [
+      "狐狸",
+      "白上吹雪"
+    ],
+    "heartcatch_precure!": [
+      "HeartCatch_光之美少女！",
+      "HeartCatch光之美少女",
+      "Heartcatch光之美少女"
+    ],
+    "housamo": [
+      "东京放课后",
+      "东京放课后召唤师"
+    ],
+    "shishiro_botan": [
+      "牡丹",
+      "狮白牡丹"
+    ],
+    "mori_calliope": [
+      "森美声",
+      "死神"
+    ],
+    "la+_darknesss": [
+      "拉普拉斯·暗黑"
+    ],
+    "smile_precure!": [
+      "Smile_光之美少女！",
+      "Smile光之美少女",
+      "Smile光之美少女!",
+      "微笑光之美少女"
+    ],
+    "final_fight": [
+      "快打旋风"
+    ],
+    "nekomata_okayu": [
+      "猫又小粥"
+    ],
+    "inugami_korone": [
+      "戌神沁音"
+    ],
+    "melty_blood": [
+      "月姬格斗"
+    ],
+    "baldur's_gate_3": [
+      "博德之门3"
+    ],
+    "race_queen": [
+      "赛车女郎"
+    ],
+    "shingeki_no_bahamut": [
+      "神击的巴哈姆特"
+    ],
+    "nte": [
+      "异环"
+    ],
+    "takanashi_kiara": [
+      "小鸟游琪亚拉"
+    ],
+    "futagohime": [
+      "不可思议星球的双胞胎公主",
+      "双子星公主"
+    ],
+    "miles_morales": [
+      "迈尔斯·莫拉莱斯"
+    ],
+    "akai_haato": [
+      "赤井心"
+    ],
+    "oshiro_project": [
+      "御城计划",
+      "御城计划:RE"
+    ],
+    "red_dress": [
+      "红色连衣裙"
+    ],
+    "keroro": [
+      "KERORO军曹",
+      "Keroro军曹"
+    ],
+    "nun": [
+      "修女"
+    ],
+    "omaru_polka": [
+      "尾丸波尔卡"
+    ],
+    "fallen_angel": [
+      "堕天使"
+    ],
+    "ookami_mio": [
+      "大神澪"
+    ],
+    "castlevania": [
+      "恶魔城"
+    ],
+    "battleship": [
+      "战列舰"
+    ],
+    "kenjaku": [
+      "羂索"
+    ],
+    "statue": [
+      "雕像"
+    ],
+    "gyaru": [
+      "辣妹"
+    ],
+    "amane_kanata": [
+      "天音彼方"
+    ],
+    "scott_pilgrim": [
+      "歪小子斯科特"
+    ],
+    "silent_hill": [
+      "寂静岭"
+    ],
+    "moon": [
+      "月亮"
+    ],
+    "gundam_build_divers_re:rise": [
+      "高达创形者 再起",
+      "高达创形者Re:RISE"
+    ],
+    "hospital_gown": [
+      "病号服"
+    ],
+    "oozora_subaru": [
+      "大空昴",
+      "鸭子"
+    ],
+    "prisoner": [
+      "囚犯"
+    ],
+    "teacher": [
+      "教师"
+    ],
+    "kohinata_miku": [
+      "小日向未来",
+      "未来"
+    ],
+    "old": [
+      "年长"
+    ],
+    "chaldea_uniform": [
+      "迦勒底制服"
+    ],
+    "bikini": [
+      "比基尼"
+    ],
+    "suit": [
+      "西装"
+    ],
+    "disguise": [
+      "伪装"
+    ],
+    "paladin": [
+      "圣骑士"
+    ],
+    "qipao": [
+      "旗袍"
+    ],
+    "hoshirube_sho": [
+      "星导翔"
+    ],
+    "magipoka": [
+      "炼金3级魔法Pokan"
+    ],
+    "animated": [
+      "动画"
+    ],
+    "ebihara_beniko": [
+      "海老原红子"
+    ],
+    "lab_coat": [
+      "白大褂"
+    ],
+    "nerissa_ravencroft": [
+      "乌鸦"
+    ],
+    "crow": [
+      "乌鸦"
+    ],
+    "pokemon_pokopia": [
+      "宝可梦 Pokopia",
+      "宝可梦_Pokopia"
+    ],
+    "midnight_bliss": [
+      "午夜极乐"
+    ],
+    "red_flower": [
+      "红花"
+    ],
+    "kaju_4": [
+      "怪兽8号"
+    ],
+    "nii_manabu": [
+      "仁井学"
+    ],
+    "prism": [
+      "棱镜"
+    ],
+    "demon_(monster_girl_encyclopedia)": [
+      "恶魔"
+    ],
+    "devil_(monster_girl_encyclopedia)": [
+      "恶魔"
+    ],
+    "the_last_of_us": [
+      "最后生还者"
+    ],
+    "snail": [
+      "蜗牛"
+    ],
+    "femme_fatale": [
+      "蛇蝎美人"
+    ],
+    "demon_form": [
+      "恶魔形态"
+    ],
+    "skeledirge": [
+      "骨纹巨声鳄"
+    ],
+    "takane_lui": [
+      "鹰岭露依"
+    ],
+    "ranger": [
+      "游侠"
+    ],
+    "imp": [
+      "小恶魔"
+    ],
+    "prisma_illya": [
+      "魔法少女伊莉雅"
+    ],
+    "hawaii": [
+      "夏威夷"
+    ],
+    "natsukaze_shigure": [
+      "夏风时雨"
+    ],
+    "zhuge_liang": [
+      "诸葛亮"
+    ],
+    "aokumo_rin": [
+      "青云凛"
+    ],
+    "school_days": [
+      "日在校园"
+    ],
+    "oktoberfest": [
+      "慕尼黑啤酒节"
+    ],
+    "igarashi_rika": [
+      "五十岚梨花"
+    ],
+    "pomu_rainpuff": [
+      "波姆·雨泡"
+    ],
+    "komainu": [
+      "狛犬"
+    ],
+    "thief": [
+      "盗贼"
+    ],
+    "hyakkano": [
+      "超超超超超喜欢你的100个女朋友"
+    ],
+    "horizon": [
+      "地平线"
+    ],
+    "carol_danvers": [
+      "卡罗尔·丹弗斯"
+    ],
+    "chat_noir": [
+      "黑猫"
+    ],
+    "kotobukiya_bishoujo": [
+      "寿屋美少女系列"
+    ],
+    "sakamata_chloe": [
+      "沙花叉克萝耶",
+      "虎鲸"
+    ],
+    "amamiya_kokoro": [
+      "天宫心"
+    ],
+    "igarashi_kyouhei": [
+      "五十岚恭平"
+    ],
+    "hyakka_ryouran": [
+      "百花缭乱 武士少女"
+    ],
+    "apple": [
+      "苹果"
+    ],
+    "fairy": [
+      "妖精"
+    ],
+    "scooby-doo": [
+      "史酷比"
+    ],
+    "white_rose": [
+      "白玫瑰"
+    ],
+    "sasebo": [
+      "佐世保"
+    ],
+    "neet_kunoichi": [
+      "和NEET宅女忍者不知为何开始同居了"
+    ],
+    "ayanami_rei": [
+      "丽",
+      "绫波丽"
+    ],
+    "black_mamba": [
+      "黑曼巴"
+    ],
+    "silhouette": [
+      "剪影"
+    ],
+    "tomato": [
+      "番茄"
+    ],
+    "tea_party": [
+      "茶会"
+    ],
+    "fresh_precure!": [
+      "Fresh光之美少女",
+      "Fresh光之美少女！"
+    ],
+    "sportswear": [
+      "运动服"
+    ],
+    "jiangshi": [
+      "僵尸"
+    ],
+    "kamala_khan": [
+      "卡玛拉·克汗"
+    ],
+    "dress_of_heaven": [
+      "天之衣"
+    ],
+    "nier_reincarnation": [
+      "尼尔：转生",
+      "尼尔：重生"
+    ],
+    "wrap_skirt": [
+      "裹裙"
+    ],
+    "puchirisu": [
+      "帕奇利兹"
+    ],
+    "pretty_series": [
+      "美妙系列"
+    ],
+    "nagatoro": [
+      "长瀞同学"
+    ],
+    "ishigami_nozomi": [
+      "石神望"
+    ],
+    "tapir": [
+      "貘"
+    ],
+    "fire_emblem:_genealogy_of_the_holy_war": [
+      "火焰之纹章 圣战之系谱",
+      "火焰之纹章：圣战之系谱"
+    ],
+    "juukyuu": [
+      "十九"
+    ],
+    "yamanasi_mikage": [
+      "山梨御影"
+    ],
+    "knight": [
+      "骑士"
+    ],
+    "magical_boy": [
+      "魔法少年"
+    ],
+    "waitress": [
+      "女服务生"
+    ],
+    "shadowverse:_worlds_beyond": [
+      "影之诗：超越世界"
+    ],
+    "aoi_tori": [
+      "青鸟"
+    ],
+    "festival_jinbei": [
+      "祭典甚平"
+    ],
+    "blue_ogre": [
+      "青鬼"
+    ],
+    "harem": [
+      "后宫"
+    ],
+    "murakami_suigun": [
+      "村上水军"
+    ],
+    "chimera": [
+      "奇美拉"
+    ],
+    "dragon": [
+      "龙"
+    ],
+    "dragon_(monster_girl_encyclopedia)": [
+      "龙"
+    ],
+    "ryuu_(monster_girl_encyclopedia)": [
+      "龙"
+    ],
+    "f-kare": [
+      "召唤勇者与F系男友"
+    ],
+    "feast": [
+      "盛宴"
+    ],
+    "black_star": [
+      "黑星"
+    ],
+    "ikeuchi_tanuma": [
+      "池内たぬま"
+    ],
+    "osomatsu-kun": [
+      "阿松"
+    ],
+    "white_rabbit": [
+      "白兔"
+    ],
+    "maizuru": [
+      "舞鹤"
+    ],
+    "pokemon_oras": [
+      "宝可梦_欧米伽红宝石/阿尔法蓝宝石"
+    ],
+    "mafia": [
+      "黑手党"
+    ],
+    "zan_nekotama": [
+      "斩猫玉"
+    ],
+    "girlfriend_(kari)": [
+      "临时女友",
+      "女友伴身边"
+    ],
+    "ishikawa_prefectural_library": [
+      "石川县立图书馆"
+    ],
+    "duel_masters_play's": [
+      "决斗大师Play's",
+      "决斗大师_PLAY'S"
+    ],
+    "miner": [
+      "矿工"
+    ],
+    "yozora_mel": [
+      "夜空梅露"
+    ],
+    "prison_clothes": [
+      "囚服"
+    ],
+    "av-98_ingram": [
+      "AV-98 英格拉姆"
+    ],
+    "owl": [
+      "猫头鹰"
+    ],
+    "suou_patra": [
+      "周防帕特拉"
+    ],
+    "ichijou_ririka": [
+      "一条莉莉华"
+    ],
+    "red_lightning": [
+      "红色闪电"
+    ],
+    "kuroinu": [
+      "黑犬"
+    ],
+    "aurora": [
+      "极光"
+    ],
+    "ballerina": [
+      "芭蕾舞者"
+    ],
+    "setsubun": [
+      "节分"
+    ],
+    "blue_flower": [
+      "蓝花"
+    ],
+    "elf": [
+      "精灵"
+    ],
+    "white_queen": [
+      "白皇后"
+    ],
+    "monmusu_td": [
+      "魔物娘TD"
+    ],
+    "miko": [
+      "巫女"
+    ],
+    "nihilego": [
+      "虚吾伊德"
+    ],
+    "lily_of_the_valley": [
+      "铃兰"
+    ],
+    "kawakami_rokkaku": [
+      "川上六角"
+    ],
+    "hakui_koyori": [
+      "博衣小夜璃"
+    ],
+    "steampunk": [
+      "蒸汽朋克"
+    ],
+    "formalcraft": [
+      "元素转换"
+    ],
+    "andou_you": [
+      "安藤阳"
+    ],
+    "niizuki_(azur_lane)": [
+      "新月"
+    ],
+    "new_moon": [
+      "新月"
+    ],
+    "crescent_(azur_lane)": [
+      "新月"
+    ],
+    "you_niao": [
+      "幼鸟"
+    ],
+    "mid-autumn_festival": [
+      "中秋节"
+    ],
+    "doko_demo_issyo": [
+      "随身玩伴"
+    ],
+    "lace_dress": [
+      "蕾丝裙"
+    ],
+    "haiiro_teien": [
+      "灰色庭园"
+    ],
+    "kappa": [
+      "河童"
+    ],
+    "jane_foster": [
+      "简·福斯特"
+    ],
+    "hinamatsuri": [
+      "女儿节"
+    ],
+    "muramasa_mikado": [
+      "村正帝"
+    ],
+    "scarf": [
+      "围巾"
+    ],
+    "shichigatsu": [
+      "七月"
+    ],
+    "gavis_bettel": [
+      "加维斯·贝特尔"
+    ],
+    "godzilla": [
+      "哥斯拉"
+    ],
+    "garo": [
+      "牙狼"
+    ],
+    "kusanagi_tonbo": [
+      "草薙蜻蛉"
+    ],
+    "sweet_home": [
+      "甜蜜之家"
+    ],
+    "gore_magala": [
+      "黑蚀龙"
+    ],
+    "kamen_rider_geats": [
+      "假面骑士Geats"
+    ],
+    "mochizuki_shiina": [
+      "望月椎名"
+    ],
+    "swan_lake": [
+      "天鹅湖"
+    ],
+    "bodyguard": [
+      "保镖"
+    ],
+    "houshou_marine": [
+      "宝钟玛琳",
+      "船长"
+    ],
+    "kise_itsuki": [
+      "木濑树"
+    ],
+    "onimai": [
+      "别当欧尼酱了"
+    ],
+    "hyaku_ae_mon": [
+      "百阿蒙"
+    ],
+    "assassin's_creed": [
+      "刺客信条"
+    ],
+    "sunflower": [
+      "向日葵"
+    ],
+    "cafe": [
+      "咖啡馆"
+    ],
+    "kamen_rider_zi-o": [
+      "假面骑士Zi-O",
+      "假面骑士时王"
+    ],
+    "valis": [
+      "梦幻战士"
+    ],
+    "blue_moon": [
+      "蓝月"
+    ],
+    "bear": [
+      "熊"
+    ],
+    "40hara": [
+      "40原"
+    ],
+    "titanfall": [
+      "泰坦陨落"
+    ],
+    "mankai_kaika": [
+      "满开开花"
+    ],
+    "halo": [
+      "光环"
+    ],
+    "suzutarou_gunsou": [
+      "铃太郎军曹"
+    ],
+    "chitosezaka_suzu": [
+      "千岁坂铃"
+    ],
+    "konosuba": [
+      "为美好的世界献上祝福！"
+    ],
+    "mitsuba_minoru": [
+      "三叶实"
+    ],
+    "cotton_candy": [
+      "棉花糖"
+    ],
+    "possessed": [
+      "附身"
+    ],
+    "yokosuka": [
+      "横须贺"
+    ],
+    "mikaze_oto": [
+      "御风音"
+    ],
+    "white_flower": [
+      "白花"
+    ],
+    "spider-punk": [
+      "蜘蛛朋克"
+    ],
+    "sinohira_rin": [
+      "筱平凛"
+    ],
+    "sunaba_suzume": [
+      "砂场雀"
+    ],
+    "yume_no_owari": [
+      "梦之终结"
+    ],
+    "rakurakutei_ramen": [
+      "乐乐亭拉面"
+    ],
+    "groom": [
+      "新郎"
+    ],
+    "zeiram": [
+      "杰拉姆"
+    ],
+    "coat": [
+      "大衣"
+    ],
+    "kamen_rider_zeztz": [
+      "假面骑士Zeztz"
+    ],
+    "sweet_devil": [
+      "甜蜜恶魔"
+    ],
+    "japan": [
+      "日本"
+    ],
+    "azuchi_momo": [
+      "安土桃"
+    ],
+    "usada_pekora": [
+      "兔田佩克拉"
+    ],
+    "morikura_en": [
+      "森仓圆"
+    ],
+    "hammer_of_justice": [
+      "正义之锤"
+    ],
+    "himemori_luna": [
+      "姬森璐娜"
+    ],
+    "frog": [
+      "青蛙"
+    ],
+    "ruler_(fate/apocrypha)": [
+      "圣女贞德"
+    ],
+    "jeanne_d'arc_(fate/apocrypha)": [
+      "圣女贞德"
+    ],
+    "wraith_(apex_legends)": [
+      "恶灵"
+    ],
+    "void_prowler_wraith": [
+      "恶灵"
+    ],
+    "yakumo_beni": [
+      "八云红"
+    ],
+    "orca": [
+      "虎鲸"
+    ],
+    "pacific": [
+      "太平洋"
+    ],
+    "kamen_rider_revice": [
+      "假面骑士Revice"
+    ],
+    "photographer": [
+      "摄影师"
+    ],
+    "kitagawa_suigetsu": [
+      "北川水月"
+    ],
+    "jersey_maid": [
+      "运动衫女仆装"
+    ],
+    "minato_aqua": [
+      "凑阿库娅"
+    ],
+    "angel_tear": [
+      "天使之泪"
+    ],
+    "fashion": [
+      "时尚"
+    ],
+    "ezaki_bisuko": [
+      "江崎びす子"
+    ],
+    "kato_takuji": [
+      "加藤拓贰"
+    ],
+    "warabi_mochi_(w4rabimochi)": [
+      "蕨饼"
+    ],
+    "kuromiya": [
+      "黑宫"
+    ],
+    "dark_cloud": [
+      "乌云"
+    ],
+    "mascot": [
+      "吉祥物"
+    ],
+    "tsunomon": [
+      "独角兽"
+    ],
+    "unimon": [
+      "独角兽"
+    ],
+    "unicorn": [
+      "独角兽"
+    ],
+    "senri_gan": [
+      "千里眼"
+    ],
+    "poet": [
+      "诗人"
+    ],
+    "koucha_rakkyo": [
+      "红茶辣韭"
+    ],
+    "kase_daiki": [
+      "加濑大辉"
+    ],
+    "chicken": [
+      "鸡"
+    ],
+    "7th_dragon_iii": [
+      "第七龙神III"
+    ],
+    "onono_imoko": [
+      "小野妹子"
+    ],
+    "enkyo_yuuichirou": [
+      "远居雄一郎"
+    ],
+    "kagawa_yuusaku": [
+      "香川悠作"
+    ],
+    "mizuhara_yuu": [
+      "水原优"
+    ],
+    "yamabiko": [
+      "山彦"
+    ],
+    "dog_girl": [
+      "犬娘"
+    ],
+    "pilot": [
+      "驾驶员"
+    ],
+    "pegasus": [
+      "天马"
+    ],
+    "kotatsu-mazoku": [
+      "炬燵魔族"
+    ],
+    "donkey": [
+      "驴"
+    ],
+    "misaki_nonaka": [
+      "野中美咲"
+    ],
+    "toosaka_asagi": [
+      "远坂あさぎ"
+    ],
+    "striped_bikini": [
+      "条纹比基尼"
+    ],
+    "madagascar": [
+      "马达加斯加"
+    ],
+    "reincarnation": [
+      "转生"
+    ],
+    "yasuda_genshou": [
+      "安田现象"
+    ],
+    "rabbit": [
+      "兔子"
+    ],
+    "amano_pikamee": [
+      "天野Pikamee"
+    ],
+    "peahen": [
+      "雌孔雀"
+    ],
+    "akatsuki_usagi": [
+      "晓兔"
+    ],
+    "pokemon_dppt": [
+      "宝可梦_钻石/珍珠/白金"
+    ],
+    "iroha_(iroha_matsurika)": [
+      "彩叶"
+    ],
+    "gaogaigar": [
+      "勇者王"
+    ],
+    "hyakumonogatari": [
+      "百物语"
+    ],
+    "alchemist": [
+      "炼金术士"
+    ],
+    "sundress": [
+      "夏日连衣裙"
+    ],
+    "jerboa": [
+      "跳鼠"
+    ],
+    "fujima_takuya": [
+      "藤真拓哉"
+    ],
+    "white_cat": [
+      "白猫"
+    ],
+    "kamen_rider_wizard": [
+      "假面骑士Wizard"
+    ],
+    "phantom_thief": [
+      "怪盗"
+    ],
+    "sekiya_asami": [
+      "关谷麻美"
+    ],
+    "onesie": [
+      "连体睡衣"
+    ],
+    "amagi_shino": [
+      "天城志乃"
+    ],
+    "clow_card": [
+      "库洛牌"
+    ],
+    "kizuna_ai": [
+      "绊爱"
+    ],
+    "gargoyle": [
+      "石像鬼"
+    ],
+    "the_murder_of_sonic_the_hedgehog": [
+      "刺猬索尼克谋杀案",
+      "索尼克谋杀案"
+    ],
+    "kageyama_shien": [
+      "影山紫炎"
+    ],
+    "niliu_chahui": [
+      "逆流茶会"
+    ],
+    "kuro_yanagi": [
+      "黑柳"
+    ],
+    "takatou_sora": [
+      "高远空"
+    ],
+    "shinra-bansho": [
+      "森罗万象"
+    ],
+    "train_conductor": [
+      "列车长"
+    ],
+    "mikagura": [
+      "御神乐"
+    ],
+    "kanahei": [
+      "卡娜赫拉"
+    ],
+    "director": [
+      "导演"
+    ],
+    "kasugai_(de-tteiu)": [
+      "春日井"
+    ],
+    "aihara_akito": [
+      "相原秋人"
+    ],
+    "smell": [
+      "气味"
+    ],
+    "ichiyou_moka": [
+      "一叶モカ"
+    ],
+    "watermelon": [
+      "西瓜"
+    ],
+    "choujuu_gigaku": [
+      "鸟兽伎乐"
+    ],
+    "swimmer": [
+      "游泳者"
+    ],
+    "hitotsuki_nebura": [
+      "一月星云"
+    ],
+    "kishibe": [
+      "岸边"
+    ],
+    "kouda_suzu": [
+      "幸田铃"
+    ],
+    "fukuoka_katsumi": [
+      "福冈克己"
+    ],
+    "murayama_ryota": [
+      "村山龙大"
+    ],
+    "vampire": [
+      "吸血鬼"
+    ],
+    "grimoire": [
+      "魔导书"
+    ],
+    "ninomae_ina'nis": [
+      "一伊那尔栖"
+    ],
+    "rhodes_island_uniform": [
+      "罗德岛制服"
+    ],
+    "tanabe_kyou": [
+      "田边京"
+    ],
+    "kurusu_natsume": [
+      "来栖夏芽"
+    ],
+    "dwarf": [
+      "矮人"
+    ],
+    "suihei_sen": [
+      "水平线"
+    ],
+    "ameto_yuki": [
+      "雨音雪"
+    ],
+    "kagemusha": [
+      "影武者"
+    ],
+    "hitodama": [
+      "人魂"
+    ],
+    "bedtime_story": [
+      "睡前故事"
+    ],
+    "white_day": [
+      "白色情人节"
+    ],
+    "yoshiragi": [
+      "吉良木"
+    ],
+    "kuro_(kurojill)": [
+      "黑"
+    ],
+    "dangan_neko": [
+      "弹丸猫"
+    ],
+    "tanakeda": [
+      "田中君总是如此慵懒"
+    ],
+    "nozomi_tsubame": [
+      "望燕"
+    ],
+    "mercenary": [
+      "佣兵"
+    ],
+    "demondionysus": [
+      "恶魔狄俄尼索斯"
+    ],
+    "momosuzu_nene": [
+      "桃铃音音"
+    ],
+    "butterfly": [
+      "蝴蝶"
+    ],
+    "kakuno": [
+      "角野"
+    ],
+    "hazakura_hinata": [
+      "叶樱日向"
+    ],
+    "azuma_shino": [
+      "东志乃"
+    ],
+    "vacation": [
+      "度假"
+    ],
+    "mangaka": [
+      "漫画家"
+    ],
+    "lunar": [
+      "露娜系列"
+    ],
+    "bakeneko": [
+      "化猫"
+    ],
+    "sunafuki_tabito": [
+      "砂吹旅人"
+    ],
+    "menphina": [
+      "梅茵菲娜"
+    ],
+    "kamen_rider_fourze": [
+      "假面骑士Fourze"
+    ],
+    "nishiki_koi": [
+      "锦鲤"
+    ],
+    "polka_dot_bikini": [
+      "波点比基尼"
+    ],
+    "picnic": [
+      "野餐"
+    ],
+    "ice": [
+      "冰"
+    ],
+    "ringozaka_mariko": [
+      "林檎坂真理子"
+    ],
+    "sencha_bashira": [
+      "煎茶柱"
+    ],
+    "kamioka_shun'ya": [
+      "神冈俊也"
+    ],
+    "yamahara": [
+      "山原"
+    ],
+    "shirogane_noel": [
+      "白银诺艾尔"
+    ],
+    "mirai_hikari": [
+      "未来光"
+    ],
+    "ebisujima_misato": [
+      "惠比寿岛美里"
+    ],
+    "tomboy": [
+      "假小子"
+    ],
+    "suzuhira_hiro": [
+      "铃平广"
+    ],
+    "yukimoto_shuuji_(gurigura)": [
+      "雪本愁二"
+    ],
+    "yume_kawaii": [
+      "梦幻可爱"
+    ],
+    "detective": [
+      "侦探"
+    ],
+    "horse": [
+      "马"
+    ],
+    "skyrim": [
+      "上古卷轴5：天际"
+    ],
+    "visual_novel": [
+      "视觉小说"
+    ],
+    "nori_chazuke": [
+      "海苔茶渍"
+    ],
+    "hijiri_tsukasa": [
+      "圣司"
+    ],
+    "komeshiro_kasu": [
+      "米白粕"
+    ],
+    "daidai_ookami": [
+      "橙狼"
+    ],
+    "pucca": [
+      "中国娃娃"
+    ],
+    "shiro_yurine": [
+      "白百合"
+    ],
+    "the_dragon_knights": [
+      "龙骑士"
+    ],
+    "dragoon": [
+      "龙骑士"
+    ],
+    "sakuragi_ren": [
+      "樱木莲"
+    ],
+    "okkotsu_yuta": [
+      "乙骨忧太"
+    ],
+    "meme": [
+      "梗"
+    ],
+    "juneau_(warship_girls_r)": [
+      "朱诺"
+    ],
+    "juno_(warship_girls_r)": [
+      "朱诺"
+    ],
+    "battlecruiser": [
+      "战列巡洋舰"
+    ],
+    "nakiri_ayame": [
+      "百鬼绫目"
+    ],
+    "hokuro_ryuuseigun": [
+      "黑痣流星群"
+    ],
+    "wuming": [
+      "无名"
+    ],
+    "nanashi_mumei": [
+      "无名"
+    ],
+    "punk_girl_(pokemon)": [
+      "不良少女"
+    ],
+    "delinquent_(pokemon)": [
+      "不良少女"
+    ],
+    "arisaka_ako": [
+      "有坂亚子"
+    ],
+    "gundou_mirei": [
+      "郡道美玲"
+    ],
+    "fuurin": [
+      "风铃"
+    ],
+    "shiba_inu": [
+      "柴犬"
+    ],
+    "peach": [
+      "桃子"
+    ],
+    "pokemon_lgpe": [
+      "宝可梦_Let's_Go"
+    ],
+    "walkman": [
+      "随身听"
+    ],
+    "hanazora_satsuki": [
+      "花空五月"
+    ],
+    "kokoro_no_koibito": [
+      "心之恋人"
+    ],
+    "witch": [
+      "魔女"
+    ],
+    "crab": [
+      "螃蟹"
+    ],
+    "masquerade": [
+      "化装舞会"
+    ],
+    "beach": [
+      "海滩"
+    ],
+    "takayama_toshinori": [
+      "高山俊则"
+    ],
+    "tsukumo_sana": [
+      "九十九佐命"
+    ],
+    "kagarimachi_konatsu": [
+      "篝町小夏"
+    ],
+    "midori_(kancolle)": [
+      "绿"
+    ],
+    "fox": [
+      "狐狸"
+    ],
+    "mechanic": [
+      "机械师"
+    ],
+    "majikoi": [
+      "认真和我谈恋爱！"
+    ],
+    "pokemon_xy": [
+      "宝可梦_XY"
+    ],
+    "minstrel_(ragnarok_online)": [
+      "吟游诗人"
+    ],
+    "trouvere_(ragnarok_online)": [
+      "吟游诗人"
+    ],
+    "bard_(ragnarok_online)": [
+      "吟游诗人"
+    ],
+    "hikaru_na_pori-tan": [
+      "光"
+    ],
+    "light": [
+      "光"
+    ],
+    "nagano_rira": [
+      "长野莉拉"
+    ],
+    "ruins": [
+      "废墟"
+    ],
+    "casshern_sins": [
+      "再造人卡辛"
+    ],
+    "meteor": [
+      "流星"
+    ],
+    "pokemon_bw": [
+      "宝可梦_黑／白"
+    ],
+    "puppet": [
+      "木偶"
+    ],
+    "she-ra": [
+      "希瑞"
+    ],
+    "minamura_haruki": [
+      "皆村春树"
+    ],
+    "the_fury": [
+      "狂怒"
+    ],
+    "hakutaku": [
+      "白泽"
+    ],
+    "doge": [
+      "神烦狗"
+    ]
+  },
+  "series_aliases": {
+    "honkai_impact": "honkai_impact_3rd",
+    "league": "league_of_legends",
+    "pgr": "punishing:_gray_raven",
+    "sekaiju": "etrian_odyssey",
+    "girls'_frontline_2": "girls'_frontline_2:_exilium",
+    "p&d": "puzzle_&_dragons",
+    "tales": "tales_of_(series)",
+    "nikke": "goddess_of_victory:_nikke",
+    "neptunia": "neptune_(series)",
+    "zelda": "the_legend_of_zelda",
+    "nanoha": "lyrical_nanoha",
+    "fft": "final_fantasy_tactics",
+    "ff14": "final_fantasy_xiv",
+    "ff7": "final_fantasy_vii",
+    "ff9": "final_fantasy_ix",
+    "ff10": "final_fantasy_x",
+    "fft-0": "final_fantasy_type-0",
+    "psg": "panty_&_stocking_with_garterbelt",
+    "precure": "precure",
+    "housamo": "tokyo_afterschool_summoners",
+    "tawawa": "getsuyoubi_no_tawawa",
+    "pso2": "phantasy_star_online_2",
+    "madoka_magica": "mahou_shoujo_madoka_magica",
+    "brown_dust": "brown_dust",
+    "suzumiya_haruhi": "suzumiya_haruhi_no_yuuutsu",
+    "nte": "neverness_to_everness",
+    "umamusume": "umamusume",
+    "danshi_koukousei": "danshi_koukousei_no_nichijou",
+    "dq3": "dragon_quest_iii",
+    "dq4": "dragon_quest_iv",
+    "dq5": "dragon_quest_v",
+    "dq6": "dragon_quest_vi",
+    "dq7": "dragon_quest_vii",
+    "dq8": "dragon_quest_viii",
+    "dq9": "dragon_quest_ix",
+    "dq10": "dragon_quest_x",
+    "dq11": "dragon_quest_xi",
+    "dqb2": "dragon_quest_builders_2",
+    "ace_of_diamond": "daiya_no_ace",
+    "addams_family": "the_addams_family",
+    "aggretsuko": "aggressive_retsuko",
+    "alice_in_wonderland": "alice's_adventures_in_wonderland",
+    "angels_of_death": "satsuriku_no_tenshi",
+    "ao_no_hako_(wsj)": "ao_no_hako",
+    "aogiri_koukou": "aogiri_high_school",
+    "armored_core_6": "armored_core_vi:_fires_of_rubicon",
+    "astro_boy": "tetsuwan_atom",
+    "asuka_120_percent": "asuka_120%",
+    "beat_angel_escalayer": "choukou_tenshi_escalayer",
+    "benghuai_xueyuan": "honkai_gakuen",
+    "bioshock": "bioshock_(series)",
+    "bishoujo_mangekyou": "bishoujo_mangekyou_(series)",
+    "bofuri": "itai_no_wa_iya_nano_de_bougyoryoku_ni_kyokufuri_shitai_to_omoimasu",
+    "bravely_default": "bravely_default:_flying_fairy",
+    "bravely_second": "bravely_second:_end_layer",
+    "calvin_and_hobbes": "calvin_&_hobbes",
+    "castlevania": "castlevania_(series)",
+    "chuu2koi": "chuunibyou_demo_koi_ga_shitai!",
+    "danberu_nan_kiro_moteru?": "dumbbell_nan_kilo_moteru?",
+    "dangaiou": "dangaioh",
+    "danganronpa": "danganronpa_(series)",
+    "danmachi": "dungeon_ni_deai_wo_motomeru_no_wa_machigatteiru_darou_ka",
+    "dark_souls": "dark_souls_(series)",
+    "dark_souls_3": "dark_souls_iii",
+    "dead_space": "dead_space_(series)",
+    "devil_may_cry": "devil_may_cry_(series)",
+    "devil_summoner": "devil_summoner_(series)",
+    "devil_survivor": "devil_survivor_1",
+    "disgaea_4": "makai_senki_disgaea_4",
+    "doa": "dead_or_alive",
+    "doko_demo_issho": "doko_demo_issyo",
+    "dokusen_yoku_ga_tsuyo_sugiru_yandere_petto_neko-chan": "dokusen_yoku_ga_tsuyo_sugiru_yandere_kai_neko-chan",
+    "doom": "doom_(series)",
+    "dota": "dota_(series)",
+    "doukutsu_monogatari": "cave_story",
+    "dungeons_&_dragons:_shadow_over_mystara": "dungeons_&_dragons:_chronicles_of_mystara",
+    "enen_no_shoubotai": "en'en_no_shouboutai",
+    "eoduun_badaui_deungbul-i_doeeo": "beacon_of_light_in_the_dark_sea",
+    "eoneu_nal_gongjuga_doeeobeoryeotda": "who_made_me_a_princess",
+    "erha_he_tadebai_mao_shizun": "erha_he_ta_de_bai_mao_shizun",
+    "escalation_heroines": "choukou_taisen_escalation_heroines",
+    "evangelion": "neon_genesis_evangelion",
+    "f-kare": "shoukan_yuusha_to_f-kei_kareshi",
+    "fallout_(series)": "fallout",
+    "fallout_new_vegas": "fallout:_new_vegas",
+    "ff1": "final_fantasy_i",
+    "ff11": "final_fantasy_xi",
+    "ff12": "final_fantasy_xii",
+    "ff15": "final_fantasy_xv",
+    "ff16": "final_fantasy_xvi",
+    "ff2": "final_fantasy_ii",
+    "ff3": "final_fantasy_iii",
+    "ff4": "final_fantasy_iv",
+    "ff5": "final_fantasy_v",
+    "ff6": "final_fantasy_vi",
+    "ff8": "final_fantasy_viii",
+    "ffxiii": "final_fantasy_xiii",
+    "fma": "fullmetal_alchemist",
+    "fnaf": "five_nights_at_freddy's",
+    "futagohime": "fushigiboshi_no_futago_hime",
+    "gaikotsu_kishi-sama_tadaima_isekai_e_o_dekake-chuu": "gaikotsu_kishi-sama_tadaima_isekai_e_odekake-chuu",
+    "ghibli": "studio_ghibli",
+    "gochiusa": "gochuumon_wa_usagi_desu_ka?",
+    "gochuumon_wa_usagi_desuka?": "gochuumon_wa_usagi_desu_ka?",
+    "god_eater_2": "god_eater_2:_rage_burst",
+    "gurren_lagann": "tengen_toppa_gurren_lagann",
+    "haifuri": "high_school_fleet",
+    "half-life": "half-life_(series)",
+    "higurashi": "higurashi_no_naku_koro_ni",
+    "hxh": "hunter_x_hunter",
+    "hyakka_ryouran": "hyakka_ryouran_samurai_girls",
+    "hyakkano": "kimi_no_koto_ga_dai_dai_dai_dai_daisuki_na_100-nin_no_kanojo",
+    "ichigo_100_percent": "ichigo_100%",
+    "id_:invaded": "id_:_invaded",
+    "ip_police_tsuduki_chan": "ip_police_tsuduki-chan",
+    "jintai": "jinrui_wa_suitai_shimashita",
+    "kabaneri": "koutetsujou_no_kabaneri",
+    "kagejitsu": "kage_no_jitsuryokusha_ni_naritakute!",
+    "kaiji": "tobaku_mokushiroku_kaiji",
+    "kaiyari": "kaifuku_jutsushi_no_yarinaoshi_~sokushi_mahou_to_skill_copy_no_chouetsu_heal~",
+    "kaminomi": "kami_nomi_zo_shiru_sekai",
+    "kancolle": "kantai_collection",
+    "kingdom_(series)": "kingdom_(manga)",
+    "kof": "the_king_of_fighters",
+    "konosuba": "kono_subarashii_sekai_ni_shukufuku_wo!",
+    "korezom": "kore_wa_zombie_desu_ka?",
+    "koto_channel": "koto-channel",
+    "laputa": "tenkuu_no_shiro_laputa",
+    "legendarium": "tolkien's_legendarium",
+    "link!_like!_love_live!": "love_live!_hasu_no_sora_jogakuin_school_idol_club",
+    "lunar": "lunar_(series)",
+    "luo_xiaohei_zhanji": "the_legend_of_luo_xiaohei",
+    "magipoka": "renkin_san-kyuu_magical_pokaan",
+    "mahoiku": "mahou_shoujo_ikusei_keikaku",
+    "mahou_girls_precure!": "mahou_tsukai_precure!",
+    "maidragon": "kobayashi-san_chi_no_maidragon",
+    "majikoi": "maji_de_watashi_ni_koi_shinasai!",
+    "maoyuu": "maoyuu_maou_yuusha",
+    "marfusha": "sentinel_girls",
+    "mcdonalds": "mcdonald's",
+    "mega_man_x": "mega_man_x_(series)",
+    "mega_man_zero": "mega_man_zero_(series)",
+    "megalo_box": "megalobox",
+    "metal_gear": "metal_gear_(series)",
+    "milky_holmes": "tantei_opera_milky_holmes",
+    "mobseka": "otome_gee_sekai_wa_mob_ni_kibishii_sekai_desu",
+    "modao_zushi": "grandmaster_of_demonic_cultivation",
+    "monkie_kid": "lego_monkie_kid",
+    "monmusu_td": "monster_musume_td",
+    "monster_hunter": "monster_hunter_(series)",
+    "mortal_kombat": "mortal_kombat_(series)",
+    "mother_(game)": "mother_(series)",
+    "naega_kiun_s_geubdeul": "my_s-class_hunters",
+    "neet_kunoichi": "neet_de_otaku_na_kunoichi_to_naze_ka_dousei_hajimemashita",
+    "negima": "mahou_sensei_negima!",
+    "noucome": "ore_no_nounai_sentakushi_ga_gakuen_love-comedy_wo_zenryoku_de_jama_shiteiru",
+    "nukitashi": "nukigee_mitai_na_shima_ni_sunderu_watashi_wa_dou_surya_ii_desu_ka?",
+    "okaa-san_online": "tsuujou_kougeki_ga_zentai_kougeki_de_ni-kai_kougeki_no_okaasan_wa_suki_desu_ka?",
+    "onimai": "onii-chan_wa_oshimai!",
+    "oregairu": "yahari_ore_no_seishun_lovecome_wa_machigatteiru.",
+    "oreimo": "ore_no_imouto_ga_konna_ni_kawaii_wake_ga_nai",
+    "os": "os-tan",
+    "oshiro_project": "oshiro_project:re",
+    "otogi-jushi_akazukin": "otogi-juushi_akazukin",
+    "pacific": "pacific_(kancolle)",
+    "pani_poni": "pani_poni_dash!",
+    "paper_mario": "paper_mario_(series)",
+    "parasite_eve": "parasite_eve_(series)",
+    "persona_q": "persona_q:_shadow_of_the_labyrinth",
+    "plants_vs_zombies": "plants_vs._zombies",
+    "pokemon_bw": "pokemon_black_and_white",
+    "pokemon_bw2": "pokemon_black_2_and_white_2",
+    "pokemon_dppt": "pokemon_diamond/pearl/platinum",
+    "pokemon_frlg": "pokemon_firered_and_leafgreen",
+    "pokemon_gsc": "pokemon_gold/silver/crystal",
+    "pokemon_hgss": "pokemon_heartgold_and_soulsilver",
+    "pokemon_lgpe": "pokemon:_let's_go_pikachu!_and_let's_go_eevee!",
+    "pokemon_m05": "pokemon_heroes:_latios_&_latias",
+    "pokemon_oras": "pokemon_omega_ruby_and_alpha_sapphire",
+    "pokemon_rgby": "pokemon_red/green/blue/yellow",
+    "pokemon_rse": "pokemon_ruby/sapphire/emerald",
+    "pokemon_sm": "pokemon_sun_and_moon",
+    "pokemon_sv": "pokemon_scarlet_and_violet",
+    "pokemon_swsh": "pokemon_sword_and_shield",
+    "pokemon_usum": "pokemon_ultra_sun_and_ultra_moon",
+    "pokemon_ww": "pokemon_winds_and_waves",
+    "pokemon_xy": "pokemon_x_and_y",
+    "project_[i]": "project_i",
+    "raisei_no_ryu_tsukai": "raisei_no_ryuu_tsukai",
+    "re:zero": "re:zero_kara_hajimeru_isekai_seikatsu",
+    "renzha_fanpai_zijiu_xitong": "the_scum_villain's_self-saving_system",
+    "rockman": "mega_man_(series)",
+    "ruin_explorers": "hikyou_tanken_fam_&_ihrie",
+    "ruri_dragon": "ruridragon",
+    "ryuu_ga_gotoku": "ryuu_ga_gotoku_(series)",
+    "saihate": "saihate_(vocaloid)",
+    "sasakoi": "sasayaku_you_ni_koi_wo_utau",
+    "sei_ni_utokatta_watashi_wa_kurasu_no_danshi_to_ooo_shite_shimaimashita": "sei_ni_utokatta_watashi_wa_class_no_danshi_to_ooo_shite_shimaimashita",
+    "seitokai_nimo_anawa_aru!": "seitokai_ni_mo_ana_wa_aru!",
+    "senjou_no_valkyria": "senjou_no_valkyria_(series)",
+    "shining_force": "shining_(series)",
+    "shiny_colors": "idolmaster_shiny_colors",
+    "silent_hill": "silent_hill_(series)",
+    "sinsekai_studio": "sinsekai_record",
+    "skyrim": "the_elder_scrolls_v:_skyrim",
+    "smash_bros": "super_smash_bros.",
+    "snow_white_and_the_seven_dwarfs": "snow_white_and_the_seven_dwarfs_(disney)",
+    "soul_hackers": "devil_summoner:_soul_hackers",
+    "spirited_away": "sen_to_chihiro_no_kamikakushi",
+    "splatoon": "splatoon_(series)",
+    "street_fighter_ex": "street_fighter_ex_(series)",
+    "suikoden": "gensou_suikoden",
+    "tanakeda": "tanaka-kun_wa_itsumo_kedaruge",
+    "tatakau_ataisuru": "tatakau_ni_atai_suru",
+    "tensura": "tensei_shitara_slime_datta_ken",
+    "the_witcher": "the_witcher_(series)",
+    "tianguan_cifu": "heaven_official's_blessing",
+    "tokidoki_bosotto_roshia-go_de_dereru_tonari_no_arya-san": "tokidoki_bosotto_roshia-go_de_dereru_tonari_no_alya-san",
+    "tokyo_houkago_summoners": "tokyo_afterschool_summoners",
+    "toradora": "toradora!",
+    "totally_spies": "totally_spies!",
+    "totk": "the_legend_of_zelda:_tears_of_the_kingdom",
+    "totono": "kimi_to_kanojo_to_kanojo_no_koi.",
+    "umineko": "umineko_no_naku_koro_ni",
+    "utawarerumono": "utawarerumono_(series)",
+    "vampire_(game)": "darkstalkers",
+    "wakaokami_wa_shougakusei": "waka_okami_wa_shougakusei!",
+    "watamote": "watashi_ga_motenai_no_wa_dou_kangaetemo_omaera_ga_warui!",
+    "watashi_ga_koibito_ni_nareru_wake_naijan_murimuri": "watashi_ga_koibito_ni_nareru_wake_naijan_murimuri!",
+    "watatabe": "watashi_wo_tabetai_hitodenashi",
+    "wataten": "watashi_ni_tenshi_ga_maiorita!",
+    "watayuri": "watashi_no_yuri_wa_oshigoto_desu!",
+    "where's_wally": "where's_wally?",
+    "xenoblade_2": "xenoblade_chronicles_2",
+    "xenoblade_x": "xenoblade_chronicles_x",
+    "yo-kai_watch": "youkai_watch",
+    "yume-100": "yume_oukoku_to_nemureru_100-nin_no_ouji-sama",
+    "yumekuro": "yume_shokuin_to_wasureji_no_kuroi_yousei",
+    "yuru_yuri": "yuruyuri",
+    "yuu-gi-ou_arc-v": "yu-gi-oh!_arc-v",
+    "yuyuyu": "yuuki_yuuna_wa_yuusha_de_aru",
+    "zone_of_the_enders": "zone_of_the_enders_(series)",
+    "kirby": "kirby_(series)",
+    "mega_man": "mega_man_(classic)",
+    "the_legend_of_luoxiaohei": "the_legend_of_luo_xiaohei",
+    "atelier": "atelier_(series)",
+    "gunvolt": "azure_striker_gunvolt",
+    "dohna_dohna": "dohna_dohna_issho_ni_warui_koto_o_shiyou",
+    "reborn": "katekyo_hitman_reborn!",
+    "nadia": "fushigi_no_umi_no_nadia",
+    "xenoblade": "xenoblade_chronicles",
+    "magi": "magi_the_labyrinth_of_magic",
+    "douki-chan": "ganbare_douki-chan",
+    "ttgl": "tengen_toppa_gurren_lagann",
+    "tmnt": "teenage_mutant_ninja_turtles",
+    "amaburi": "amagi_brilliant_park",
+    "ppg": "powerpuff_girls",
+    "nikki": "nikki_(series)",
+    "nyaruko-san": "haiyore!_nyaruko-san",
+    "stpri": "strawberry_prince",
+    "naruto": "naruto_(series)",
+    "orange_juice": "100%_orange_juice"
+  },
+  "sources": [
+    "Existing character and copyright translation tables",
+    "Danbooru registered tag aliases",
+    "Reviewed qualifier equivalents, 2026-12-10"
+  ],
+  "auto_translate": [
+    "female",
+    "male",
+    "female_version",
+    "male_version",
+    "young",
+    "child",
+    "adult",
+    "old_design",
+    "first_ascension",
+    "second_ascension",
+    "third_ascension",
+    "final_ascension",
+    "swimsuit",
+    "swimsuit_mode",
+    "summer_casual",
+    "summer",
+    "halloween",
+    "christmas",
+    "valentine",
+    "wedding",
+    "casual",
+    "loungewear",
+    "maid",
+    "bunny",
+    "bunny_girl",
+    "default",
+    "school_uniform",
+    "kimono",
+    "1st_costume",
+    "2nd_costume",
+    "3rd_costume",
+    "4th_costume",
+    "5th_costume",
+    "6th_costume",
+    "saber",
+    "archer",
+    "lancer",
+    "rider",
+    "caster",
+    "assassin",
+    "berserker",
+    "ruler",
+    "foreigner",
+    "avenger",
+    "mooncancer",
+    "pretender",
+    "alter",
+    "fairy_knight",
+    "mod3",
+    "c108_swimsuit",
+    "summer_c102",
+    "swimsuit_rider",
+    "swimsuit_archer",
+    "swimsuit_lancer",
+    "swimsuit_saber",
+    "swimsuit_caster",
+    "swimsuit_berserker",
+    "swimsuit_mooncancer",
+    "swimsuit_pretender",
+    "swimsuit_assassin",
+    "swimsuit_ruler",
+    "swimsuit_foreigner",
+    "alter_swimsuit_rider",
+    "persona",
+    "doll",
+    "costume"
+  ],
+  "exact_qualifiers": {
+    "blue_archive": [
+      "碧蓝档案",
+      "蔚蓝档案"
+    ],
+    "kancolle": [
+      "舰娘",
+      "舰队Collection",
+      "舰队收藏"
+    ],
+    "fire_emblem": [
+      "圣火降魔录",
+      "火焰之纹章",
+      "火焰纹章"
+    ],
+    "playboy_bunny": [
+      "兔女郎"
+    ],
+    "danmachi": [
+      "在地下城寻求邂逅是否搞错了什么",
+      "地错"
+    ],
+    "madoka_magica": [
+      "魔法少女小圆"
+    ],
+    "gurren_lagann": [
+      "天元突破 红莲螺岩",
+      "天元突破红莲螺岩"
+    ],
+    "futari_wa_precure": [
+      "光之美少女"
+    ],
+    "precure": [
+      "光之美少女"
+    ],
+    "sailor_moon": [
+      "美少女战士"
+    ],
+    "suite_precure": [
+      "Suite光之美少女"
+    ],
+    "cat": [
+      "猫"
+    ],
+    "tokoyami_towa": [
+      "常暗永远"
+    ],
+    "mario": [
+      "马力欧",
+      "马里奥"
+    ],
+    "ff1": [
+      "最终幻想",
+      "最终幻想1"
+    ],
+    "magician": [
+      "魔术师"
+    ],
+    "streetwear": [
+      "街头服饰"
+    ],
+    "hoodie": [
+      "连帽衫"
+    ],
+    "kirby": [
+      "卡比",
+      "星之卡比"
+    ],
+    "sleepwear": [
+      "睡衣"
+    ],
+    "sakura_miko": [
+      "樱巫女"
+    ],
+    "shirakami_fubuki": [
+      "狐狸",
+      "白上吹雪"
+    ],
+    "heartcatch_precure!": [
+      "HeartCatch_光之美少女！",
+      "HeartCatch光之美少女",
+      "Heartcatch光之美少女"
+    ],
+    "housamo": [
+      "东京放课后",
+      "东京放课后召唤师"
+    ],
+    "shishiro_botan": [
+      "牡丹",
+      "狮白牡丹"
+    ],
+    "mori_calliope": [
+      "森美声",
+      "死神"
+    ],
+    "la+_darknesss": [
+      "拉普拉斯·暗黑"
+    ],
+    "smile_precure!": [
+      "Smile_光之美少女！",
+      "Smile光之美少女",
+      "Smile光之美少女!",
+      "微笑光之美少女"
+    ],
+    "final_fight": [
+      "快打旋风"
+    ],
+    "nekomata_okayu": [
+      "猫又小粥"
+    ],
+    "new_year": [
+      "新年"
+    ],
+    "inugami_korone": [
+      "戌神沁音"
+    ],
+    "melty_blood": [
+      "月姬格斗"
+    ],
+    "mobile_suit": [
+      "机动战士"
+    ],
+    "mecha": [
+      "机甲"
+    ],
+    "robot": [
+      "机器人"
+    ],
+    "spirit": [
+      "灵体"
+    ],
+    "baldur's_gate_3": [
+      "博德之门3"
+    ],
+    "race_queen": [
+      "赛车女郎"
+    ],
+    "shingeki_no_bahamut": [
+      "神击的巴哈姆特"
+    ],
+    "nte": [
+      "异环"
+    ],
+    "takanashi_kiara": [
+      "小鸟游琪亚拉"
+    ],
+    "futagohime": [
+      "不可思议星球的双胞胎公主",
+      "双子星公主"
+    ],
+    "miles_morales": [
+      "迈尔斯·莫拉莱斯"
+    ],
+    "akai_haato": [
+      "赤井心"
+    ],
+    "oshiro_project": [
+      "御城计划",
+      "御城计划:RE"
+    ],
+    "red_dress": [
+      "红色连衣裙"
+    ],
+    "keroro": [
+      "KERORO军曹",
+      "Keroro军曹"
+    ],
+    "nun": [
+      "修女"
+    ],
+    "omaru_polka": [
+      "尾丸波尔卡"
+    ],
+    "fallen_angel": [
+      "堕天使"
+    ],
+    "ookami_mio": [
+      "大神澪"
+    ],
+    "castlevania": [
+      "恶魔城"
+    ],
+    "battleship": [
+      "战列舰"
+    ],
+    "kenjaku": [
+      "羂索"
+    ],
+    "statue": [
+      "雕像"
+    ],
+    "gyaru": [
+      "辣妹"
+    ],
+    "amane_kanata": [
+      "天音彼方"
+    ],
+    "scott_pilgrim": [
+      "歪小子斯科特"
+    ],
+    "silent_hill": [
+      "寂静岭"
+    ],
+    "moon": [
+      "月亮"
+    ],
+    "gundam_build_divers_re:rise": [
+      "高达创形者 再起",
+      "高达创形者Re:RISE"
+    ],
+    "hospital_gown": [
+      "病号服"
+    ],
+    "oozora_subaru": [
+      "大空昴",
+      "鸭子"
+    ],
+    "prisoner": [
+      "囚犯"
+    ],
+    "teacher": [
+      "教师"
+    ],
+    "kohinata_miku": [
+      "小日向未来",
+      "未来"
+    ],
+    "original": [
+      "原创"
+    ],
+    "old": [
+      "年长"
+    ],
+    "chaldea_uniform": [
+      "迦勒底制服"
+    ],
+    "bikini": [
+      "比基尼"
+    ],
+    "suit": [
+      "西装"
+    ],
+    "disguise": [
+      "伪装"
+    ],
+    "paladin": [
+      "圣骑士"
+    ],
+    "qipao": [
+      "旗袍"
+    ],
+    "hoshirube_sho": [
+      "星导翔"
+    ],
+    "magipoka": [
+      "炼金3级魔法Pokan"
+    ],
+    "animated": [
+      "动画"
+    ],
+    "ebihara_beniko": [
+      "海老原红子"
+    ],
+    "lab_coat": [
+      "白大褂"
+    ],
+    "nerissa_ravencroft": [
+      "乌鸦"
+    ],
+    "crow": [
+      "乌鸦"
+    ],
+    "pokemon_pokopia": [
+      "宝可梦 Pokopia",
+      "宝可梦_Pokopia"
+    ],
+    "midnight_bliss": [
+      "午夜极乐"
+    ],
+    "utaite": [
+      "唱见"
+    ],
+    "red_flower": [
+      "红花"
+    ],
+    "kaju_4": [
+      "怪兽8号"
+    ],
+    "nii_manabu": [
+      "仁井学"
+    ],
+    "prism": [
+      "棱镜"
+    ],
+    "demon_(monster_girl_encyclopedia)": [
+      "恶魔"
+    ],
+    "devil_(monster_girl_encyclopedia)": [
+      "恶魔"
+    ],
+    "demon": [
+      "恶魔"
+    ],
+    "the_last_of_us": [
+      "最后生还者"
+    ],
+    "snail": [
+      "蜗牛"
+    ],
+    "femme_fatale": [
+      "蛇蝎美人"
+    ],
+    "demon_form": [
+      "恶魔形态"
+    ],
+    "skeledirge": [
+      "骨纹巨声鳄"
+    ],
+    "takane_lui": [
+      "鹰岭露依"
+    ],
+    "ranger": [
+      "游侠"
+    ],
+    "imp": [
+      "小恶魔"
+    ],
+    "prisma_illya": [
+      "魔法少女伊莉雅"
+    ],
+    "hawaii": [
+      "夏威夷"
+    ],
+    "natsukaze_shigure": [
+      "夏风时雨"
+    ],
+    "zhuge_liang": [
+      "诸葛亮"
+    ],
+    "aokumo_rin": [
+      "青云凛"
+    ],
+    "school_days": [
+      "日在校园"
+    ],
+    "oktoberfest": [
+      "慕尼黑啤酒节"
+    ],
+    "igarashi_rika": [
+      "五十岚梨花"
+    ],
+    "pomu_rainpuff": [
+      "波姆·雨泡"
+    ],
+    "komainu": [
+      "狛犬"
+    ],
+    "winter": [
+      "冬季"
+    ],
+    "thief": [
+      "盗贼"
+    ],
+    "hyakkano": [
+      "超超超超超喜欢你的100个女朋友"
+    ],
+    "horizon": [
+      "地平线"
+    ],
+    "carol_danvers": [
+      "卡罗尔·丹弗斯"
+    ],
+    "chat_noir": [
+      "黑猫"
+    ],
+    "kotobukiya_bishoujo": [
+      "寿屋美少女系列"
+    ],
+    "sakamata_chloe": [
+      "沙花叉克萝耶",
+      "虎鲸"
+    ],
+    "autumn": [
+      "秋季"
+    ],
+    "amamiya_kokoro": [
+      "天宫心"
+    ],
+    "igarashi_kyouhei": [
+      "五十岚恭平"
+    ],
+    "hyakka_ryouran": [
+      "百花缭乱 武士少女"
+    ],
+    "apple": [
+      "苹果"
+    ],
+    "fairy": [
+      "妖精"
+    ],
+    "scooby-doo": [
+      "史酷比"
+    ],
+    "white_rose": [
+      "白玫瑰"
+    ],
+    "sasebo": [
+      "佐世保"
+    ],
+    "neet_kunoichi": [
+      "和NEET宅女忍者不知为何开始同居了"
+    ],
+    "ayanami_rei": [
+      "丽",
+      "绫波丽"
+    ],
+    "black_mamba": [
+      "黑曼巴"
+    ],
+    "silhouette": [
+      "剪影"
+    ],
+    "tomato": [
+      "番茄"
+    ],
+    "tea_party": [
+      "茶会"
+    ],
+    "voice_actor": [
+      "声优"
+    ],
+    "fresh_precure!": [
+      "Fresh光之美少女",
+      "Fresh光之美少女！"
+    ],
+    "sportswear": [
+      "运动服"
+    ],
+    "jiangshi": [
+      "僵尸"
+    ],
+    "kamala_khan": [
+      "卡玛拉·克汗"
+    ],
+    "dress_of_heaven": [
+      "天之衣"
+    ],
+    "nier_reincarnation": [
+      "尼尔：转生",
+      "尼尔：重生"
+    ],
+    "wrap_skirt": [
+      "裹裙"
+    ],
+    "puchirisu": [
+      "帕奇利兹"
+    ],
+    "pretty_series": [
+      "美妙系列"
+    ],
+    "nagatoro": [
+      "长瀞同学"
+    ],
+    "ishigami_nozomi": [
+      "石神望"
+    ],
+    "tapir": [
+      "貘"
+    ],
+    "fire_emblem:_genealogy_of_the_holy_war": [
+      "火焰之纹章 圣战之系谱",
+      "火焰之纹章：圣战之系谱"
+    ],
+    "juukyuu": [
+      "十九"
+    ],
+    "yamanasi_mikage": [
+      "山梨御影"
+    ],
+    "knight": [
+      "骑士"
+    ],
+    "magical_boy": [
+      "魔法少年"
+    ],
+    "waitress": [
+      "女服务生"
+    ],
+    "shadowverse:_worlds_beyond": [
+      "影之诗：超越世界"
+    ],
+    "aoi_tori": [
+      "青鸟"
+    ],
+    "festival_jinbei": [
+      "祭典甚平"
+    ],
+    "blue_ogre": [
+      "青鬼"
+    ],
+    "harem": [
+      "后宫"
+    ],
+    "murakami_suigun": [
+      "村上水军"
+    ],
+    "chimera": [
+      "奇美拉"
+    ],
+    "dragon": [
+      "龙"
+    ],
+    "dragon_(monster_girl_encyclopedia)": [
+      "龙"
+    ],
+    "ryuu_(monster_girl_encyclopedia)": [
+      "龙"
+    ],
+    "f-kare": [
+      "召唤勇者与F系男友"
+    ],
+    "feast": [
+      "盛宴"
+    ],
+    "black_star": [
+      "黑星"
+    ],
+    "ikeuchi_tanuma": [
+      "池内たぬま"
+    ],
+    "osomatsu-kun": [
+      "阿松"
+    ],
+    "white_rabbit": [
+      "白兔"
+    ],
+    "maizuru": [
+      "舞鹤"
+    ],
+    "pokemon_oras": [
+      "宝可梦_欧米伽红宝石/阿尔法蓝宝石"
+    ],
+    "mafia": [
+      "黑手党"
+    ],
+    "zan_nekotama": [
+      "斩猫玉"
+    ],
+    "girlfriend_(kari)": [
+      "临时女友",
+      "女友伴身边"
+    ],
+    "ishikawa_prefectural_library": [
+      "石川县立图书馆"
+    ],
+    "duel_masters_play's": [
+      "决斗大师Play's",
+      "决斗大师_PLAY'S"
+    ],
+    "miner": [
+      "矿工"
+    ],
+    "yozora_mel": [
+      "夜空梅露"
+    ],
+    "prison_clothes": [
+      "囚服"
+    ],
+    "av-98_ingram": [
+      "AV-98 英格拉姆"
+    ],
+    "bride": [
+      "新娘"
+    ],
+    "owl": [
+      "猫头鹰"
+    ],
+    "suou_patra": [
+      "周防帕特拉"
+    ],
+    "ichijou_ririka": [
+      "一条莉莉华"
+    ],
+    "red_lightning": [
+      "红色闪电"
+    ],
+    "kuroinu": [
+      "黑犬"
+    ],
+    "aurora": [
+      "极光"
+    ],
+    "ballerina": [
+      "芭蕾舞者"
+    ],
+    "setsubun": [
+      "节分"
+    ],
+    "blue_flower": [
+      "蓝花"
+    ],
+    "elf": [
+      "精灵"
+    ],
+    "white_queen": [
+      "白皇后"
+    ],
+    "monmusu_td": [
+      "魔物娘TD"
+    ],
+    "miko": [
+      "巫女"
+    ],
+    "nihilego": [
+      "虚吾伊德"
+    ],
+    "lily_of_the_valley": [
+      "铃兰"
+    ],
+    "gothic_lolita": [
+      "哥特萝莉"
+    ],
+    "kawakami_rokkaku": [
+      "川上六角"
+    ],
+    "hakui_koyori": [
+      "博衣小夜璃"
+    ],
+    "steampunk": [
+      "蒸汽朋克"
+    ],
+    "formalcraft": [
+      "元素转换"
+    ],
+    "andou_you": [
+      "安藤阳"
+    ],
+    "niizuki_(azur_lane)": [
+      "新月"
+    ],
+    "new_moon": [
+      "新月"
+    ],
+    "crescent_(azur_lane)": [
+      "新月"
+    ],
+    "you_niao": [
+      "幼鸟"
+    ],
+    "mid-autumn_festival": [
+      "中秋节"
+    ],
+    "doko_demo_issyo": [
+      "随身玩伴"
+    ],
+    "lace_dress": [
+      "蕾丝裙"
+    ],
+    "haiiro_teien": [
+      "灰色庭园"
+    ],
+    "kappa": [
+      "河童"
+    ],
+    "jane_foster": [
+      "简·福斯特"
+    ],
+    "hinamatsuri": [
+      "女儿节"
+    ],
+    "muramasa_mikado": [
+      "村正帝"
+    ],
+    "scarf": [
+      "围巾"
+    ],
+    "shichigatsu": [
+      "七月"
+    ],
+    "gavis_bettel": [
+      "加维斯·贝特尔"
+    ],
+    "godzilla": [
+      "哥斯拉"
+    ],
+    "garo": [
+      "牙狼"
+    ],
+    "kusanagi_tonbo": [
+      "草薙蜻蛉"
+    ],
+    "sweet_home": [
+      "甜蜜之家"
+    ],
+    "gore_magala": [
+      "黑蚀龙"
+    ],
+    "kamen_rider_geats": [
+      "假面骑士Geats"
+    ],
+    "mochizuki_shiina": [
+      "望月椎名"
+    ],
+    "swan_lake": [
+      "天鹅湖"
+    ],
+    "bodyguard": [
+      "保镖"
+    ],
+    "houshou_marine": [
+      "宝钟玛琳",
+      "船长"
+    ],
+    "kise_itsuki": [
+      "木濑树"
+    ],
+    "onimai": [
+      "别当欧尼酱了"
+    ],
+    "hyaku_ae_mon": [
+      "百阿蒙"
+    ],
+    "assassin's_creed": [
+      "刺客信条"
+    ],
+    "sunflower": [
+      "向日葵"
+    ],
+    "cafe": [
+      "咖啡馆"
+    ],
+    "kamen_rider_zi-o": [
+      "假面骑士Zi-O",
+      "假面骑士时王"
+    ],
+    "valis": [
+      "梦幻战士"
+    ],
+    "blue_moon": [
+      "蓝月"
+    ],
+    "bear": [
+      "熊"
+    ],
+    "40hara": [
+      "40原"
+    ],
+    "titanfall": [
+      "泰坦陨落"
+    ],
+    "mankai_kaika": [
+      "满开开花"
+    ],
+    "halo": [
+      "光环"
+    ],
+    "suzutarou_gunsou": [
+      "铃太郎军曹"
+    ],
+    "chitosezaka_suzu": [
+      "千岁坂铃"
+    ],
+    "konosuba": [
+      "为美好的世界献上祝福！"
+    ],
+    "mitsuba_minoru": [
+      "三叶实"
+    ],
+    "cotton_candy": [
+      "棉花糖"
+    ],
+    "possessed": [
+      "附身"
+    ],
+    "yokosuka": [
+      "横须贺"
+    ],
+    "mikaze_oto": [
+      "御风音"
+    ],
+    "white_flower": [
+      "白花"
+    ],
+    "spider-punk": [
+      "蜘蛛朋克"
+    ],
+    "sinohira_rin": [
+      "筱平凛"
+    ],
+    "sunaba_suzume": [
+      "砂场雀"
+    ],
+    "yume_no_owari": [
+      "梦之终结"
+    ],
+    "rakurakutei_ramen": [
+      "乐乐亭拉面"
+    ],
+    "groom": [
+      "新郎"
+    ],
+    "zeiram": [
+      "杰拉姆"
+    ],
+    "coat": [
+      "大衣"
+    ],
+    "kamen_rider_zeztz": [
+      "假面骑士Zeztz"
+    ],
+    "sweet_devil": [
+      "甜蜜恶魔"
+    ],
+    "japan": [
+      "日本"
+    ],
+    "dog": [
+      "狗"
+    ],
+    "azuchi_momo": [
+      "安土桃"
+    ],
+    "usada_pekora": [
+      "兔田佩克拉"
+    ],
+    "morikura_en": [
+      "森仓圆"
+    ],
+    "hammer_of_justice": [
+      "正义之锤"
+    ],
+    "himemori_luna": [
+      "姬森璐娜"
+    ],
+    "frog": [
+      "青蛙"
+    ],
+    "ruler_(fate/apocrypha)": [
+      "圣女贞德"
+    ],
+    "jeanne_d'arc_(fate/apocrypha)": [
+      "圣女贞德"
+    ],
+    "wraith_(apex_legends)": [
+      "恶灵"
+    ],
+    "void_prowler_wraith": [
+      "恶灵"
+    ],
+    "yakumo_beni": [
+      "八云红"
+    ],
+    "orca": [
+      "虎鲸"
+    ],
+    "pacific": [
+      "太平洋"
+    ],
+    "racing": [
+      "竞速"
+    ],
+    "kamen_rider_revice": [
+      "假面骑士Revice"
+    ],
+    "photographer": [
+      "摄影师"
+    ],
+    "kitagawa_suigetsu": [
+      "北川水月"
+    ],
+    "jersey_maid": [
+      "运动衫女仆装"
+    ],
+    "minato_aqua": [
+      "凑阿库娅"
+    ],
+    "angel_tear": [
+      "天使之泪"
+    ],
+    "fashion": [
+      "时尚"
+    ],
+    "ezaki_bisuko": [
+      "江崎びす子"
+    ],
+    "kato_takuji": [
+      "加藤拓贰"
+    ],
+    "warabi_mochi_(w4rabimochi)": [
+      "蕨饼"
+    ],
+    "kuromiya": [
+      "黑宫"
+    ],
+    "dark_cloud": [
+      "乌云"
+    ],
+    "mascot": [
+      "吉祥物"
+    ],
+    "tsunomon": [
+      "独角兽"
+    ],
+    "unimon": [
+      "独角兽"
+    ],
+    "unicorn": [
+      "独角兽"
+    ],
+    "senri_gan": [
+      "千里眼"
+    ],
+    "poet": [
+      "诗人"
+    ],
+    "koucha_rakkyo": [
+      "红茶辣韭"
+    ],
+    "kase_daiki": [
+      "加濑大辉"
+    ],
+    "chicken": [
+      "鸡"
+    ],
+    "7th_dragon_iii": [
+      "第七龙神III"
+    ],
+    "onono_imoko": [
+      "小野妹子"
+    ],
+    "enkyo_yuuichirou": [
+      "远居雄一郎"
+    ],
+    "kagawa_yuusaku": [
+      "香川悠作"
+    ],
+    "mizuhara_yuu": [
+      "水原优"
+    ],
+    "yamabiko": [
+      "山彦"
+    ],
+    "party_dress": [
+      "派对礼服"
+    ],
+    "dog_girl": [
+      "犬娘"
+    ],
+    "pilot": [
+      "驾驶员"
+    ],
+    "pegasus": [
+      "天马"
+    ],
+    "kotatsu-mazoku": [
+      "炬燵魔族"
+    ],
+    "donkey": [
+      "驴"
+    ],
+    "misaki_nonaka": [
+      "野中美咲"
+    ],
+    "toosaka_asagi": [
+      "远坂あさぎ"
+    ],
+    "striped_bikini": [
+      "条纹比基尼"
+    ],
+    "madagascar": [
+      "马达加斯加"
+    ],
+    "reincarnation": [
+      "转生"
+    ],
+    "yasuda_genshou": [
+      "安田现象"
+    ],
+    "rabbit": [
+      "兔子"
+    ],
+    "amano_pikamee": [
+      "天野Pikamee"
+    ],
+    "peahen": [
+      "雌孔雀"
+    ],
+    "akatsuki_usagi": [
+      "晓兔"
+    ],
+    "pokemon_dppt": [
+      "宝可梦_钻石/珍珠/白金"
+    ],
+    "iroha_(iroha_matsurika)": [
+      "彩叶"
+    ],
+    "ghost": [
+      "幽灵"
+    ],
+    "gaogaigar": [
+      "勇者王"
+    ],
+    "hyakumonogatari": [
+      "百物语"
+    ],
+    "alchemist": [
+      "炼金术士"
+    ],
+    "sundress": [
+      "夏日连衣裙"
+    ],
+    "jerboa": [
+      "跳鼠"
+    ],
+    "fujima_takuya": [
+      "藤真拓哉"
+    ],
+    "white_cat": [
+      "白猫"
+    ],
+    "kamen_rider_wizard": [
+      "假面骑士Wizard"
+    ],
+    "phantom_thief": [
+      "怪盗"
+    ],
+    "sekiya_asami": [
+      "关谷麻美"
+    ],
+    "onesie": [
+      "连体睡衣"
+    ],
+    "amagi_shino": [
+      "天城志乃"
+    ],
+    "clow_card": [
+      "库洛牌"
+    ],
+    "kizuna_ai": [
+      "绊爱"
+    ],
+    "gargoyle": [
+      "石像鬼"
+    ],
+    "the_murder_of_sonic_the_hedgehog": [
+      "刺猬索尼克谋杀案",
+      "索尼克谋杀案"
+    ],
+    "kageyama_shien": [
+      "影山紫炎"
+    ],
+    "niliu_chahui": [
+      "逆流茶会"
+    ],
+    "kuro_yanagi": [
+      "黑柳"
+    ],
+    "takatou_sora": [
+      "高远空"
+    ],
+    "shinra-bansho": [
+      "森罗万象"
+    ],
+    "train_conductor": [
+      "列车长"
+    ],
+    "mikagura": [
+      "御神乐"
+    ],
+    "kanahei": [
+      "卡娜赫拉"
+    ],
+    "anniversary": [
+      "周年纪念"
+    ],
+    "director": [
+      "导演"
+    ],
+    "kasugai_(de-tteiu)": [
+      "春日井"
+    ],
+    "aihara_akito": [
+      "相原秋人"
+    ],
+    "smell": [
+      "气味"
+    ],
+    "ichiyou_moka": [
+      "一叶モカ"
+    ],
+    "watermelon": [
+      "西瓜"
+    ],
+    "choujuu_gigaku": [
+      "鸟兽伎乐"
+    ],
+    "swimmer": [
+      "游泳者"
+    ],
+    "hitotsuki_nebura": [
+      "一月星云"
+    ],
+    "kishibe": [
+      "岸边"
+    ],
+    "kouda_suzu": [
+      "幸田铃"
+    ],
+    "fukuoka_katsumi": [
+      "福冈克己"
+    ],
+    "murayama_ryota": [
+      "村山龙大"
+    ],
+    "vampire": [
+      "吸血鬼"
+    ],
+    "grimoire": [
+      "魔导书"
+    ],
+    "ninomae_ina'nis": [
+      "一伊那尔栖"
+    ],
+    "rhodes_island_uniform": [
+      "罗德岛制服"
+    ],
+    "tanabe_kyou": [
+      "田边京"
+    ],
+    "kurusu_natsume": [
+      "来栖夏芽"
+    ],
+    "dwarf": [
+      "矮人"
+    ],
+    "suihei_sen": [
+      "水平线"
+    ],
+    "ameto_yuki": [
+      "雨音雪"
+    ],
+    "kagemusha": [
+      "影武者"
+    ],
+    "hitodama": [
+      "人魂"
+    ],
+    "bedtime_story": [
+      "睡前故事"
+    ],
+    "white_day": [
+      "白色情人节"
+    ],
+    "yoshiragi": [
+      "吉良木"
+    ],
+    "kuro_(kurojill)": [
+      "黑"
+    ],
+    "dangan_neko": [
+      "弹丸猫"
+    ],
+    "tanakeda": [
+      "田中君总是如此慵懒"
+    ],
+    "nozomi_tsubame": [
+      "望燕"
+    ],
+    "mercenary": [
+      "佣兵"
+    ],
+    "demondionysus": [
+      "恶魔狄俄尼索斯"
+    ],
+    "momosuzu_nene": [
+      "桃铃音音"
+    ],
+    "butterfly": [
+      "蝴蝶"
+    ],
+    "kakuno": [
+      "角野"
+    ],
+    "hazakura_hinata": [
+      "叶樱日向"
+    ],
+    "azuma_shino": [
+      "东志乃"
+    ],
+    "vacation": [
+      "度假"
+    ],
+    "camp": [
+      "露营"
+    ],
+    "mangaka": [
+      "漫画家"
+    ],
+    "lunar": [
+      "露娜系列"
+    ],
+    "bakeneko": [
+      "化猫"
+    ],
+    "sunafuki_tabito": [
+      "砂吹旅人"
+    ],
+    "menphina": [
+      "梅茵菲娜"
+    ],
+    "kamen_rider_fourze": [
+      "假面骑士Fourze"
+    ],
+    "nishiki_koi": [
+      "锦鲤"
+    ],
+    "polka_dot_bikini": [
+      "波点比基尼"
+    ],
+    "picnic": [
+      "野餐"
+    ],
+    "ice": [
+      "冰"
+    ],
+    "ringozaka_mariko": [
+      "林檎坂真理子"
+    ],
+    "sencha_bashira": [
+      "煎茶柱"
+    ],
+    "kamioka_shun'ya": [
+      "神冈俊也"
+    ],
+    "yamahara": [
+      "山原"
+    ],
+    "shirogane_noel": [
+      "白银诺艾尔"
+    ],
+    "mirai_hikari": [
+      "未来光"
+    ],
+    "ebisujima_misato": [
+      "惠比寿岛美里"
+    ],
+    "tomboy": [
+      "假小子"
+    ],
+    "suzuhira_hiro": [
+      "铃平广"
+    ],
+    "yukimoto_shuuji_(gurigura)": [
+      "雪本愁二"
+    ],
+    "yume_kawaii": [
+      "梦幻可爱"
+    ],
+    "detective": [
+      "侦探"
+    ],
+    "horse": [
+      "马"
+    ],
+    "skyrim": [
+      "上古卷轴5：天际"
+    ],
+    "visual_novel": [
+      "视觉小说"
+    ],
+    "nori_chazuke": [
+      "海苔茶渍"
+    ],
+    "hijiri_tsukasa": [
+      "圣司"
+    ],
+    "komeshiro_kasu": [
+      "米白粕"
+    ],
+    "daidai_ookami": [
+      "橙狼"
+    ],
+    "pucca": [
+      "中国娃娃"
+    ],
+    "shiro_yurine": [
+      "白百合"
+    ],
+    "the_dragon_knights": [
+      "龙骑士"
+    ],
+    "dragoon": [
+      "龙骑士"
+    ],
+    "sakuragi_ren": [
+      "樱木莲"
+    ],
+    "okkotsu_yuta": [
+      "乙骨忧太"
+    ],
+    "meme": [
+      "梗"
+    ],
+    "juneau_(warship_girls_r)": [
+      "朱诺"
+    ],
+    "juno_(warship_girls_r)": [
+      "朱诺"
+    ],
+    "battlecruiser": [
+      "战列巡洋舰"
+    ],
+    "nakiri_ayame": [
+      "百鬼绫目"
+    ],
+    "hokuro_ryuuseigun": [
+      "黑痣流星群"
+    ],
+    "wuming": [
+      "无名"
+    ],
+    "nanashi_mumei": [
+      "无名"
+    ],
+    "punk_girl_(pokemon)": [
+      "不良少女"
+    ],
+    "delinquent_(pokemon)": [
+      "不良少女"
+    ],
+    "arisaka_ako": [
+      "有坂亚子"
+    ],
+    "gundou_mirei": [
+      "郡道美玲"
+    ],
+    "fuurin": [
+      "风铃"
+    ],
+    "shiba_inu": [
+      "柴犬"
+    ],
+    "peach": [
+      "桃子"
+    ],
+    "pokemon_lgpe": [
+      "宝可梦_Let's_Go"
+    ],
+    "walkman": [
+      "随身听"
+    ],
+    "hanazora_satsuki": [
+      "花空五月"
+    ],
+    "kokoro_no_koibito": [
+      "心之恋人"
+    ],
+    "witch": [
+      "魔女"
+    ],
+    "crab": [
+      "螃蟹"
+    ],
+    "masquerade": [
+      "化装舞会"
+    ],
+    "beach": [
+      "海滩"
+    ],
+    "takayama_toshinori": [
+      "高山俊则"
+    ],
+    "tsukumo_sana": [
+      "九十九佐命"
+    ],
+    "kagarimachi_konatsu": [
+      "篝町小夏"
+    ],
+    "midori_(kancolle)": [
+      "绿"
+    ],
+    "fox": [
+      "狐狸"
+    ],
+    "mechanic": [
+      "机械师"
+    ],
+    "majikoi": [
+      "认真和我谈恋爱！"
+    ],
+    "pokemon_xy": [
+      "宝可梦_XY"
+    ],
+    "minstrel_(ragnarok_online)": [
+      "吟游诗人"
+    ],
+    "trouvere_(ragnarok_online)": [
+      "吟游诗人"
+    ],
+    "bard_(ragnarok_online)": [
+      "吟游诗人"
+    ],
+    "hikaru_na_pori-tan": [
+      "光"
+    ],
+    "light": [
+      "光"
+    ],
+    "nagano_rira": [
+      "长野莉拉"
+    ],
+    "ruins": [
+      "废墟"
+    ],
+    "casshern_sins": [
+      "再造人卡辛"
+    ],
+    "meteor": [
+      "流星"
+    ],
+    "pokemon_bw": [
+      "宝可梦_黑／白"
+    ],
+    "puppet": [
+      "木偶"
+    ],
+    "she-ra": [
+      "希瑞"
+    ],
+    "minamura_haruki": [
+      "皆村春树"
+    ],
+    "the_fury": [
+      "狂怒"
+    ],
+    "hakutaku": [
+      "白泽"
+    ],
+    "doge": [
+      "神烦狗"
+    ]
+  }
+}

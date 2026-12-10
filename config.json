@@ -22,8 +22,7 @@
     "mode": "random",
     "selected_id": "",
     "query": "",
-    "gender": "",
-    "include_traits": false
+    "gender": ""
   },
   "names_file": "data/names.json.gz",
   "ui_file": "data/ui.json",
@@ -133,6 +132,11 @@
         "02-03",
         "02-04"
       ]
+    },
+    {
+      "id": "nsfw",
+      "label": "NSFW",
+      "node_id": "TagForge_NSFW"
     }
   ],
   "profiles": {
@@ -140,7 +144,22 @@
     "anima29b": "Anima 2.9B 角色",
     "krea2": "Krea2 角色",
     "moss": "MOSS-Image 角色",
-    "wai": "WAI-illustrious-SDXL 角色"
+    "wai": "WAI-illustrious-SDXL 角色",
+    "danbooru": "Danbooru 角色"
+  },
+  "cast_modes": {
+    "nsfw": {
+      "f": "单女",
+      "mf": "一男一女",
+      "fmm": "两男一女",
+      "ffm": "两女一男",
+      "ff": "双女",
+      "fff": "三女",
+      "ffmm": "两男两女",
+      "fffm": "三女一男",
+      "fmmm": "三男一女",
+      "ffff": "四女"
+    }
   },
   "mode_labels": {
     "manual": "🔒 手动指定",
@@ -158,12 +177,13 @@
     "krea2": "Krea 2",
     "moss": "MOSS-Image",
     "wai": "WAI-illustrious-SDXL",
+    "danbooru": "Danbooru",
     "original": "原创角色"
   },
   "artist_file": "data/artists.json.gz",
+  "artist_weights_default": "0.6,0.3,0.2",
   "artist_sources": {
     "anima": "Anima",
-    "anima29b": "Anima 2.9B",
     "krea2": "Krea 2",
     "moss": "MOSS-Image",
     "danbooru": "Danbooru"
@@ -173,6 +193,80 @@
     "anima29b": "data/characters/anima29b.json.gz",
     "krea2": "data/characters/krea2.json.gz",
     "wai": "data/characters/wai.json.gz",
-    "moss": "data/characters/moss.json.gz"
+    "moss": "data/characters/moss.json.gz",
+    "danbooru": "data/characters/danbooru.json.gz"
+  },
+  "color_nouns": {
+    "top": [
+      "shirt",
+      "t-shirt",
+      "blouse",
+      "sweater",
+      "hoodie",
+      "cardigan",
+      "vest",
+      "jacket",
+      "tank_top",
+      "crop_top",
+      "tube_top",
+      "camisole",
+      "coat",
+      "blazer",
+      "jersey",
+      "kimono",
+      "dudou"
+    ],
+    "bottom": [
+      "skirt",
+      "pants",
+      "shorts",
+      "jeans",
+      "hakama",
+      "leggings",
+      "bloomers",
+      "tutu",
+      "sarong"
+    ],
+    "dress": [
+      "dress",
+      "overalls",
+      "jumpsuit",
+      "romper",
+      "leotard",
+      "bodysuit",
+      "unitard",
+      "qipao"
+    ],
+    "outerwear": [
+      "coat",
+      "jacket",
+      "cape",
+      "cloak",
+      "capelet",
+      "cardigan",
+      "hoodie",
+      "poncho",
+      "shawl",
+      "bolero",
+      "parka",
+      "raincoat",
+      "blazer",
+      "haori"
+    ],
+    "socks": [
+      "thighhighs",
+      "pantyhose",
+      "socks",
+      "kneehighs",
+      "leg_warmers",
+      "tabi",
+      "puttees"
+    ],
+    "footwear": [
+      "footwear"
+    ],
+    "hat": [
+      "headwear"
+    ]
   }
 }

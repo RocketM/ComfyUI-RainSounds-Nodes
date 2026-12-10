@@ -1,127 +1,76 @@
-# ComfyUI-RainSounds-Nodes
-
-中文 Wildcard 提示词节点与 Group LoRA 分组管理器。角色、画师和分类词表随插件提供，安装后可离线使用。
+<h1 align="center">RainSounds Nodes</h1>
+<p align="center">在 ComfyUI 里用中文挑选提示词，按组管理 LoRA。</p>
+<p align="center"><a href="#安装">安装</a> · <a href="#从示例开始">示例工作流</a> · <a href="#提示词节点">提示词节点</a> · <a href="#服装与角色扮演">服装与角色扮演</a> · <a href="#lora-分组">LoRA 分组</a></p>
 
 ## 安装
 
-在 ComfyUI 的 `custom_nodes` 目录执行：
+在 ComfyUI 的 `custom_nodes` 目录运行：
 
 ```bash
 git clone https://github.com/RocketM/ComfyUI-RainSounds-Nodes.git
 ```
 
-也可以下载仓库 ZIP，解压为 `custom_nodes/ComfyUI-RainSounds-Nodes`。需要支持 `comfy_api.latest`（V3 节点 API）的新版 ComfyUI；不需要安装其他节点包或额外 Python 依赖。重启 ComfyUI 后，在浏览器按 **Ctrl+F5**。
+重启 ComfyUI，按 **Ctrl+F5** 刷新页面，从节点菜单的 **RainSounds** 分类添加节点。需要支持 V3 节点 API（`comfy_api.latest`）的 ComfyUI，不需要额外安装 Python 依赖。角色、画师和标签词表随插件提供，可离线使用。
 
-更新时在插件目录运行 `git pull`，然后重启并刷新。模型和 LoRA 权重需自行安装，本仓库不包含权重。
+## 从示例开始
 
-## 节点菜单
+把工作流 JSON 拖到 ComfyUI 画布上：
 
-只有两个分类：
-
-- **RainSounds / Wildcard**：角色、服装、饰品、动作、道具、场景、镜头、画风、两个预留文本接口、提示词合并。
-- **RainSounds / LoRA**：Group LoRA Loader、Group LoRA Loader Stack。
-
-旧版 Wildcard 内部节点 ID 和已保存连接保持兼容。旧节点标记为弃用，通常不会在新建菜单中重复出现。
-
-## 示例工作流
-
-| 文件 | 用途 |
+| 我想做什么 | 示例工作流 |
 |---|---|
-| [01-wildcard-text.json](examples/01-wildcard-text.json) | 展示全部 Wildcard／文本节点，直接排队可查看文本结果，不生成图片 |
-| [02-group-lora-loader.json](examples/02-group-lora-loader.json) | Group LoRA Loader → 文本编码／采样；附完整 SDXL 连接示例 |
-| [03-group-lora-stack.json](examples/03-group-lora-stack.json) | Group LoRA Loader Stack → Loader 的 `lora_stack` 输入 → 采样 |
+| 第一次试用：不加载模型，直接查看生成的提示词 | [Wildcard 文本工作流](examples/01-wildcard-text.json) |
+| 给 SDXL 模型加载一组 LoRA | [Group LoRA Loader](examples/02-group-lora-loader.json) |
+| 把多个 LoRA 分组接到同一个 Loader | [Group LoRA Stack](examples/03-group-lora-stack.json) |
 
-把 JSON 拖进 ComfyUI。两个 LoRA 示例需要先选择本机 SDXL checkpoint，并按需向分组添加兼容的 LoRA；默认未选任何 LoRA。换用 Anima、Krea 2、MOSS 等架构时，应使用对应模型、文本编码器和采样工作流。
+后两个示例需要选择本机的 checkpoint 和 LoRA，插件不附带模型权重。
 
-## 角色触发词、完整外观与完整服装
+## 提示词节点
 
-角色来源：**Anima、Anima 2.9B、Krea 2、MOSS-Image、WAI-illustrious-SDXL、原创角色**。
+在 **RainSounds / Wildcard** 中添加角色、服装、饰品、动作、道具、场景、镜头、画风或 NSFW 节点，把各自的 `提示词` 输出接到 **提示词合并**。每个输出都是 `STRING`：非空文本以英文逗号结尾，未选内容时不输出多余逗号。
 
-模型角色按“系列 → 角色”选择。原始资料规范化为三部分：
+节点默认使用 **手动指定**，具体字段默认 `⛔`。打开下拉后可输入中文或原始标签搜索；选择 `🎲` 后，执行时从该字段完整候选池中抽取。
 
-- **角色／系列触发词**：角色身份与已有作品标签。
-- **外观标签**：发型、发色、眼睛、体型、身体特征等。
-- **服装标签**：服装、鞋袜、头饰、首饰和其他穿戴配件。
+**角色**　先选来源，再选系列和角色。支持 Anima、Anima 2.9B、Krea 2、MOSS-Image、WAI-illustrious-SDXL、Danbooru 和原创角色。默认只输出角色触发词；只有所选角色有对应记录时，才显示「完整外观」「完整服装」开关。两项默认关闭，也可通过「调整外观」手动补充。切换来源会保留各来源的选择。
 
-“完整外观”和“完整服装”默认关闭，仅在模型角色来源下显示，可独立开启：
+Anima 使用 AnimaDex 补充角色资料，新增角色按 `Anima-1.0.csv` 核对触发词。页面关联的 LoRA 仅作为推荐信息，不用于筛除角色，也不会自动加载；Anima 2.9B 保留其独立候选名单。
 
-| 完整外观 | 完整服装 | 组合输出 |
-|---|---|---|
-| 关闭 | 关闭 | 角色／系列触发词 |
-| 开启 | 关闭 | 触发词 + 资料中的外观标签 |
-| 关闭 | 开启 | 触发词 + 资料中的服装标签 |
-| 开启 | 开启 | 触发词 + 外观 + 服装 |
+**饰品、动作、道具、场景、镜头**　按需要选择具体字段。场景分为室内、室外和幻想；选择分支后只显示对应地点。未启用的字段不参与手动模式输出。
 
-**“完整”指该条资料已有的对应标签，不表示完整还原角色，也不会补造缺失服装。** 人数、`1girl`、`1boy`、`solo`、姿态、背景、质量等无关内容从角色资料中排除。来源只有触发词时，两个开关不会额外添加标签。角色服装变体本身如果属于角色标识，仍保留在触发词中。
+**画风**　从上到下依次选择 **画师来源 → 画师权重 → 画师**。单击「画师权重」打开 ComfyUI 原生输入弹窗；默认值为 `0.6,0.3,0.2`，按 Enter 确认、Esc 取消。画师设为 🎲 时，节点从所选来源抽取三位不同画师，依次赋权；只填两个权重就抽两位。固定选择的画师不加权。
 
-“调整外观”用于手动添加外观字段，可与上述开关共同使用；原创角色仅使用这些手动字段。随机角色的身份、外观和服装始终取自同一条记录。切换来源保留各来源的角色选择，保存工作流后也会保留开关状态。
+![画风节点：画师来源、点击编辑的画师权重和画师选择](docs/images/style-artist.png)
 
-输出端口依次为 **组合、身份、外观、记录、服装**。服装端口追加在末尾，原来的四个端口编号保持不变。
+**NSFW**　默认关闭。启用后先选参与者组合，再选动作、体位或其他细节；菜单只显示适用于当前组合的候选。
 
-## 画师与画风
+<details>
+<summary><strong>手动指定、部分随机和完全随机有什么区别？</strong></summary>
 
-画风节点新增“画师来源”和“画师”。画师名称保持原英文标签，可搜索、固定选择、不使用或随机抽取。各来源分别保存选中的画师。
-
-- Anima／Anima 2.9B 输出对应的 `@artist` 标签，并处理空格、括号转义。
-- Krea 2／MOSS-Image 输出 `in the style of Artist Name`，不附带样例人物、场景或动作描述。
-- Danbooru 输出画师标签，不自动追加模型专用前缀。
-
-画师来源只决定候选库与提示词格式，不加载或切换基础模型。
-
-## 随机模式
-
-新建 Wildcard 默认 **手动指定**，具体字段默认“不使用”。
-
-| 模式 | 已指定具体值 | 设为随机 | 设为不使用 |
+| 模式 | 已固定 | 🎲 随机 | ⛔ 不使用 |
 |---|---|---|---|
-| 🔒 手动指定 | 固定输出 | 不输出 | 不输出 |
-| 🎲 部分随机 | 固定输出 | 每次执行重抽 | 不输出 |
-| 🔓 完全随机 | 每次执行重抽 | 每次执行重抽 | 不输出 |
+| 手动指定 | 保留 | 重抽 | 不输出 |
+| 部分随机 | 保留 | 重抽 | 重抽 |
+| 完全随机 | 重抽 | 重抽 | 重抽 |
 
-部分随机时，未固定的行显示 🎲；完全随机时，各选项行显示 🎲。显示变化不改写菜单中保存的选项。“不使用”即使显示为 🎲，也不会自动启用。来源等配置行始终显示具体配置。
+界面根据模式显示当前有效状态，保存的具体选择仍会保留。随机只作用于适用字段，不会改变来源、穿搭方式、场景类型、参与者组合或总开关；搜索不会缩小随机抽取范围。
 
-菜单搜索只用于查找，不缩小随机候选池。随机可能连续选中同一条；有效随机节点每次执行都会重抽，完全固定的节点可正常缓存。
+</details>
 
-## Group LoRA
+## 服装与角色扮演
 
-支持分组、批量选择、拖拽排序、组开关、Model／CLIP 独立权重、本地预览与模型资料。Loader 的 MODEL、CLIP 均可选，可用于只修改模型或只修改文本编码器的连接。
+先在 **穿搭方式** 选择套装、连衣裙、上下装或角色扮演，再搭配外套、内搭、衬裙、袜子、鞋子、领袖、下摆、面料和纹样。
 
-Stack 输出标准 `LORA_STACK`，可以接本插件 Loader 的 `lora_stack` 输入或其他兼容节点。Loader 先应用输入 Stack，再应用自身各行。禁用行、双权重为零的行以及找不到的 LoRA 文件会跳过。
+**角色扮演** 包含女巫、巫师、神官、女祭司、牧师、修女、巫女、骑士、执事等通用职业与奇幻服装，以及舞台运动、传统礼服和节庆服饰。玩偶装统一为一个「玩偶服」选项。下拉保持平铺，可搜索「神职」「制服」「女巫」「玩偶服」或英文标签定位。
 
-模型库使用 ComfyUI 配置的 LoRA 目录。正常浏览优先使用本地 sidecar 和预览；用户主动请求模型资料时才查询 Civitai。原 LC123 插件无需安装。
+各选项使用标签或经过核对的标签组合。例如女巫装会组合女巫、帽子和长袍，神官法衣会组合神职与法衣标签。它们描述服装，实际效果仍取决于所用模型。服装颜色跟随对应衣物；选择赤脚时不会附加鞋子颜色。
 
-## 数据来源与范围
+## LoRA 分组
 
-快照整理日期：**2026-12-09**。候选收录、目录作者的通过名单和模型逐项验证是不同概念。
+**Group LoRA Loader** 可按组启停、拖动排序，并分别设置每个 LoRA 的模型和 CLIP 权重。需要复用一组配置时，把 **Group LoRA Loader Stack** 的 `LORA_STACK` 输出连到 Loader 的 `lora_stack` 输入；Loader 先应用 Stack，再应用自己的条目。
 
-| 角色来源 | 条目数 | 收录依据 |
-|---|---:|---|
-| Anima | 35,623 | AnimaDex 公开快照，排除已知关联 LoRA 记录；并非逐项通过名单 |
-| Anima 2.9B | 39,165 | 对应社区候选词表；部分已有 AnimaDex 资料 |
-| Krea 2 | 3,520 | 本地目录的通过名单及有效生成记录 |
-| MOSS-Image | 34,388 | 本地 v0.1.2 目录应用已有修订后按角色／作品去重；上游未作通过／失败筛选 |
-| WAI-illustrious-SDXL | 4,471 | 作者模型页提供的 **V11 已测试名单**去重；不是当前 v17 的逐项验证，原表仅有角色触发词 |
+将 `MODEL` 和 `CLIP` 接入 Loader，添加本机 LoRA 后连接到后续采样流程。第二权重留空时跟随第一权重；关闭的条目不加载。
 
-| 画师来源 | 条目数 | 收录依据 |
-|---|---:|---|
-| Anima | 15,879 | AnimaDex 公开画师目录 |
-| Anima 2.9B | 52,375 | BetaDoggo 的 Anima 2.9B Preview V1 画师候选 |
-| Krea 2 | 67 | 本地目录通过名单中的画师记录 |
-| MOSS-Image | 146 | 本地目录中明确以画师命名的风格记录，未声称逐项通过 |
-| Danbooru | 34,196 | BetaDoggo 发布的 Danbooru 2024-12-10 画师标签快照，不属于某一模型的通过名单 |
+使用 LC Save Image 保存图片时，[RainSounds 维护的 LC123 分支](https://github.com/RocketM/ComfyUI_LC123_nodes)支持识别本插件的 Loader / Stack，将有效 LoRA 及权重写入图片元数据。
 
-来源链接与处理范围见 [data/sources.json](data/sources.json)，第三方声明见 [NOTICE.md](NOTICE.md)。中文角色名沿用已有译名与来源；缺少可靠译名时直接显示原标签。
+---
 
-## 目录
-
-```text
-backend/wildcard/   Wildcard 节点、词表引擎、API 与旧版兼容
-backend/lora/       LoRA 加载、Stack 和本地模型库
-web/wildcard/       Wildcard 界面
-web/lora/           LoRA 分组界面
-data/              离线运行词表与来源说明
-examples/          示例工作流
-licenses/          第三方许可证
-```
-
-运行词表采用 JSON 或 gzip 压缩 JSON，由插件自动读取。仓库不包含设计截图、开发日志、测试服务、参考项目源码或模型文件。
+[数据来源与收录范围](data/sources.json) · [第三方声明](NOTICE.md) · [MIT 许可证](LICENSE) · [项目开发 skill](.agents/skills/rainsounds-development/SKILL.md)

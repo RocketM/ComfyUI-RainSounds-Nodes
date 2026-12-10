@@ -1,6 +1,6 @@
 """Group LoRA Loader: independent grouped UI and model/CLIP row strengths.
 
-The visual library and group editor live in web/rs_group_lora_loader.js. Groups
+The visual library and group editor live in web/lora/rs_group_lora_loader.js. Groups
 are workflow properties; the hidden lora_rows input carries ordered rows with
 on/lora/strength and optional strengthTwo (CLIP, defaulting to model strength).
 This module is separate from the original LC loader to simplify upstream updates.
@@ -10,14 +10,12 @@ from __future__ import annotations
 
 import json
 
-import folder_paths
-
 import comfy.sd
 import comfy.utils
 
 from server import PromptServer
 
-from .library import register_routes
+from .library import register_routes, resolve_lora
 from .weights import row_strengths
 
 NODE_NAME = "RainSoundsGroupLoraLoader"
@@ -71,10 +69,10 @@ class RainSoundsGroupLoraLoader:
             strength_model, strength_clip = row_strengths(row)
             if not isinstance(name, str) or not name or name.lower() == "none" or (strength_model == 0.0 and strength_clip == 0.0):
                 continue
-            path = folder_paths.get_full_path("loras", name)
-            if not path:
-                # a saved row can outlive the file it points at (renamed/deleted lora); skip it rather than
-                # failing the whole graph, same as the referenced LoRA-file-missing case in the stock loader
+            try:
+                path = str(resolve_lora(name))
+            except FileNotFoundError:
+                # A saved row can outlive the file it references.
                 continue
 
             if path in cache:
@@ -92,4 +90,4 @@ register_routes(PromptServer.instance.routes)
 
 
 NODE_CLASS_MAPPINGS = {NODE_NAME: RainSoundsGroupLoraLoader}
-NODE_DISPLAY_NAME_MAPPINGS = {NODE_NAME: "Group LoRA Loader 🎚️"}
+NODE_DISPLAY_NAME_MAPPINGS = {NODE_NAME: "Group LoRA Loader"}

@@ -1,23 +1,30 @@
 {
-  "id": "5836308f-13a7-4c71-9aa4-d2812b50d5e9",
+  "id": "26c2e63d-067c-4558-8dac-11832ffc6581",
   "revision": 0,
-  "last_node_id": 11,
-  "last_link_id": 10,
+  "last_node_id": 10,
+  "last_link_id": 9,
   "nodes": [
     {
       "id": 1,
       "type": "TagForge_Character",
       "pos": [
-        80,
-        180
+        60,
+        60
       ],
       "size": [
-        360,
-        970
+        340,
+        188
       ],
       "flags": {},
       "order": 0,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "TagForge_Character",
+        "tf_state": {
+          "enabled": true,
+          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"species\": {\"mode\": \"off\"}, \"age\": {\"mode\": \"off\"}, \"skin\": {\"mode\": \"off\"}, \"body_shape\": {\"mode\": \"off\"}, \"hair_color\": {\"mode\": \"off\"}, \"hair_length\": {\"mode\": \"off\"}, \"hair_front\": {\"mode\": \"off\"}, \"hair_side\": {\"mode\": \"off\"}, \"hair_back\": {\"mode\": \"off\"}, \"hair_detail_1\": {\"mode\": \"off\"}, \"hair_detail_2\": {\"mode\": \"off\"}, \"hair_detail_3\": {\"mode\": \"off\"}, \"hair_texture\": {\"mode\": \"off\"}, \"hair_coloring\": {\"mode\": \"off\"}, \"eye_color\": {\"mode\": \"off\"}, \"eye_shape\": {\"mode\": \"off\"}, \"eyebrows\": {\"mode\": \"off\"}, \"eyelashes\": {\"mode\": \"off\"}, \"lips\": {\"mode\": \"off\"}, \"mole\": {\"mode\": \"off\"}, \"skin_detail\": {\"mode\": \"off\"}, \"ears\": {\"mode\": \"off\"}, \"horns\": {\"mode\": \"off\"}, \"tail\": {\"mode\": \"off\"}, \"wings\": {\"mode\": \"off\"}}, \"profile\": \"anima\", \"appearance_enabled\": false, \"full_appearance\": false, \"full_clothing\": false, \"character\": {\"version\": 2, \"series\": \"\", \"mode\": \"off\", \"selected_id\": \"\", \"query\": \"\", \"gender\": \"\", \"series_mode\": \"off\"}, \"profile_states\": {}}"
+        }
+      },
       "inputs": [
         {
           "localized_name": "总开关",
@@ -40,49 +47,17 @@
       ],
       "outputs": [
         {
-          "localized_name": "组合",
-          "name": "组合",
+          "localized_name": "提示词",
+          "name": "提示词",
           "type": "STRING",
           "links": [
             1
           ]
-        },
-        {
-          "localized_name": "身份",
-          "name": "身份",
-          "type": "STRING",
-          "links": null
-        },
-        {
-          "localized_name": "外观",
-          "name": "外观",
-          "type": "STRING",
-          "links": null
-        },
-        {
-          "localized_name": "记录",
-          "name": "记录",
-          "type": "STRING",
-          "links": null
-        },
-        {
-          "localized_name": "服装",
-          "name": "服装",
-          "type": "STRING",
-          "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "TagForge_Character",
-        "tf_error": "",
-        "tf_state": {
-          "enabled": true,
-          "selection": "{\"version\":3,\"random_mode\":\"partial\",\"outfit_mode\":\"ensemble\",\"scene_mode\":\"outdoor\",\"fields\":{\"species\":{\"mode\":\"off\"},\"age\":{\"mode\":\"off\"},\"skin\":{\"mode\":\"off\"},\"body_shape\":{\"mode\":\"off\"},\"hair_color\":{\"mode\":\"off\"},\"hair_length\":{\"mode\":\"off\"},\"hair_front\":{\"mode\":\"fixed\",\"ids\":[\"84cf1b460a56cb\"]},\"hair_side\":{\"mode\":\"off\"},\"hair_back\":{\"mode\":\"off\"},\"hair_detail_1\":{\"mode\":\"off\"},\"hair_detail_2\":{\"mode\":\"off\"},\"hair_detail_3\":{\"mode\":\"off\"},\"hair_texture\":{\"mode\":\"off\"},\"hair_coloring\":{\"mode\":\"off\"},\"eye_color\":{\"mode\":\"random\"},\"eye_shape\":{\"mode\":\"off\"},\"eyebrows\":{\"mode\":\"off\"},\"eyelashes\":{\"mode\":\"off\"},\"lips\":{\"mode\":\"off\"},\"mole\":{\"mode\":\"off\"},\"skin_detail\":{\"mode\":\"off\"},\"ears\":{\"mode\":\"off\"},\"horns\":{\"mode\":\"off\"},\"tail\":{\"mode\":\"off\"},\"wings\":{\"mode\":\"off\"}},\"profile\":\"anima29b\",\"appearance_enabled\":true,\"character\":{\"version\":2,\"mode\":\"fixed\",\"selected_id\":\"nefer_(genshin_impact)\",\"series\":\"genshin_impact\",\"series_mode\":\"fixed\",\"query\":\"\",\"gender\":\"\",\"series_label\":\"原神\",\"selected_label\":\"奈芙尔\"},\"profile_states\":{\"anima\":{\"version\":2,\"series\":\"\",\"mode\":\"off\",\"selected_id\":\"\",\"query\":\"\",\"gender\":\"\",\"series_mode\":\"off\"}},\"full_appearance\":false,\"full_clothing\":false}"
-        }
-      },
       "widgets_values": [
         true,
-        "{\"version\":3,\"random_mode\":\"partial\",\"outfit_mode\":\"ensemble\",\"scene_mode\":\"outdoor\",\"fields\":{\"species\":{\"mode\":\"off\"},\"age\":{\"mode\":\"off\"},\"skin\":{\"mode\":\"off\"},\"body_shape\":{\"mode\":\"off\"},\"hair_color\":{\"mode\":\"off\"},\"hair_length\":{\"mode\":\"off\"},\"hair_front\":{\"mode\":\"fixed\",\"ids\":[\"84cf1b460a56cb\"]},\"hair_side\":{\"mode\":\"off\"},\"hair_back\":{\"mode\":\"off\"},\"hair_detail_1\":{\"mode\":\"off\"},\"hair_detail_2\":{\"mode\":\"off\"},\"hair_detail_3\":{\"mode\":\"off\"},\"hair_texture\":{\"mode\":\"off\"},\"hair_coloring\":{\"mode\":\"off\"},\"eye_color\":{\"mode\":\"random\"},\"eye_shape\":{\"mode\":\"off\"},\"eyebrows\":{\"mode\":\"off\"},\"eyelashes\":{\"mode\":\"off\"},\"lips\":{\"mode\":\"off\"},\"mole\":{\"mode\":\"off\"},\"skin_detail\":{\"mode\":\"off\"},\"ears\":{\"mode\":\"off\"},\"horns\":{\"mode\":\"off\"},\"tail\":{\"mode\":\"off\"},\"wings\":{\"mode\":\"off\"}},\"profile\":\"anima29b\",\"appearance_enabled\":true,\"character\":{\"version\":2,\"mode\":\"fixed\",\"selected_id\":\"nefer_(genshin_impact)\",\"series\":\"genshin_impact\",\"series_mode\":\"fixed\",\"query\":\"\",\"gender\":\"\",\"series_label\":\"原神\",\"selected_label\":\"奈芙尔\"},\"profile_states\":{\"anima\":{\"version\":2,\"series\":\"\",\"mode\":\"off\",\"selected_id\":\"\",\"query\":\"\",\"gender\":\"\",\"series_mode\":\"off\"}},\"full_appearance\":false,\"full_clothing\":false}",
+        "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"species\": {\"mode\": \"off\"}, \"age\": {\"mode\": \"off\"}, \"skin\": {\"mode\": \"off\"}, \"body_shape\": {\"mode\": \"off\"}, \"hair_color\": {\"mode\": \"off\"}, \"hair_length\": {\"mode\": \"off\"}, \"hair_front\": {\"mode\": \"off\"}, \"hair_side\": {\"mode\": \"off\"}, \"hair_back\": {\"mode\": \"off\"}, \"hair_detail_1\": {\"mode\": \"off\"}, \"hair_detail_2\": {\"mode\": \"off\"}, \"hair_detail_3\": {\"mode\": \"off\"}, \"hair_texture\": {\"mode\": \"off\"}, \"hair_coloring\": {\"mode\": \"off\"}, \"eye_color\": {\"mode\": \"off\"}, \"eye_shape\": {\"mode\": \"off\"}, \"eyebrows\": {\"mode\": \"off\"}, \"eyelashes\": {\"mode\": \"off\"}, \"lips\": {\"mode\": \"off\"}, \"mole\": {\"mode\": \"off\"}, \"skin_detail\": {\"mode\": \"off\"}, \"ears\": {\"mode\": \"off\"}, \"horns\": {\"mode\": \"off\"}, \"tail\": {\"mode\": \"off\"}, \"wings\": {\"mode\": \"off\"}}, \"profile\": \"anima\", \"appearance_enabled\": false, \"full_appearance\": false, \"full_clothing\": false, \"character\": {\"version\": 2, \"series\": \"\", \"mode\": \"off\", \"selected_id\": \"\", \"query\": \"\", \"gender\": \"\", \"series_mode\": \"off\"}, \"profile_states\": {}}",
         null,
         null,
         null,
@@ -118,23 +93,30 @@
       ],
       "widgets_values_named": {
         "enabled": true,
-        "selection": "{\"version\":3,\"random_mode\":\"partial\",\"outfit_mode\":\"ensemble\",\"scene_mode\":\"outdoor\",\"fields\":{\"species\":{\"mode\":\"off\"},\"age\":{\"mode\":\"off\"},\"skin\":{\"mode\":\"off\"},\"body_shape\":{\"mode\":\"off\"},\"hair_color\":{\"mode\":\"off\"},\"hair_length\":{\"mode\":\"off\"},\"hair_front\":{\"mode\":\"fixed\",\"ids\":[\"84cf1b460a56cb\"]},\"hair_side\":{\"mode\":\"off\"},\"hair_back\":{\"mode\":\"off\"},\"hair_detail_1\":{\"mode\":\"off\"},\"hair_detail_2\":{\"mode\":\"off\"},\"hair_detail_3\":{\"mode\":\"off\"},\"hair_texture\":{\"mode\":\"off\"},\"hair_coloring\":{\"mode\":\"off\"},\"eye_color\":{\"mode\":\"random\"},\"eye_shape\":{\"mode\":\"off\"},\"eyebrows\":{\"mode\":\"off\"},\"eyelashes\":{\"mode\":\"off\"},\"lips\":{\"mode\":\"off\"},\"mole\":{\"mode\":\"off\"},\"skin_detail\":{\"mode\":\"off\"},\"ears\":{\"mode\":\"off\"},\"horns\":{\"mode\":\"off\"},\"tail\":{\"mode\":\"off\"},\"wings\":{\"mode\":\"off\"}},\"profile\":\"anima29b\",\"appearance_enabled\":true,\"character\":{\"version\":2,\"mode\":\"fixed\",\"selected_id\":\"nefer_(genshin_impact)\",\"series\":\"genshin_impact\",\"series_mode\":\"fixed\",\"query\":\"\",\"gender\":\"\",\"series_label\":\"原神\",\"selected_label\":\"奈芙尔\"},\"profile_states\":{\"anima\":{\"version\":2,\"series\":\"\",\"mode\":\"off\",\"selected_id\":\"\",\"query\":\"\",\"gender\":\"\",\"series_mode\":\"off\"}},\"full_appearance\":false,\"full_clothing\":false}"
+        "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"species\": {\"mode\": \"off\"}, \"age\": {\"mode\": \"off\"}, \"skin\": {\"mode\": \"off\"}, \"body_shape\": {\"mode\": \"off\"}, \"hair_color\": {\"mode\": \"off\"}, \"hair_length\": {\"mode\": \"off\"}, \"hair_front\": {\"mode\": \"off\"}, \"hair_side\": {\"mode\": \"off\"}, \"hair_back\": {\"mode\": \"off\"}, \"hair_detail_1\": {\"mode\": \"off\"}, \"hair_detail_2\": {\"mode\": \"off\"}, \"hair_detail_3\": {\"mode\": \"off\"}, \"hair_texture\": {\"mode\": \"off\"}, \"hair_coloring\": {\"mode\": \"off\"}, \"eye_color\": {\"mode\": \"off\"}, \"eye_shape\": {\"mode\": \"off\"}, \"eyebrows\": {\"mode\": \"off\"}, \"eyelashes\": {\"mode\": \"off\"}, \"lips\": {\"mode\": \"off\"}, \"mole\": {\"mode\": \"off\"}, \"skin_detail\": {\"mode\": \"off\"}, \"ears\": {\"mode\": \"off\"}, \"horns\": {\"mode\": \"off\"}, \"tail\": {\"mode\": \"off\"}, \"wings\": {\"mode\": \"off\"}}, \"profile\": \"anima\", \"appearance_enabled\": false, \"full_appearance\": false, \"full_clothing\": false, \"character\": {\"version\": 2, \"series\": \"\", \"mode\": \"off\", \"selected_id\": \"\", \"query\": \"\", \"gender\": \"\", \"series_mode\": \"off\"}, \"profile_states\": {}}"
       }
     },
     {
       "id": 2,
       "type": "TagForge_Clothing",
       "pos": [
-        500,
-        180
+        470,
+        60
       ],
       "size": [
-        360,
-        468
+        340,
+        448
       ],
       "flags": {},
       "order": 1,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "TagForge_Clothing",
+        "tf_state": {
+          "enabled": true,
+          "selection": "{\"version\":3,\"random_mode\":\"manual\",\"outfit_mode\":\"cosplay\",\"scene_mode\":\"outdoor\",\"fields\":{\"outfit\":{\"mode\":\"off\"},\"dress\":{\"mode\":\"off\"},\"cosplay\":{\"mode\":\"fixed\",\"ids\":[\"f36ac1a9ec3aad2a\"]},\"top\":{\"mode\":\"off\"},\"top_color\":{\"mode\":\"off\"},\"bottom\":{\"mode\":\"off\"},\"bottom_color\":{\"mode\":\"off\"},\"dress_color\":{\"mode\":\"off\"},\"outerwear\":{\"mode\":\"off\"},\"outerwear_color\":{\"mode\":\"off\"},\"innerwear\":{\"mode\":\"off\"},\"underskirt\":{\"mode\":\"off\"},\"socks\":{\"mode\":\"off\"},\"socks_color\":{\"mode\":\"off\"},\"footwear\":{\"mode\":\"off\"},\"footwear_color\":{\"mode\":\"off\"},\"collar\":{\"mode\":\"off\"},\"sleeves\":{\"mode\":\"off\"},\"hem\":{\"mode\":\"off\"},\"garment_details\":{\"mode\":\"off\"},\"fabric\":{\"mode\":\"off\"},\"pattern\":{\"mode\":\"off\"},\"fashion\":{\"mode\":\"off\"}}}"
+        }
+      },
       "inputs": [
         {
           "localized_name": "总开关",
@@ -163,24 +145,11 @@
           "links": [
             2
           ]
-        },
-        {
-          "localized_name": "记录",
-          "name": "记录",
-          "type": "STRING",
-          "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "TagForge_Clothing",
-        "tf_state": {
-          "enabled": true,
-          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"outfit\": {\"mode\": \"off\"}, \"dress\": {\"mode\": \"off\"}, \"cosplay\": {\"mode\": \"off\"}, \"top\": {\"mode\": \"off\"}, \"top_color\": {\"mode\": \"off\"}, \"bottom\": {\"mode\": \"off\"}, \"bottom_color\": {\"mode\": \"off\"}, \"dress_color\": {\"mode\": \"off\"}, \"outerwear\": {\"mode\": \"off\"}, \"outerwear_color\": {\"mode\": \"off\"}, \"innerwear\": {\"mode\": \"off\"}, \"underskirt\": {\"mode\": \"off\"}, \"socks\": {\"mode\": \"off\"}, \"socks_color\": {\"mode\": \"off\"}, \"footwear\": {\"mode\": \"off\"}, \"footwear_color\": {\"mode\": \"off\"}, \"collar\": {\"mode\": \"off\"}, \"sleeves\": {\"mode\": \"off\"}, \"hem\": {\"mode\": \"off\"}, \"garment_details\": {\"mode\": \"off\"}, \"fabric\": {\"mode\": \"off\"}, \"pattern\": {\"mode\": \"off\"}, \"fashion\": {\"mode\": \"off\"}}}"
-        }
-      },
       "widgets_values": [
         true,
-        "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"outfit\": {\"mode\": \"off\"}, \"dress\": {\"mode\": \"off\"}, \"cosplay\": {\"mode\": \"off\"}, \"top\": {\"mode\": \"off\"}, \"top_color\": {\"mode\": \"off\"}, \"bottom\": {\"mode\": \"off\"}, \"bottom_color\": {\"mode\": \"off\"}, \"dress_color\": {\"mode\": \"off\"}, \"outerwear\": {\"mode\": \"off\"}, \"outerwear_color\": {\"mode\": \"off\"}, \"innerwear\": {\"mode\": \"off\"}, \"underskirt\": {\"mode\": \"off\"}, \"socks\": {\"mode\": \"off\"}, \"socks_color\": {\"mode\": \"off\"}, \"footwear\": {\"mode\": \"off\"}, \"footwear_color\": {\"mode\": \"off\"}, \"collar\": {\"mode\": \"off\"}, \"sleeves\": {\"mode\": \"off\"}, \"hem\": {\"mode\": \"off\"}, \"garment_details\": {\"mode\": \"off\"}, \"fabric\": {\"mode\": \"off\"}, \"pattern\": {\"mode\": \"off\"}, \"fashion\": {\"mode\": \"off\"}}}",
+        "{\"version\":3,\"random_mode\":\"manual\",\"outfit_mode\":\"cosplay\",\"scene_mode\":\"outdoor\",\"fields\":{\"outfit\":{\"mode\":\"off\"},\"dress\":{\"mode\":\"off\"},\"cosplay\":{\"mode\":\"fixed\",\"ids\":[\"f36ac1a9ec3aad2a\"]},\"top\":{\"mode\":\"off\"},\"top_color\":{\"mode\":\"off\"},\"bottom\":{\"mode\":\"off\"},\"bottom_color\":{\"mode\":\"off\"},\"dress_color\":{\"mode\":\"off\"},\"outerwear\":{\"mode\":\"off\"},\"outerwear_color\":{\"mode\":\"off\"},\"innerwear\":{\"mode\":\"off\"},\"underskirt\":{\"mode\":\"off\"},\"socks\":{\"mode\":\"off\"},\"socks_color\":{\"mode\":\"off\"},\"footwear\":{\"mode\":\"off\"},\"footwear_color\":{\"mode\":\"off\"},\"collar\":{\"mode\":\"off\"},\"sleeves\":{\"mode\":\"off\"},\"hem\":{\"mode\":\"off\"},\"garment_details\":{\"mode\":\"off\"},\"fabric\":{\"mode\":\"off\"},\"pattern\":{\"mode\":\"off\"},\"fashion\":{\"mode\":\"off\"}}}",
         null,
         null,
         null,
@@ -209,23 +178,30 @@
       ],
       "widgets_values_named": {
         "enabled": true,
-        "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"outfit\": {\"mode\": \"off\"}, \"dress\": {\"mode\": \"off\"}, \"cosplay\": {\"mode\": \"off\"}, \"top\": {\"mode\": \"off\"}, \"top_color\": {\"mode\": \"off\"}, \"bottom\": {\"mode\": \"off\"}, \"bottom_color\": {\"mode\": \"off\"}, \"dress_color\": {\"mode\": \"off\"}, \"outerwear\": {\"mode\": \"off\"}, \"outerwear_color\": {\"mode\": \"off\"}, \"innerwear\": {\"mode\": \"off\"}, \"underskirt\": {\"mode\": \"off\"}, \"socks\": {\"mode\": \"off\"}, \"socks_color\": {\"mode\": \"off\"}, \"footwear\": {\"mode\": \"off\"}, \"footwear_color\": {\"mode\": \"off\"}, \"collar\": {\"mode\": \"off\"}, \"sleeves\": {\"mode\": \"off\"}, \"hem\": {\"mode\": \"off\"}, \"garment_details\": {\"mode\": \"off\"}, \"fabric\": {\"mode\": \"off\"}, \"pattern\": {\"mode\": \"off\"}, \"fashion\": {\"mode\": \"off\"}}}"
+        "selection": "{\"version\":3,\"random_mode\":\"manual\",\"outfit_mode\":\"cosplay\",\"scene_mode\":\"outdoor\",\"fields\":{\"outfit\":{\"mode\":\"off\"},\"dress\":{\"mode\":\"off\"},\"cosplay\":{\"mode\":\"fixed\",\"ids\":[\"f36ac1a9ec3aad2a\"]},\"top\":{\"mode\":\"off\"},\"top_color\":{\"mode\":\"off\"},\"bottom\":{\"mode\":\"off\"},\"bottom_color\":{\"mode\":\"off\"},\"dress_color\":{\"mode\":\"off\"},\"outerwear\":{\"mode\":\"off\"},\"outerwear_color\":{\"mode\":\"off\"},\"innerwear\":{\"mode\":\"off\"},\"underskirt\":{\"mode\":\"off\"},\"socks\":{\"mode\":\"off\"},\"socks_color\":{\"mode\":\"off\"},\"footwear\":{\"mode\":\"off\"},\"footwear_color\":{\"mode\":\"off\"},\"collar\":{\"mode\":\"off\"},\"sleeves\":{\"mode\":\"off\"},\"hem\":{\"mode\":\"off\"},\"garment_details\":{\"mode\":\"off\"},\"fabric\":{\"mode\":\"off\"},\"pattern\":{\"mode\":\"off\"},\"fashion\":{\"mode\":\"off\"}}}"
       }
     },
     {
       "id": 3,
       "type": "TagForge_Accessories",
       "pos": [
-        920,
-        180
+        880,
+        60
       ],
       "size": [
-        360,
-        598
+        340,
+        578
       ],
       "flags": {},
       "order": 2,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "TagForge_Accessories",
+        "tf_state": {
+          "enabled": true,
+          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"makeup\": {\"mode\": \"off\"}, \"hat\": {\"mode\": \"off\"}, \"hat_color\": {\"mode\": \"off\"}, \"hair_accessory_1\": {\"mode\": \"off\"}, \"hair_accessory_2\": {\"mode\": \"off\"}, \"veil\": {\"mode\": \"off\"}, \"glasses\": {\"mode\": \"off\"}, \"mask\": {\"mode\": \"off\"}, \"earrings\": {\"mode\": \"off\"}, \"necklace\": {\"mode\": \"off\"}, \"neckwear\": {\"mode\": \"off\"}, \"brooch\": {\"mode\": \"off\"}, \"gloves\": {\"mode\": \"off\"}, \"bracelet\": {\"mode\": \"off\"}, \"ring\": {\"mode\": \"off\"}, \"nail\": {\"mode\": \"off\"}, \"belt\": {\"mode\": \"off\"}, \"leg_accessory\": {\"mode\": \"off\"}, \"bag\": {\"mode\": \"off\"}, \"fantasy_accessory\": {\"mode\": \"off\"}}}"
+        }
+      },
       "inputs": [
         {
           "localized_name": "总开关",
@@ -254,21 +230,8 @@
           "links": [
             3
           ]
-        },
-        {
-          "localized_name": "记录",
-          "name": "记录",
-          "type": "STRING",
-          "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "TagForge_Accessories",
-        "tf_state": {
-          "enabled": true,
-          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"makeup\": {\"mode\": \"off\"}, \"hat\": {\"mode\": \"off\"}, \"hat_color\": {\"mode\": \"off\"}, \"hair_accessory_1\": {\"mode\": \"off\"}, \"hair_accessory_2\": {\"mode\": \"off\"}, \"veil\": {\"mode\": \"off\"}, \"glasses\": {\"mode\": \"off\"}, \"mask\": {\"mode\": \"off\"}, \"earrings\": {\"mode\": \"off\"}, \"necklace\": {\"mode\": \"off\"}, \"neckwear\": {\"mode\": \"off\"}, \"brooch\": {\"mode\": \"off\"}, \"gloves\": {\"mode\": \"off\"}, \"bracelet\": {\"mode\": \"off\"}, \"ring\": {\"mode\": \"off\"}, \"nail\": {\"mode\": \"off\"}, \"belt\": {\"mode\": \"off\"}, \"leg_accessory\": {\"mode\": \"off\"}, \"bag\": {\"mode\": \"off\"}, \"fantasy_accessory\": {\"mode\": \"off\"}}}"
-        }
-      },
       "widgets_values": [
         true,
         "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"makeup\": {\"mode\": \"off\"}, \"hat\": {\"mode\": \"off\"}, \"hat_color\": {\"mode\": \"off\"}, \"hair_accessory_1\": {\"mode\": \"off\"}, \"hair_accessory_2\": {\"mode\": \"off\"}, \"veil\": {\"mode\": \"off\"}, \"glasses\": {\"mode\": \"off\"}, \"mask\": {\"mode\": \"off\"}, \"earrings\": {\"mode\": \"off\"}, \"necklace\": {\"mode\": \"off\"}, \"neckwear\": {\"mode\": \"off\"}, \"brooch\": {\"mode\": \"off\"}, \"gloves\": {\"mode\": \"off\"}, \"bracelet\": {\"mode\": \"off\"}, \"ring\": {\"mode\": \"off\"}, \"nail\": {\"mode\": \"off\"}, \"belt\": {\"mode\": \"off\"}, \"leg_accessory\": {\"mode\": \"off\"}, \"bag\": {\"mode\": \"off\"}, \"fantasy_accessory\": {\"mode\": \"off\"}}}",
@@ -303,16 +266,23 @@
       "id": 4,
       "type": "TagForge_Action",
       "pos": [
-        1340,
-        180
+        60,
+        738
       ],
       "size": [
-        360,
-        468
+        340,
+        448
       ],
       "flags": {},
       "order": 3,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "TagForge_Action",
+        "tf_state": {
+          "enabled": true,
+          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"pose\": {\"mode\": \"off\"}, \"body_direction\": {\"mode\": \"off\"}, \"body_posture\": {\"mode\": \"off\"}, \"head_direction\": {\"mode\": \"off\"}, \"gaze\": {\"mode\": \"off\"}, \"eye_action\": {\"mode\": \"off\"}, \"mouth_action\": {\"mode\": \"off\"}, \"expression\": {\"mode\": \"off\"}, \"hand_action_1\": {\"mode\": \"off\"}, \"hand_action_2\": {\"mode\": \"off\"}, \"leg_action\": {\"mode\": \"off\"}, \"movement\": {\"mode\": \"off\"}, \"activity\": {\"mode\": \"off\"}, \"interaction\": {\"mode\": \"off\"}}}"
+        }
+      },
       "inputs": [
         {
           "localized_name": "总开关",
@@ -341,21 +311,8 @@
           "links": [
             4
           ]
-        },
-        {
-          "localized_name": "记录",
-          "name": "记录",
-          "type": "STRING",
-          "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "TagForge_Action",
-        "tf_state": {
-          "enabled": true,
-          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"pose\": {\"mode\": \"off\"}, \"body_direction\": {\"mode\": \"off\"}, \"body_posture\": {\"mode\": \"off\"}, \"head_direction\": {\"mode\": \"off\"}, \"gaze\": {\"mode\": \"off\"}, \"eye_action\": {\"mode\": \"off\"}, \"mouth_action\": {\"mode\": \"off\"}, \"expression\": {\"mode\": \"off\"}, \"hand_action_1\": {\"mode\": \"off\"}, \"hand_action_2\": {\"mode\": \"off\"}, \"leg_action\": {\"mode\": \"off\"}, \"movement\": {\"mode\": \"off\"}, \"activity\": {\"mode\": \"off\"}, \"interaction\": {\"mode\": \"off\"}}}"
-        }
-      },
       "widgets_values": [
         true,
         "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"pose\": {\"mode\": \"off\"}, \"body_direction\": {\"mode\": \"off\"}, \"body_posture\": {\"mode\": \"off\"}, \"head_direction\": {\"mode\": \"off\"}, \"gaze\": {\"mode\": \"off\"}, \"eye_action\": {\"mode\": \"off\"}, \"mouth_action\": {\"mode\": \"off\"}, \"expression\": {\"mode\": \"off\"}, \"hand_action_1\": {\"mode\": \"off\"}, \"hand_action_2\": {\"mode\": \"off\"}, \"leg_action\": {\"mode\": \"off\"}, \"movement\": {\"mode\": \"off\"}, \"activity\": {\"mode\": \"off\"}, \"interaction\": {\"mode\": \"off\"}}}",
@@ -384,16 +341,23 @@
       "id": 5,
       "type": "TagForge_Props",
       "pos": [
-        500,
-        980
+        470,
+        738
       ],
       "size": [
-        360,
-        182
+        340,
+        162
       ],
       "flags": {},
       "order": 4,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "TagForge_Props",
+        "tf_state": {
+          "enabled": true,
+          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"prop_1\": {\"mode\": \"off\"}, \"prop_2\": {\"mode\": \"off\"}, \"holding\": {\"mode\": \"off\"}}}"
+        }
+      },
       "inputs": [
         {
           "localized_name": "总开关",
@@ -422,21 +386,8 @@
           "links": [
             5
           ]
-        },
-        {
-          "localized_name": "记录",
-          "name": "记录",
-          "type": "STRING",
-          "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "TagForge_Props",
-        "tf_state": {
-          "enabled": true,
-          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"prop_1\": {\"mode\": \"off\"}, \"prop_2\": {\"mode\": \"off\"}, \"holding\": {\"mode\": \"off\"}}}"
-        }
-      },
       "widgets_values": [
         true,
         "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"prop_1\": {\"mode\": \"off\"}, \"prop_2\": {\"mode\": \"off\"}, \"holding\": {\"mode\": \"off\"}}}",
@@ -454,16 +405,23 @@
       "id": 6,
       "type": "TagForge_Scene",
       "pos": [
-        920,
-        980
+        880,
+        738
       ],
       "size": [
-        360,
-        312
+        340,
+        292
       ],
       "flags": {},
       "order": 5,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "TagForge_Scene",
+        "tf_state": {
+          "enabled": true,
+          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"indoor\": {\"mode\": \"off\"}, \"outdoor\": {\"mode\": \"off\"}, \"fantasy_scene\": {\"mode\": \"off\"}, \"time\": {\"mode\": \"off\"}, \"season\": {\"mode\": \"off\"}, \"weather\": {\"mode\": \"off\"}, \"sky\": {\"mode\": \"off\"}, \"event\": {\"mode\": \"off\"}, \"historical_era\": {\"mode\": \"off\"}}}"
+        }
+      },
       "inputs": [
         {
           "localized_name": "总开关",
@@ -492,21 +450,8 @@
           "links": [
             6
           ]
-        },
-        {
-          "localized_name": "记录",
-          "name": "记录",
-          "type": "STRING",
-          "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "TagForge_Scene",
-        "tf_state": {
-          "enabled": true,
-          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"indoor\": {\"mode\": \"off\"}, \"outdoor\": {\"mode\": \"off\"}, \"fantasy_scene\": {\"mode\": \"off\"}, \"time\": {\"mode\": \"off\"}, \"season\": {\"mode\": \"off\"}, \"weather\": {\"mode\": \"off\"}, \"sky\": {\"mode\": \"off\"}, \"event\": {\"mode\": \"off\"}, \"historical_era\": {\"mode\": \"off\"}}}"
-        }
-      },
       "widgets_values": [
         true,
         "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"indoor\": {\"mode\": \"off\"}, \"outdoor\": {\"mode\": \"off\"}, \"fantasy_scene\": {\"mode\": \"off\"}, \"time\": {\"mode\": \"off\"}, \"season\": {\"mode\": \"off\"}, \"weather\": {\"mode\": \"off\"}, \"sky\": {\"mode\": \"off\"}, \"event\": {\"mode\": \"off\"}, \"historical_era\": {\"mode\": \"off\"}}}",
@@ -531,16 +476,23 @@
       "id": 7,
       "type": "TagForge_Camera",
       "pos": [
-        1340,
-        980
+        60,
+        1286
       ],
       "size": [
-        360,
-        312
+        340,
+        292
       ],
       "flags": {},
       "order": 6,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "TagForge_Camera",
+        "tf_state": {
+          "enabled": true,
+          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"framing\": {\"mode\": \"off\"}, \"angle\": {\"mode\": \"off\"}, \"perspective\": {\"mode\": \"off\"}, \"composition\": {\"mode\": \"off\"}, \"focus\": {\"mode\": \"off\"}, \"light\": {\"mode\": \"off\"}, \"light_direction\": {\"mode\": \"off\"}, \"light_effect\": {\"mode\": \"off\"}}}"
+        }
+      },
       "inputs": [
         {
           "localized_name": "总开关",
@@ -569,21 +521,8 @@
           "links": [
             7
           ]
-        },
-        {
-          "localized_name": "记录",
-          "name": "记录",
-          "type": "STRING",
-          "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "TagForge_Camera",
-        "tf_state": {
-          "enabled": true,
-          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"framing\": {\"mode\": \"off\"}, \"angle\": {\"mode\": \"off\"}, \"perspective\": {\"mode\": \"off\"}, \"composition\": {\"mode\": \"off\"}, \"focus\": {\"mode\": \"off\"}, \"light\": {\"mode\": \"off\"}, \"light_direction\": {\"mode\": \"off\"}, \"light_effect\": {\"mode\": \"off\"}}}"
-        }
-      },
       "widgets_values": [
         true,
         "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"framing\": {\"mode\": \"off\"}, \"angle\": {\"mode\": \"off\"}, \"perspective\": {\"mode\": \"off\"}, \"composition\": {\"mode\": \"off\"}, \"focus\": {\"mode\": \"off\"}, \"light\": {\"mode\": \"off\"}, \"light_direction\": {\"mode\": \"off\"}, \"light_effect\": {\"mode\": \"off\"}}}",
@@ -606,16 +545,23 @@
       "id": 8,
       "type": "TagForge_Style",
       "pos": [
-        1760,
-        980
+        470,
+        1286
       ],
       "size": [
-        360,
-        364
+        340,
+        370
       ],
       "flags": {},
       "order": 7,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "TagForge_Style",
+        "tf_state": {
+          "enabled": true,
+          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"medium\": {\"mode\": \"off\"}, \"drawing\": {\"mode\": \"off\"}, \"art_style\": {\"mode\": \"off\"}, \"era_style\": {\"mode\": \"off\"}, \"theme_style\": {\"mode\": \"off\"}, \"layout\": {\"mode\": \"off\"}, \"palette\": {\"mode\": \"off\"}, \"visual_effect\": {\"mode\": \"off\"}}, \"artist_source\": \"anima\", \"artist\": {\"mode\": \"off\", \"id\": \"\"}, \"artist_states\": {}, \"artist_weights\": \"0.6,0.3,0.2\"}"
+        }
+      },
       "inputs": [
         {
           "localized_name": "总开关",
@@ -644,24 +590,12 @@
           "links": [
             8
           ]
-        },
-        {
-          "localized_name": "记录",
-          "name": "记录",
-          "type": "STRING",
-          "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "TagForge_Style",
-        "tf_state": {
-          "enabled": true,
-          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"medium\": {\"mode\": \"off\"}, \"drawing\": {\"mode\": \"off\"}, \"art_style\": {\"mode\": \"off\"}, \"era_style\": {\"mode\": \"off\"}, \"theme_style\": {\"mode\": \"off\"}, \"layout\": {\"mode\": \"off\"}, \"palette\": {\"mode\": \"off\"}, \"visual_effect\": {\"mode\": \"off\"}}}"
-        }
-      },
       "widgets_values": [
         true,
-        "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"medium\": {\"mode\": \"off\"}, \"drawing\": {\"mode\": \"off\"}, \"art_style\": {\"mode\": \"off\"}, \"era_style\": {\"mode\": \"off\"}, \"theme_style\": {\"mode\": \"off\"}, \"layout\": {\"mode\": \"off\"}, \"palette\": {\"mode\": \"off\"}, \"visual_effect\": {\"mode\": \"off\"}}}",
+        "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"medium\": {\"mode\": \"off\"}, \"drawing\": {\"mode\": \"off\"}, \"art_style\": {\"mode\": \"off\"}, \"era_style\": {\"mode\": \"off\"}, \"theme_style\": {\"mode\": \"off\"}, \"layout\": {\"mode\": \"off\"}, \"palette\": {\"mode\": \"off\"}, \"visual_effect\": {\"mode\": \"off\"}}, \"artist_source\": \"anima\", \"artist\": {\"mode\": \"off\", \"id\": \"\"}, \"artist_states\": {}, \"artist_weights\": \"0.6,0.3,0.2\"}",
+        null,
         null,
         null,
         null,
@@ -676,31 +610,31 @@
       ],
       "widgets_values_named": {
         "enabled": true,
-        "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"medium\": {\"mode\": \"off\"}, \"drawing\": {\"mode\": \"off\"}, \"art_style\": {\"mode\": \"off\"}, \"era_style\": {\"mode\": \"off\"}, \"theme_style\": {\"mode\": \"off\"}, \"layout\": {\"mode\": \"off\"}, \"palette\": {\"mode\": \"off\"}, \"visual_effect\": {\"mode\": \"off\"}}}"
+        "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"medium\": {\"mode\": \"off\"}, \"drawing\": {\"mode\": \"off\"}, \"art_style\": {\"mode\": \"off\"}, \"era_style\": {\"mode\": \"off\"}, \"theme_style\": {\"mode\": \"off\"}, \"layout\": {\"mode\": \"off\"}, \"palette\": {\"mode\": \"off\"}, \"visual_effect\": {\"mode\": \"off\"}}, \"artist_source\": \"anima\", \"artist\": {\"mode\": \"off\", \"id\": \"\"}, \"artist_states\": {}, \"artist_weights\": \"0.6,0.3,0.2\"}"
       }
     },
     {
       "id": 9,
-      "type": "TagForge_NSFW_Solo",
+      "type": "TagForge_NSFW",
       "pos": [
-        80,
-        1300
+        880,
+        1286
       ],
       "size": [
-        360,
-        58
+        340,
+        552
       ],
       "flags": {},
       "order": 8,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "TagForge_NSFW",
+        "tf_state": {
+          "enabled": false,
+          "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"nsfw_v2_action\": {\"mode\": \"off\"}, \"nsfw_v2_position\": {\"mode\": \"off\"}, \"nsfw_v2_hand\": {\"mode\": \"off\"}, \"nsfw_v2_leg\": {\"mode\": \"off\"}, \"nsfw_v2_mouth\": {\"mode\": \"off\"}, \"nsfw_v2_role\": {\"mode\": \"off\"}, \"nsfw_v2_rhythm\": {\"mode\": \"off\"}, \"nsfw_v2_toy\": {\"mode\": \"off\"}, \"nsfw_v2_wear\": {\"mode\": \"off\"}, \"nsfw_v2_state\": {\"mode\": \"off\"}, \"nsfw_v2_dress_action\": {\"mode\": \"off\"}, \"nsfw_v2_chest\": {\"mode\": \"off\"}, \"nsfw_v2_lower_body\": {\"mode\": \"off\"}, \"nsfw_v2_surface\": {\"mode\": \"off\"}, \"nsfw_v2_expression\": {\"mode\": \"off\"}, \"nsfw_v2_response\": {\"mode\": \"off\"}, \"nsfw_v2_fluid\": {\"mode\": \"off\"}, \"nsfw_v2_setting\": {\"mode\": \"off\"}, \"nsfw_v2_camera\": {\"mode\": \"off\"}, \"nsfw_v2_effect\": {\"mode\": \"off\"}}, \"cast\": \"f\"}"
+        }
+      },
       "inputs": [
-        {
-          "localized_name": "文本输入",
-          "name": "text",
-          "shape": 7,
-          "type": "STRING",
-          "link": null
-        },
         {
           "localized_name": "总开关",
           "name": "enabled",
@@ -709,95 +643,89 @@
             "name": "enabled"
           },
           "link": null
+        },
+        {
+          "localized_name": "文本输入",
+          "name": "text",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "localized_name": "selection",
+          "name": "selection",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "selection"
+          },
+          "link": null
         }
       ],
       "outputs": [
         {
-          "localized_name": "文本输出",
-          "name": "文本输出",
+          "localized_name": "提示词",
+          "name": "提示词",
           "type": "STRING",
           "links": [
             9
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "TagForge_NSFW_Solo"
-      },
       "widgets_values": [
-        false
+        false,
+        "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"nsfw_v2_action\": {\"mode\": \"off\"}, \"nsfw_v2_position\": {\"mode\": \"off\"}, \"nsfw_v2_hand\": {\"mode\": \"off\"}, \"nsfw_v2_leg\": {\"mode\": \"off\"}, \"nsfw_v2_mouth\": {\"mode\": \"off\"}, \"nsfw_v2_role\": {\"mode\": \"off\"}, \"nsfw_v2_rhythm\": {\"mode\": \"off\"}, \"nsfw_v2_toy\": {\"mode\": \"off\"}, \"nsfw_v2_wear\": {\"mode\": \"off\"}, \"nsfw_v2_state\": {\"mode\": \"off\"}, \"nsfw_v2_dress_action\": {\"mode\": \"off\"}, \"nsfw_v2_chest\": {\"mode\": \"off\"}, \"nsfw_v2_lower_body\": {\"mode\": \"off\"}, \"nsfw_v2_surface\": {\"mode\": \"off\"}, \"nsfw_v2_expression\": {\"mode\": \"off\"}, \"nsfw_v2_response\": {\"mode\": \"off\"}, \"nsfw_v2_fluid\": {\"mode\": \"off\"}, \"nsfw_v2_setting\": {\"mode\": \"off\"}, \"nsfw_v2_camera\": {\"mode\": \"off\"}, \"nsfw_v2_effect\": {\"mode\": \"off\"}}, \"cast\": \"f\"}",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       "widgets_values_named": {
-        "enabled": false
+        "enabled": false,
+        "selection": "{\"version\": 3, \"random_mode\": \"manual\", \"outfit_mode\": \"ensemble\", \"scene_mode\": \"outdoor\", \"fields\": {\"nsfw_v2_action\": {\"mode\": \"off\"}, \"nsfw_v2_position\": {\"mode\": \"off\"}, \"nsfw_v2_hand\": {\"mode\": \"off\"}, \"nsfw_v2_leg\": {\"mode\": \"off\"}, \"nsfw_v2_mouth\": {\"mode\": \"off\"}, \"nsfw_v2_role\": {\"mode\": \"off\"}, \"nsfw_v2_rhythm\": {\"mode\": \"off\"}, \"nsfw_v2_toy\": {\"mode\": \"off\"}, \"nsfw_v2_wear\": {\"mode\": \"off\"}, \"nsfw_v2_state\": {\"mode\": \"off\"}, \"nsfw_v2_dress_action\": {\"mode\": \"off\"}, \"nsfw_v2_chest\": {\"mode\": \"off\"}, \"nsfw_v2_lower_body\": {\"mode\": \"off\"}, \"nsfw_v2_surface\": {\"mode\": \"off\"}, \"nsfw_v2_expression\": {\"mode\": \"off\"}, \"nsfw_v2_response\": {\"mode\": \"off\"}, \"nsfw_v2_fluid\": {\"mode\": \"off\"}, \"nsfw_v2_setting\": {\"mode\": \"off\"}, \"nsfw_v2_camera\": {\"mode\": \"off\"}, \"nsfw_v2_effect\": {\"mode\": \"off\"}}, \"cast\": \"f\"}"
       }
     },
     {
       "id": 10,
-      "type": "TagForge_NSFW_Group",
+      "type": "TagForge_Prompt",
       "pos": [
-        500,
-        1300
+        1350,
+        250
       ],
       "size": [
-        360,
-        58
+        400,
+        342
       ],
       "flags": {},
       "order": 9,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "TagForge_Prompt"
+      },
       "inputs": [
         {
-          "localized_name": "文本输入",
-          "name": "text",
-          "shape": 7,
-          "type": "STRING",
+          "name": "parts",
+          "type": "COMFY_AUTOGROW_V3",
           "link": null
         },
-        {
-          "localized_name": "总开关",
-          "name": "enabled",
-          "type": "BOOLEAN",
-          "widget": {
-            "name": "enabled"
-          },
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "localized_name": "文本输出",
-          "name": "文本输出",
-          "type": "STRING",
-          "links": [
-            10
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "TagForge_NSFW_Group"
-      },
-      "widgets_values": [
-        false
-      ],
-      "widgets_values_named": {
-        "enabled": false
-      }
-    },
-    {
-      "id": 11,
-      "type": "TagForge_Prompt",
-      "pos": [
-        1760,
-        180
-      ],
-      "size": [
-        430,
-        650
-      ],
-      "flags": {},
-      "order": 10,
-      "mode": 0,
-      "inputs": [
         {
           "localized_name": "标签0",
           "name": "parts.标签0",
@@ -818,15 +746,6 @@
           "shape": 7,
           "type": "STRING",
           "link": 3
-        },
-        {
-          "localized_name": "补充标签",
-          "name": "extra",
-          "type": "STRING",
-          "widget": {
-            "name": "extra"
-          },
-          "link": null
         },
         {
           "localized_name": "标签3",
@@ -875,7 +794,16 @@
           "name": "parts.标签9",
           "shape": 7,
           "type": "STRING",
-          "link": 10
+          "link": null
+        },
+        {
+          "localized_name": "补充标签",
+          "name": "extra",
+          "type": "STRING",
+          "widget": {
+            "name": "extra"
+          },
+          "link": null
         }
       ],
       "outputs": [
@@ -886,9 +814,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "TagForge_Prompt"
-      },
       "widgets_values": [
         "",
         ""
@@ -904,31 +829,31 @@
       1,
       1,
       0,
-      11,
-      0,
-      "STRING"
-    ],
-    [
-      2,
-      2,
-      0,
-      11,
+      10,
       1,
       "STRING"
     ],
     [
-      3,
-      3,
+      2,
+      2,
       0,
-      11,
+      10,
       2,
       "STRING"
     ],
     [
+      3,
+      3,
+      0,
+      10,
+      3,
+      "STRING"
+    ],
+    [
       4,
       4,
       0,
-      11,
+      10,
       4,
       "STRING"
     ],
@@ -936,7 +861,7 @@
       5,
       5,
       0,
-      11,
+      10,
       5,
       "STRING"
     ],
@@ -944,7 +869,7 @@
       6,
       6,
       0,
-      11,
+      10,
       6,
       "STRING"
     ],
@@ -952,7 +877,7 @@
       7,
       7,
       0,
-      11,
+      10,
       7,
       "STRING"
     ],
@@ -960,7 +885,7 @@
       8,
       8,
       0,
-      11,
+      10,
       8,
       "STRING"
     ],
@@ -968,16 +893,8 @@
       9,
       9,
       0,
-      11,
+      10,
       9,
-      "STRING"
-    ],
-    [
-      10,
-      10,
-      0,
-      11,
-      10,
       "STRING"
     ]
   ],
@@ -985,10 +902,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.62,
+      "scale": 0.72,
       "offset": [
-        40,
-        80
+        0,
+        0
       ]
     }
   },
