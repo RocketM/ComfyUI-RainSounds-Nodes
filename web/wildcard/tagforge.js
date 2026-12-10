@@ -1,6 +1,5 @@
 import { app } from "../../../scripts/app.js";
 import { api } from "../../../scripts/api.js";
-import { ComfyWidgets } from "../../../scripts/widgets.js";
 
 let metadata;
 let activeMenu;
@@ -472,23 +471,12 @@ app.registerExtension({
         if (nodeData.category !== "RainSounds/Wildcard" || !/^TagForge_[A-Z]/.test(nodeData.name)) return;
         metadata ||= request("/catalog");
         const meta = await metadata;
-        const isPrompt = nodeData.name === "TagForge_Prompt";
         const isCharacter = nodeData.name === "TagForge_Character";
         const module = nodeData.name.slice(9).toLowerCase();
         const created = nodeType.prototype.onNodeCreated;
         nodeType.prototype.onNodeCreated = function () {
             created?.apply(this, arguments);
             this.properties ||= {};
-            if (isPrompt) {
-                const extra = widget(this, "extra");
-                if (extra?.inputEl) extra.inputEl.placeholder = "补充标签";
-                const preview = ComfyWidgets.STRING(this, "预览", ["STRING", { multiline: true }], app).widget;
-                preview.options.serialize = false;
-                preview.inputEl.readOnly = true;
-                preview.inputEl.placeholder = "执行后显示合并结果";
-                this.tfPreviewWidget = preview;
-                return;
-            }
             nativeSwitch(this);
             const hidden = widget(this, "selection");
             hidden.type = "tagforge-hidden";
@@ -515,36 +503,25 @@ app.registerExtension({
         const serialize = nodeType.prototype.onSerialize;
         nodeType.prototype.onSerialize = function (info) {
             serialize?.apply(this, arguments);
-            if (!isPrompt) {
-                const named = { enabled: widget(this, "enabled").value, selection: widget(this, "selection").value };
-                info.widgets_values_named = named;
-                info.properties = { ...info.properties, tf_state: clone(named) };
-            }
+            const named = { enabled: widget(this, "enabled").value, selection: widget(this, "selection").value };
+            info.widgets_values_named = named;
+            info.properties = { ...info.properties, tf_state: clone(named) };
         };
         const configure = nodeType.prototype.configure;
         nodeType.prototype.configure = function (info) {
             let data = info;
-            if (!isPrompt) {
-                const named = info.widgets_values_named || info.properties?.tf_state;
-                if (named?.selection) data = { ...info, widgets_values: [named.enabled ?? true, named.selection] };
-            }
+            const named = info.widgets_values_named || info.properties?.tf_state;
+            if (named?.selection) data = { ...info, widgets_values: [named.enabled ?? true, named.selection] };
             const result = configure.call(this, data);
             if (this.properties.tf_last) this.properties.tf_last = clone(this.properties.tf_last);
-            if (isPrompt) this.tfPreviewWidget.value = this.properties.tf_preview || "";
-            else {
-                resize(this);
-                this.tfResolveLabels?.().catch(error => { this.properties.tf_error = error.message; });
-            }
+            resize(this);
+            this.tfResolveLabels?.().catch(error => { this.properties.tf_error = error.message; });
             return result;
         };
         const execute = nodeType.prototype.onExecuted;
         nodeType.prototype.onExecuted = function (message) {
             execute?.apply(this, arguments);
             if (message.tagforge?.[0]) this.properties.tf_last = message.tagforge[0];
-            if (isPrompt && message.text) {
-                this.properties.tf_preview = message.text.join("\n");
-                this.tfPreviewWidget.value = this.properties.tf_preview;
-            }
             this.setDirtyCanvas(true, true);
         };
         const remove = nodeType.prototype.onRemoved;

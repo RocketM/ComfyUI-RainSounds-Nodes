@@ -2,7 +2,7 @@ import json
 from comfy_api.latest import io
 from .engine import CONFIG, default_selection, has_random, select_tags
 from .engine import default_person, person_has_random, select_person
-from .formatting import finish_prompt, merge_prompts
+from .formatting import finish_prompt
 
 
 def prompt_outputs():
@@ -41,24 +41,6 @@ class TagModule(io.ComfyNode):
     def execute(cls, enabled, selection):
         prompt, report = select_tags(cls.module, selection, enabled)
         return prompt_result(prompt, report)
-
-
-class MergeTags(io.ComfyNode):
-    @classmethod
-    def define_schema(cls):
-        return io.Schema(node_id="TagForge_Prompt", display_name="提示词合并",
-                         category="RainSounds/Wildcard",
-                         is_output_node=True,
-                         inputs=[io.Autogrow.Input("parts", template=io.Autogrow.TemplatePrefix(
-                             input=io.String.Input("part", force_input=True), prefix="标签", min=0)),
-                             io.String.Input("extra", default="", multiline=True, display_name="补充标签")],
-                         outputs=prompt_outputs())
-
-    @classmethod
-    def execute(cls, parts, extra):
-        # Do not rewrite weights or character parentheses supplied by connected nodes.
-        prompt = merge_prompts([*parts.values(), extra])
-        return io.NodeOutput(prompt, ui={"text": [prompt]})
 
 
 class Person(io.ComfyNode):
@@ -109,4 +91,3 @@ NODE_CLASSES = [Person]
 NODE_CLASSES += [type('TagForge_' + m['id'].title(), (TagModule,), {'module': m['id'], 'label': m['label']})
                  for m in CONFIG['modules'] if m['id'] not in ('appearance', 'nsfw')]
 NODE_CLASSES.append(type('TagForge_NSFW', (AdultTagModule,), {}))
-NODE_CLASSES.append(MergeTags)

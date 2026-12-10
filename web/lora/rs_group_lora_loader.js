@@ -5,7 +5,7 @@ import { iconButton, installLibraryStyles, getLoraInfo, subscribeInfo, showLoraL
 import { installLoraDrag } from "./rs_lora_drag.js";
 import { normalizeRows, orderRows, moveRow, groupState, toggleGroup, removeGroup } from "./rs_lora_state.js";
 
-const NODES = new Set(["RainSoundsGroupLoraLoader", "RainSoundsGroupLoraLoaderStack"]);
+const NODES = new Set(["RainSoundsGroupLoraLoader"]);
 const MIN_W = 330;
 const INITIAL_HEIGHT = 400;
 const MIN_FACE_HEIGHT = 160;

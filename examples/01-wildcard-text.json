@@ -1,7 +1,7 @@
 {
   "id": "26c2e63d-067c-4558-8dac-11832ffc6581",
   "revision": 0,
-  "last_node_id": 10,
+  "last_node_id": 18,
   "last_link_id": 9,
   "nodes": [
     {
@@ -100,7 +100,7 @@
       "id": 2,
       "type": "TagForge_Clothing",
       "pos": [
-        470,
+        490,
         60
       ],
       "size": [
@@ -185,7 +185,7 @@
       "id": 3,
       "type": "TagForge_Accessories",
       "pos": [
-        880,
+        920,
         60
       ],
       "size": [
@@ -267,7 +267,7 @@
       "type": "TagForge_Action",
       "pos": [
         60,
-        738
+        938
       ],
       "size": [
         340,
@@ -341,8 +341,8 @@
       "id": 5,
       "type": "TagForge_Props",
       "pos": [
-        470,
-        738
+        490,
+        938
       ],
       "size": [
         340,
@@ -405,8 +405,8 @@
       "id": 6,
       "type": "TagForge_Scene",
       "pos": [
-        880,
-        738
+        920,
+        938
       ],
       "size": [
         340,
@@ -477,7 +477,7 @@
       "type": "TagForge_Camera",
       "pos": [
         60,
-        1286
+        1686
       ],
       "size": [
         340,
@@ -545,8 +545,8 @@
       "id": 8,
       "type": "TagForge_Style",
       "pos": [
-        470,
-        1286
+        490,
+        1686
       ],
       "size": [
         340,
@@ -617,8 +617,8 @@
       "id": 9,
       "type": "TagForge_NSFW",
       "pos": [
-        880,
-        1286
+        920,
+        1686
       ],
       "size": [
         340,
@@ -705,123 +705,336 @@
     },
     {
       "id": 10,
-      "type": "TagForge_Prompt",
+      "type": "PreviewAny",
       "pos": [
-        1350,
-        250
+        60,
+        698
       ],
       "size": [
-        400,
-        342
+        340,
+        150
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "inputs": [
+        {
+          "localized_name": "源",
+          "name": "source",
+          "type": "*",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "角色 · 预览",
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 11,
+      "type": "PreviewAny",
+      "pos": [
+        490,
+        698
+      ],
+      "size": [
+        340,
+        150
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "inputs": [
+        {
+          "localized_name": "源",
+          "name": "source",
+          "type": "*",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "服装 · 预览",
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 12,
+      "type": "PreviewAny",
+      "pos": [
+        920,
+        698
+      ],
+      "size": [
+        340,
+        150
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "inputs": [
+        {
+          "localized_name": "源",
+          "name": "source",
+          "type": "*",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "饰品 · 预览",
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 13,
+      "type": "PreviewAny",
+      "pos": [
+        60,
+        1446
+      ],
+      "size": [
+        340,
+        150
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "inputs": [
+        {
+          "localized_name": "源",
+          "name": "source",
+          "type": "*",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "动作 · 预览",
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 14,
+      "type": "PreviewAny",
+      "pos": [
+        490,
+        1446
+      ],
+      "size": [
+        340,
+        150
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "inputs": [
+        {
+          "localized_name": "源",
+          "name": "source",
+          "type": "*",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "道具 · 预览",
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 15,
+      "type": "PreviewAny",
+      "pos": [
+        920,
+        1446
+      ],
+      "size": [
+        340,
+        150
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "inputs": [
+        {
+          "localized_name": "源",
+          "name": "source",
+          "type": "*",
+          "link": 6
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "场景 · 预览",
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 16,
+      "type": "PreviewAny",
+      "pos": [
+        60,
+        2298
+      ],
+      "size": [
+        340,
+        150
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "inputs": [
+        {
+          "localized_name": "源",
+          "name": "source",
+          "type": "*",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "镜头 · 预览",
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 17,
+      "type": "PreviewAny",
+      "pos": [
+        490,
+        2298
+      ],
+      "size": [
+        340,
+        150
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "inputs": [
+        {
+          "localized_name": "源",
+          "name": "source",
+          "type": "*",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "画风 · 预览",
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 18,
+      "type": "PreviewAny",
+      "pos": [
+        920,
+        2298
+      ],
+      "size": [
+        340,
+        150
       ],
       "flags": {},
       "order": 9,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "TagForge_Prompt"
+        "Node name for S&R": "PreviewAny"
       },
       "inputs": [
         {
-          "name": "parts",
-          "type": "COMFY_AUTOGROW_V3",
-          "link": null
-        },
-        {
-          "localized_name": "标签0",
-          "name": "parts.标签0",
-          "shape": 7,
-          "type": "STRING",
-          "link": 1
-        },
-        {
-          "localized_name": "标签1",
-          "name": "parts.标签1",
-          "shape": 7,
-          "type": "STRING",
-          "link": 2
-        },
-        {
-          "localized_name": "标签2",
-          "name": "parts.标签2",
-          "shape": 7,
-          "type": "STRING",
-          "link": 3
-        },
-        {
-          "localized_name": "标签3",
-          "name": "parts.标签3",
-          "shape": 7,
-          "type": "STRING",
-          "link": 4
-        },
-        {
-          "localized_name": "标签4",
-          "name": "parts.标签4",
-          "shape": 7,
-          "type": "STRING",
-          "link": 5
-        },
-        {
-          "localized_name": "标签5",
-          "name": "parts.标签5",
-          "shape": 7,
-          "type": "STRING",
-          "link": 6
-        },
-        {
-          "localized_name": "标签6",
-          "name": "parts.标签6",
-          "shape": 7,
-          "type": "STRING",
-          "link": 7
-        },
-        {
-          "localized_name": "标签7",
-          "name": "parts.标签7",
-          "shape": 7,
-          "type": "STRING",
-          "link": 8
-        },
-        {
-          "localized_name": "标签8",
-          "name": "parts.标签8",
-          "shape": 7,
-          "type": "STRING",
+          "localized_name": "源",
+          "name": "source",
+          "type": "*",
           "link": 9
-        },
-        {
-          "localized_name": "标签9",
-          "name": "parts.标签9",
-          "shape": 7,
-          "type": "STRING",
-          "link": null
-        },
-        {
-          "localized_name": "补充标签",
-          "name": "extra",
-          "type": "STRING",
-          "widget": {
-            "name": "extra"
-          },
-          "link": null
         }
       ],
       "outputs": [
         {
-          "localized_name": "提示词",
-          "name": "提示词",
+          "localized_name": "字符串",
+          "name": "STRING",
           "type": "STRING",
           "links": null
         }
       ],
-      "widgets_values": [
-        "",
-        ""
-      ],
-      "widgets_values_named": {
-        "extra": "",
-        "预览": ""
-      }
+      "title": "NSFW · 预览",
+      "widgets_values": [],
+      "widgets_values_named": {}
     }
   ],
   "links": [
@@ -830,71 +1043,71 @@
       1,
       0,
       10,
-      1,
+      0,
       "STRING"
     ],
     [
       2,
       2,
       0,
-      10,
-      2,
+      11,
+      0,
       "STRING"
     ],
     [
       3,
       3,
       0,
-      10,
-      3,
+      12,
+      0,
       "STRING"
     ],
     [
       4,
       4,
       0,
-      10,
-      4,
+      13,
+      0,
       "STRING"
     ],
     [
       5,
       5,
       0,
-      10,
-      5,
+      14,
+      0,
       "STRING"
     ],
     [
       6,
       6,
       0,
-      10,
-      6,
+      15,
+      0,
       "STRING"
     ],
     [
       7,
       7,
       0,
-      10,
-      7,
+      16,
+      0,
       "STRING"
     ],
     [
       8,
       8,
       0,
-      10,
-      8,
+      17,
+      0,
       "STRING"
     ],
     [
       9,
       9,
       0,
-      10,
-      9,
+      18,
+      0,
       "STRING"
     ]
   ],
@@ -902,7 +1115,7 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.72,
+      "scale": 0.65,
       "offset": [
         0,
         0

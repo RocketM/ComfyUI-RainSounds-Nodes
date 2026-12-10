@@ -29,7 +29,7 @@ class RainSoundsGroupLoraLoader:
     DESCRIPTION = (
         "Apply any number of LoRAs to a model/clip from one node: enable, name and shared or separate Model/CLIP strengths per row, drag to "
         "reorder, an Info button with cached previews and trigger words. model and clip are both optional, so "
-        "you can use this for a model-only or clip-only chain. An optional LORA_STACK is applied before the node's own rows. "
+        "you can use this for a model-only or clip-only chain. "
         "Disabled rows or rows with both strengths at 0 are skipped."
     )
 
@@ -41,23 +41,16 @@ class RainSoundsGroupLoraLoader:
                 "model": ("MODEL", {"tooltip": "Diffusion model to apply the enabled LoRAs to. Optional: leave unconnected for a clip-only chain."}),
                 "clip": ("CLIP", {"tooltip": "CLIP to apply the enabled LoRAs to. Optional: leave unconnected for a model-only chain."}),
                 "lora_rows": ("STRING", {"default": "[]", "multiline": True, "tooltip": "Internal: the row list (on/lora/strength), maintained by the node's own face. Not meant to be typed by hand."}),
-                "lora_stack": ("LORA_STACK", {"tooltip": "Optional stack from Group LoRA Loader Stack. Applied first, in stack order."}),
             },
         }
 
-    def load(self, model=None, clip=None, lora_rows="[]", lora_stack=None):
+    def load(self, model=None, clip=None, lora_rows="[]"):
         try:
             rows = json.loads(lora_rows)
         except (TypeError, ValueError):
             rows = []
         if not isinstance(rows, list):
             rows = []
-        incoming = []
-        for entry in lora_stack or []:
-            if isinstance(entry, (list, tuple)) and len(entry) == 3:
-                name, model_weight, clip_weight = entry
-                incoming.append({'on': True, 'lora': name, 'strength': model_weight, 'strengthTwo': clip_weight})
-        rows = incoming + rows
 
         out_model, out_clip = model, clip
         cache: dict[str, tuple] = {}

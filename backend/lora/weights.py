@@ -1,4 +1,4 @@
-"""Shared row weights for direct loading, stacks and saved image metadata."""
+"""Independent model and CLIP strengths for each LoRA row."""
 
 import math
 

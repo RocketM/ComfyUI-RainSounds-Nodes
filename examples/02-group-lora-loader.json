@@ -95,13 +95,6 @@
           "link": 2
         },
         {
-          "localized_name": "lora_stack",
-          "name": "lora_stack",
-          "shape": 7,
-          "type": "LORA_STACK",
-          "link": null
-        },
-        {
           "localized_name": "lora_rows",
           "name": "lora_rows",
           "shape": 7,
